@@ -1,0 +1,6 @@
+{
+  "sitemapUrl": "https://www.qed42.com/sitemap.xml",
+  "urlsPerGroup": 10,
+  "wcagLevel": "wcag2aa",
+  "sitemapGroupedFile": "./urls/sitemap_grouped.json"
+}

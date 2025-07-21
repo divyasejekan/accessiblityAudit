@@ -1,0 +1,4308 @@
+[
+  {
+    "url": "https://www.qed42.com/work/bringing-70-brands-under-one-umbrella-platform-for-the-worlds-largest-fmcg-company",
+    "violations": [
+      {
+        "id": "aria-required-parent",
+        "impact": "critical",
+        "tags": [
+          "cat.aria",
+          "wcag2a",
+          "wcag131",
+          "EN-301-549",
+          "EN-9.1.3.1"
+        ],
+        "description": "Ensure elements with an ARIA role that require parent roles are contained by them",
+        "help": "Certain ARIA roles must be contained by particular parents",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/aria-required-parent?application=axeAPI",
+        "nodes": [
+          {
+            "any": [
+              {
+                "id": "aria-required-parent",
+                "data": [
+                  "list"
+                ],
+                "relatedNodes": [],
+                "impact": "critical",
+                "message": "Required ARIA parent role not present: list"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": "critical",
+            "html": "<div role=\"listitem\" class=\"justify---center w-dyn-item\">",
+            "target": [
+              ".next-case-study-placeholder > .justify---center.w-dyn-item[role=\"listitem\"]"
+            ],
+            "failureSummary": "Fix any of the following:\n  Required ARIA parent role not present: list"
+          }
+        ]
+      },
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "tags": [
+          "cat.color",
+          "wcag2aa",
+          "wcag143",
+          "TTv5",
+          "TT13.c",
+          "EN-301-549",
+          "EN-9.1.4.3",
+          "ACT"
+        ],
+        "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/color-contrast?application=axeAPI",
+        "nodes": [
+          {
+            "any": [
+              {
+                "id": "color-contrast",
+                "data": {
+                  "fgColor": "#ed1c24",
+                  "bgColor": "#ffffff",
+                  "contrastRatio": 4.38,
+                  "fontSize": "12.0pt (16px)",
+                  "fontWeight": "normal",
+                  "messageKey": null,
+                  "expectedContrastRatio": "4.5:1"
+                },
+                "relatedNodes": [
+                  {
+                    "html": "<body>",
+                    "target": [
+                      "body"
+                    ]
+                  }
+                ],
+                "impact": "serious",
+                "message": "Element has insufficient color contrast of 4.38 (foreground color: #ed1c24, background color: #ffffff, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": "serious",
+            "html": "<div class=\"base---medium text-red mb-20\">Case study</div>",
+            "target": [
+              ".text-red"
+            ],
+            "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 4.38 (foreground color: #ed1c24, background color: #ffffff, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+          }
+        ]
+      },
+      {
+        "id": "html-has-lang",
+        "impact": "serious",
+        "tags": [
+          "cat.language",
+          "wcag2a",
+          "wcag311",
+          "TTv5",
+          "TT11.a",
+          "EN-301-549",
+          "EN-9.3.1.1",
+          "ACT"
+        ],
+        "description": "Ensure every HTML document has a lang attribute",
+        "help": "<html> element must have a lang attribute",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/html-has-lang?application=axeAPI",
+        "nodes": [
+          {
+            "any": [
+              {
+                "id": "has-lang",
+                "data": {
+                  "messageKey": "noLang"
+                },
+                "relatedNodes": [],
+                "impact": "serious",
+                "message": "The <html> element does not have a lang attribute"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": "serious",
+            "html": "<html data-wf-domain=\"www.qed42.com\" data-wf-page=\"6582e3121ab8f7b9552a163f\" data-wf-site=\"647068d3c7b3fbdedc13dd4f\" data-wf-collection=\"6582e3121ab8f7b9552a169c\" data-wf-item-slug=\"bringing-70-brands-under-one-umbrella-platform-for-the-worlds-largest-fmcg-company\" class=\"w-mod-js wf-plusjakartasans-n6-active wf-plusjakartasans-n4-active wf-plusjakartasans-n5-active wf-plusjakartasans-n8-active wf-kalam-n4-active wf-kalam-n7-active wf-courierprime-n4-active wf-sourceserif4-n6-active wf-sourceserif4-n5-active wf-sourceserif4-n3-active wf-sourceserif4-n4-active wf-plusjakartasans-i6-active wf-active w-mod-ix\">",
+            "target": [
+              "html"
+            ],
+            "failureSummary": "Fix any of the following:\n  The <html> element does not have a lang attribute"
+          }
+        ]
+      },
+      {
+        "id": "image-redundant-alt",
+        "impact": "minor",
+        "tags": [
+          "cat.text-alternatives",
+          "best-practice"
+        ],
+        "description": "Ensure image alternative is not repeated as text",
+        "help": "Alternative text of images should not be repeated as text",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/image-redundant-alt?application=axeAPI",
+        "nodes": [
+          {
+            "any": [],
+            "all": [],
+            "none": [
+              {
+                "id": "duplicate-img-label",
+                "data": null,
+                "relatedNodes": [],
+                "impact": "minor",
+                "message": "Element contains <img> element with alt text that duplicates existing text"
+              }
+            ],
+            "impact": "minor",
+            "html": "<img loading=\"lazy\" width=\"550\" height=\"280\" src=\"https://cdn.prod.website-files.com/6470768de8327f36a7ae11a5/655d91d75bad71d5ece9c6a4_Teaser%20Image.webp\" alt=\"Unifying multiple brand sites for a hospitality group with Drupal 9\" class=\"media _4-3\">",
+            "target": [
+              ".next-case-study-placeholder > .justify---center.w-dyn-item[role=\"listitem\"] > .next-casestudy-item.w-inline-block > .max-width-432:nth-child(1) > ._4-3[width=\"550\"][height=\"280\"]"
+            ],
+            "failureSummary": "Fix all of the following:\n  Element contains <img> element with alt text that duplicates existing text"
+          }
+        ]
+      },
+      {
+        "id": "landmark-one-main",
+        "impact": "moderate",
+        "tags": [
+          "cat.semantics",
+          "best-practice"
+        ],
+        "description": "Ensure the document has a main landmark",
+        "help": "Document should have one main landmark",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/landmark-one-main?application=axeAPI",
+        "nodes": [
+          {
+            "any": [],
+            "all": [
+              {
+                "id": "page-has-main",
+                "data": null,
+                "relatedNodes": [],
+                "impact": "moderate",
+                "message": "Document does not have a main landmark"
+              }
+            ],
+            "none": [],
+            "impact": "moderate",
+            "html": "<html data-wf-domain=\"www.qed42.com\" data-wf-page=\"6582e3121ab8f7b9552a163f\" data-wf-site=\"647068d3c7b3fbdedc13dd4f\" data-wf-collection=\"6582e3121ab8f7b9552a169c\" data-wf-item-slug=\"bringing-70-brands-under-one-umbrella-platform-for-the-worlds-largest-fmcg-company\" class=\"w-mod-js wf-plusjakartasans-n6-active wf-plusjakartasans-n4-active wf-plusjakartasans-n5-active wf-plusjakartasans-n8-active wf-kalam-n4-active wf-kalam-n7-active wf-courierprime-n4-active wf-sourceserif4-n6-active wf-sourceserif4-n5-active wf-sourceserif4-n3-active wf-sourceserif4-n4-active wf-plusjakartasans-i6-active wf-active w-mod-ix\">",
+            "target": [
+              "html"
+            ],
+            "failureSummary": "Fix all of the following:\n  Document does not have a main landmark"
+          }
+        ]
+      },
+      {
+        "id": "region",
+        "impact": "moderate",
+        "tags": [
+          "cat.keyboard",
+          "best-practice"
+        ],
+        "description": "Ensure all page content is contained by landmarks",
+        "help": "All page content should be contained by landmarks",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/region?application=axeAPI",
+        "nodes": [
+          {
+            "any": [
+              {
+                "id": "region",
+                "data": {
+                  "isIframe": false
+                },
+                "relatedNodes": [],
+                "impact": "moderate",
+                "message": "Some page content is not contained by landmarks"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": "moderate",
+            "html": "<div>",
+            "target": [
+              ".page-wrapper > div"
+            ],
+            "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+          },
+          {
+            "any": [
+              {
+                "id": "region",
+                "data": {
+                  "isIframe": false
+                },
+                "relatedNodes": [],
+                "impact": "moderate",
+                "message": "Some page content is not contained by landmarks"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": "moderate",
+            "html": "<section class=\"section_cs-title py-96px pb-20\">",
+            "target": [
+              ".section_cs-title"
+            ],
+            "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+          },
+          {
+            "any": [
+              {
+                "id": "region",
+                "data": {
+                  "isIframe": false
+                },
+                "relatedNodes": [],
+                "impact": "moderate",
+                "message": "Some page content is not contained by landmarks"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": "moderate",
+            "html": "<img src=\"https://cdn.prod.website-files.com/6470768de8327f36a7ae11a5/657020a5a407e244c441904c_Cover%20image.avif\" loading=\"eager\" alt=\"Bringing 70 brands under one umbrella platform for the world's largest FMCG company\" sizes=\"(max-width: 767px) 100vw, (max-width: 991px) 728px, 940px\" srcset=\"https://cdn.prod.website-files.com/6470768de8327f36a7ae11a5/657020a5a407e244c441904c_Cover%20image-p-500.avif 500w, https://cdn.prod.website-files.com/6470768de8327f36a7ae11a5/657020a5a407e244c441904c_Cover%20image-p-800.avif 800w, https://cdn.prod.website-files.com/6470768de8327f36a7ae11a5/657020a5a407e244c441904c_Cover%20image.avif 1376w\" class=\"media _2-1\">",
+            "target": [
+              "._2-1"
+            ],
+            "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+          },
+          {
+            "any": [
+              {
+                "id": "region",
+                "data": {
+                  "isIframe": false
+                },
+                "relatedNodes": [],
+                "impact": "moderate",
+                "message": "Some page content is not contained by landmarks"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": "moderate",
+            "html": "<div class=\"justify---between\">",
+            "target": [
+              ".justify---between"
+            ],
+            "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+          },
+          {
+            "any": [
+              {
+                "id": "region",
+                "data": {
+                  "isIframe": false
+                },
+                "relatedNodes": [],
+                "impact": "moderate",
+                "message": "Some page content is not contained by landmarks"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": "moderate",
+            "html": "<div><p class=\"subheading-2-semi mb-8px\">Focus</p><p class=\"text-size-regular text-color-secondary\">Drupal Platform – to host and manage 70+ country websites under one Content Management System.</p></div>",
+            "target": [
+              ".grid-2-col-info > div:nth-child(2)"
+            ],
+            "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+          },
+          {
+            "any": [
+              {
+                "id": "region",
+                "data": {
+                  "isIframe": false
+                },
+                "relatedNodes": [],
+                "impact": "moderate",
+                "message": "Some page content is not contained by landmarks"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": "moderate",
+            "html": "<div>",
+            "target": [
+              ".grid-2-col-info > div:nth-child(3)"
+            ],
+            "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+          },
+          {
+            "any": [
+              {
+                "id": "region",
+                "data": {
+                  "isIframe": false
+                },
+                "relatedNodes": [],
+                "impact": "moderate",
+                "message": "Some page content is not contained by landmarks"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": "moderate",
+            "html": "<div class=\"introduction\">",
+            "target": [
+              ".introduction"
+            ],
+            "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+          },
+          {
+            "any": [
+              {
+                "id": "region",
+                "data": {
+                  "isIframe": false
+                },
+                "relatedNodes": [],
+                "impact": "moderate",
+                "message": "Some page content is not contained by landmarks"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": "moderate",
+            "html": "<div role=\"list\" class=\"cs-media-row w-dyn-items\">",
+            "target": [
+              ".cs-media-row"
+            ],
+            "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+          },
+          {
+            "any": [
+              {
+                "id": "region",
+                "data": {
+                  "isIframe": false
+                },
+                "relatedNodes": [],
+                "impact": "moderate",
+                "message": "Some page content is not contained by landmarks"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": "moderate",
+            "html": "<section class=\"section_cs-body py-96px\">",
+            "target": [
+              ".section_cs-body"
+            ],
+            "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+          },
+          {
+            "any": [
+              {
+                "id": "region",
+                "data": {
+                  "isIframe": false
+                },
+                "relatedNodes": [],
+                "impact": "moderate",
+                "message": "Some page content is not contained by landmarks"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": "moderate",
+            "html": "<div class=\"row justify---center\"><div class=\"heading-2-medium text-color-secondary mb-20\">Next case study</div></div>",
+            "target": [
+              ".section_cs-next-items > .w-layout-blockcontainer.w-container.container-large > .row.justify---center"
+            ],
+            "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+          },
+          {
+            "any": [
+              {
+                "id": "region",
+                "data": {
+                  "isIframe": false
+                },
+                "relatedNodes": [],
+                "impact": "moderate",
+                "message": "Some page content is not contained by landmarks"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": "moderate",
+            "html": "<div class=\"max-width-432\"><img loading=\"lazy\" width=\"550\" height=\"280\" src=\"https://cdn.prod.website-files.com/6470768de8327f36a7ae11a5/655d91d75bad71d5ece9c6a4_Teaser%20Image.webp\" alt=\"Unifying multiple brand sites for a hospitality group with Drupal 9\" class=\"media _4-3\"></div>",
+            "target": [
+              ".next-case-study-placeholder > .justify---center.w-dyn-item[role=\"listitem\"] > .next-casestudy-item.w-inline-block > .max-width-432:nth-child(1)"
+            ],
+            "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+          },
+          {
+            "any": [
+              {
+                "id": "region",
+                "data": {
+                  "isIframe": false
+                },
+                "relatedNodes": [],
+                "impact": "moderate",
+                "message": "Some page content is not contained by landmarks"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": "moderate",
+            "html": "<p class=\"heading-style-h4 semibold text-black\">Unifying multiple brand sites for a hospitality group with Drupal 9</p>",
+            "target": [
+              ".next-case-study-placeholder > .justify---center.w-dyn-item[role=\"listitem\"] > .next-casestudy-item.w-inline-block > .max-width-432:nth-child(3) > .heading-style-h4.text-black.semibold"
+            ],
+            "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "url": "https://www.qed42.com/work/building-drupal-powered-knowledge-management-platform-for-unicef",
+    "violations": [
+      {
+        "id": "aria-required-parent",
+        "impact": "critical",
+        "tags": [
+          "cat.aria",
+          "wcag2a",
+          "wcag131",
+          "EN-301-549",
+          "EN-9.1.3.1"
+        ],
+        "description": "Ensure elements with an ARIA role that require parent roles are contained by them",
+        "help": "Certain ARIA roles must be contained by particular parents",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/aria-required-parent?application=axeAPI",
+        "nodes": [
+          {
+            "any": [
+              {
+                "id": "aria-required-parent",
+                "data": [
+                  "list"
+                ],
+                "relatedNodes": [],
+                "impact": "critical",
+                "message": "Required ARIA parent role not present: list"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": "critical",
+            "html": "<div role=\"listitem\" class=\"justify---center w-dyn-item\">",
+            "target": [
+              ".next-case-study-placeholder > .justify---center.w-dyn-item[role=\"listitem\"]"
+            ],
+            "failureSummary": "Fix any of the following:\n  Required ARIA parent role not present: list"
+          }
+        ]
+      },
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "tags": [
+          "cat.color",
+          "wcag2aa",
+          "wcag143",
+          "TTv5",
+          "TT13.c",
+          "EN-301-549",
+          "EN-9.1.4.3",
+          "ACT"
+        ],
+        "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/color-contrast?application=axeAPI",
+        "nodes": [
+          {
+            "any": [
+              {
+                "id": "color-contrast",
+                "data": {
+                  "fgColor": "#ed1c24",
+                  "bgColor": "#ffffff",
+                  "contrastRatio": 4.38,
+                  "fontSize": "12.0pt (16px)",
+                  "fontWeight": "normal",
+                  "messageKey": null,
+                  "expectedContrastRatio": "4.5:1"
+                },
+                "relatedNodes": [
+                  {
+                    "html": "<body>",
+                    "target": [
+                      "body"
+                    ]
+                  }
+                ],
+                "impact": "serious",
+                "message": "Element has insufficient color contrast of 4.38 (foreground color: #ed1c24, background color: #ffffff, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": "serious",
+            "html": "<div class=\"base---medium text-red mb-20\">Case study</div>",
+            "target": [
+              ".text-red.mb-20.base---medium"
+            ],
+            "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 4.38 (foreground color: #ed1c24, background color: #ffffff, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "any": [
+              {
+                "id": "color-contrast",
+                "data": {
+                  "fgColor": "#ed1c24",
+                  "bgColor": "#ffffff",
+                  "contrastRatio": 4.38,
+                  "fontSize": "12.0pt (16px)",
+                  "fontWeight": "normal",
+                  "messageKey": null,
+                  "expectedContrastRatio": "4.5:1"
+                },
+                "relatedNodes": [
+                  {
+                    "html": "<body>",
+                    "target": [
+                      "body"
+                    ]
+                  }
+                ],
+                "impact": "serious",
+                "message": "Element has insufficient color contrast of 4.38 (foreground color: #ed1c24, background color: #ffffff, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": "serious",
+            "html": "<a href=\"https://knowledge.unicef.org/\" target=\"_blank\" class=\"button-link text-red mt-3-25 project-link w-button\">Live website</a>",
+            "target": [
+              ".button-link"
+            ],
+            "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 4.38 (foreground color: #ed1c24, background color: #ffffff, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+          }
+        ]
+      },
+      {
+        "id": "html-has-lang",
+        "impact": "serious",
+        "tags": [
+          "cat.language",
+          "wcag2a",
+          "wcag311",
+          "TTv5",
+          "TT11.a",
+          "EN-301-549",
+          "EN-9.3.1.1",
+          "ACT"
+        ],
+        "description": "Ensure every HTML document has a lang attribute",
+        "help": "<html> element must have a lang attribute",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/html-has-lang?application=axeAPI",
+        "nodes": [
+          {
+            "any": [
+              {
+                "id": "has-lang",
+                "data": {
+                  "messageKey": "noLang"
+                },
+                "relatedNodes": [],
+                "impact": "serious",
+                "message": "The <html> element does not have a lang attribute"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": "serious",
+            "html": "<html data-wf-domain=\"www.qed42.com\" data-wf-page=\"6582e3121ab8f7b9552a163f\" data-wf-site=\"647068d3c7b3fbdedc13dd4f\" data-wf-collection=\"6582e3121ab8f7b9552a169c\" data-wf-item-slug=\"building-drupal-powered-knowledge-management-platform-for-unicef\" class=\"w-mod-js wf-plusjakartasans-n6-active wf-plusjakartasans-n5-active wf-plusjakartasans-n4-active wf-plusjakartasans-n8-active wf-kalam-n4-active wf-kalam-n7-active wf-courierprime-n4-active wf-plusjakartasans-i6-active wf-sourceserif4-n3-active wf-sourceserif4-n6-active wf-sourceserif4-n5-active wf-sourceserif4-n4-active wf-active w-mod-ix\">",
+            "target": [
+              "html"
+            ],
+            "failureSummary": "Fix any of the following:\n  The <html> element does not have a lang attribute"
+          }
+        ]
+      },
+      {
+        "id": "image-redundant-alt",
+        "impact": "minor",
+        "tags": [
+          "cat.text-alternatives",
+          "best-practice"
+        ],
+        "description": "Ensure image alternative is not repeated as text",
+        "help": "Alternative text of images should not be repeated as text",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/image-redundant-alt?application=axeAPI",
+        "nodes": [
+          {
+            "any": [],
+            "all": [],
+            "none": [
+              {
+                "id": "duplicate-img-label",
+                "data": null,
+                "relatedNodes": [],
+                "impact": "minor",
+                "message": "Element contains <img> element with alt text that duplicates existing text"
+              }
+            ],
+            "impact": "minor",
+            "html": "<img loading=\"lazy\" width=\"550\" height=\"280\" src=\"https://cdn.prod.website-files.com/6470768de8327f36a7ae11a5/6531162c188cd884f0dfebb9_Teaser%20Image.avif\" alt=\"Transforming UNICEF's venture fund website with Drupal 9\" sizes=\"(max-width: 767px) 100vw, 550px\" srcset=\"https://cdn.prod.website-files.com/6470768de8327f36a7ae11a5/6531162c188cd884f0dfebb9_Teaser%20Image-p-500.avif 500w, https://cdn.prod.website-files.com/6470768de8327f36a7ae11a5/6531162c188cd884f0dfebb9_Teaser%20Image.avif 1334w\" class=\"media _4-3\">",
+            "target": [
+              ".next-case-study-placeholder > .justify---center.w-dyn-item[role=\"listitem\"] > .next-casestudy-item.w-inline-block > .max-width-432:nth-child(1) > ._4-3[width=\"550\"][height=\"280\"]"
+            ],
+            "failureSummary": "Fix all of the following:\n  Element contains <img> element with alt text that duplicates existing text"
+          }
+        ]
+      },
+      {
+        "id": "landmark-one-main",
+        "impact": "moderate",
+        "tags": [
+          "cat.semantics",
+          "best-practice"
+        ],
+        "description": "Ensure the document has a main landmark",
+        "help": "Document should have one main landmark",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/landmark-one-main?application=axeAPI",
+        "nodes": [
+          {
+            "any": [],
+            "all": [
+              {
+                "id": "page-has-main",
+                "data": null,
+                "relatedNodes": [],
+                "impact": "moderate",
+                "message": "Document does not have a main landmark"
+              }
+            ],
+            "none": [],
+            "impact": "moderate",
+            "html": "<html data-wf-domain=\"www.qed42.com\" data-wf-page=\"6582e3121ab8f7b9552a163f\" data-wf-site=\"647068d3c7b3fbdedc13dd4f\" data-wf-collection=\"6582e3121ab8f7b9552a169c\" data-wf-item-slug=\"building-drupal-powered-knowledge-management-platform-for-unicef\" class=\"w-mod-js wf-plusjakartasans-n6-active wf-plusjakartasans-n5-active wf-plusjakartasans-n4-active wf-plusjakartasans-n8-active wf-kalam-n4-active wf-kalam-n7-active wf-courierprime-n4-active wf-plusjakartasans-i6-active wf-sourceserif4-n3-active wf-sourceserif4-n6-active wf-sourceserif4-n5-active wf-sourceserif4-n4-active wf-active w-mod-ix\">",
+            "target": [
+              "html"
+            ],
+            "failureSummary": "Fix all of the following:\n  Document does not have a main landmark"
+          }
+        ]
+      },
+      {
+        "id": "region",
+        "impact": "moderate",
+        "tags": [
+          "cat.keyboard",
+          "best-practice"
+        ],
+        "description": "Ensure all page content is contained by landmarks",
+        "help": "All page content should be contained by landmarks",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/region?application=axeAPI",
+        "nodes": [
+          {
+            "any": [
+              {
+                "id": "region",
+                "data": {
+                  "isIframe": false
+                },
+                "relatedNodes": [],
+                "impact": "moderate",
+                "message": "Some page content is not contained by landmarks"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": "moderate",
+            "html": "<div>",
+            "target": [
+              ".page-wrapper > div"
+            ],
+            "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+          },
+          {
+            "any": [
+              {
+                "id": "region",
+                "data": {
+                  "isIframe": false
+                },
+                "relatedNodes": [],
+                "impact": "moderate",
+                "message": "Some page content is not contained by landmarks"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": "moderate",
+            "html": "<section class=\"section_cs-title py-96px pb-20\">",
+            "target": [
+              ".section_cs-title"
+            ],
+            "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+          },
+          {
+            "any": [
+              {
+                "id": "region",
+                "data": {
+                  "isIframe": false
+                },
+                "relatedNodes": [],
+                "impact": "moderate",
+                "message": "Some page content is not contained by landmarks"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": "moderate",
+            "html": "<img src=\"https://cdn.prod.website-files.com/6470768de8327f36a7ae11a5/6503abb7dfdaeabff74b1593_Banner%20Image.avif\" loading=\"eager\" alt=\"Building Drupal-powered knowledge management platform for UNICEF\" sizes=\"(max-width: 767px) 100vw, (max-width: 991px) 728px, 940px\" srcset=\"https://cdn.prod.website-files.com/6470768de8327f36a7ae11a5/6503abb7dfdaeabff74b1593_Banner%20Image-p-500.avif 500w, https://cdn.prod.website-files.com/6470768de8327f36a7ae11a5/6503abb7dfdaeabff74b1593_Banner%20Image-p-800.avif 800w, https://cdn.prod.website-files.com/6470768de8327f36a7ae11a5/6503abb7dfdaeabff74b1593_Banner%20Image-p-1080.avif 1080w, https://cdn.prod.website-files.com/6470768de8327f36a7ae11a5/6503abb7dfdaeabff74b1593_Banner%20Image-p-1600.avif 1600w, https://cdn.prod.website-files.com/6470768de8327f36a7ae11a5/6503abb7dfdaeabff74b1593_Banner%20Image.avif 3024w\" class=\"media _2-1\">",
+            "target": [
+              "._2-1"
+            ],
+            "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+          },
+          {
+            "any": [
+              {
+                "id": "region",
+                "data": {
+                  "isIframe": false
+                },
+                "relatedNodes": [],
+                "impact": "moderate",
+                "message": "Some page content is not contained by landmarks"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": "moderate",
+            "html": "<div class=\"justify---between\">",
+            "target": [
+              ".justify---between"
+            ],
+            "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+          },
+          {
+            "any": [
+              {
+                "id": "region",
+                "data": {
+                  "isIframe": false
+                },
+                "relatedNodes": [],
+                "impact": "moderate",
+                "message": "Some page content is not contained by landmarks"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": "moderate",
+            "html": "<section class=\"section_cs-info py-96px\">",
+            "target": [
+              ".section_cs-info"
+            ],
+            "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+          },
+          {
+            "any": [
+              {
+                "id": "region",
+                "data": {
+                  "isIframe": false
+                },
+                "relatedNodes": [],
+                "impact": "moderate",
+                "message": "Some page content is not contained by landmarks"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": "moderate",
+            "html": "<div role=\"list\" class=\"cs-media-row w-dyn-items\">",
+            "target": [
+              ".cs-media-row"
+            ],
+            "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+          },
+          {
+            "any": [
+              {
+                "id": "region",
+                "data": {
+                  "isIframe": false
+                },
+                "relatedNodes": [],
+                "impact": "moderate",
+                "message": "Some page content is not contained by landmarks"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": "moderate",
+            "html": "<section class=\"section_cs-body py-96px\">",
+            "target": [
+              ".section_cs-body"
+            ],
+            "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+          },
+          {
+            "any": [
+              {
+                "id": "region",
+                "data": {
+                  "isIframe": false
+                },
+                "relatedNodes": [],
+                "impact": "moderate",
+                "message": "Some page content is not contained by landmarks"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": "moderate",
+            "html": "<div class=\"row justify---center\"><div class=\"heading-2-medium text-color-secondary mb-20\">Next case study</div></div>",
+            "target": [
+              ".section_cs-next-items > .w-layout-blockcontainer.w-container.container-large > .row.justify---center"
+            ],
+            "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+          },
+          {
+            "any": [
+              {
+                "id": "region",
+                "data": {
+                  "isIframe": false
+                },
+                "relatedNodes": [],
+                "impact": "moderate",
+                "message": "Some page content is not contained by landmarks"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": "moderate",
+            "html": "<div fs-cmsprevnext-element=\"next\" class=\"next-case-study-placeholder\">",
+            "target": [
+              ".next-case-study-placeholder"
+            ],
+            "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "url": "https://www.qed42.com/work/transforming-unicef-venture-fund-website-with-drupal-9",
+    "violations": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "tags": [
+          "cat.color",
+          "wcag2aa",
+          "wcag143",
+          "TTv5",
+          "TT13.c",
+          "EN-301-549",
+          "EN-9.1.4.3",
+          "ACT"
+        ],
+        "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/color-contrast?application=axeAPI",
+        "nodes": [
+          {
+            "any": [
+              {
+                "id": "color-contrast",
+                "data": {
+                  "fgColor": "#ed1c24",
+                  "bgColor": "#ffffff",
+                  "contrastRatio": 4.38,
+                  "fontSize": "12.0pt (16px)",
+                  "fontWeight": "normal",
+                  "messageKey": null,
+                  "expectedContrastRatio": "4.5:1"
+                },
+                "relatedNodes": [
+                  {
+                    "html": "<body>",
+                    "target": [
+                      "body"
+                    ]
+                  }
+                ],
+                "impact": "serious",
+                "message": "Element has insufficient color contrast of 4.38 (foreground color: #ed1c24, background color: #ffffff, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": "serious",
+            "html": "<div class=\"base---medium text-red mb-20\">Case study</div>",
+            "target": [
+              ".text-red.mb-20.base---medium"
+            ],
+            "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 4.38 (foreground color: #ed1c24, background color: #ffffff, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "any": [
+              {
+                "id": "color-contrast",
+                "data": {
+                  "fgColor": "#ed1c24",
+                  "bgColor": "#ffffff",
+                  "contrastRatio": 4.38,
+                  "fontSize": "12.0pt (16px)",
+                  "fontWeight": "normal",
+                  "messageKey": null,
+                  "expectedContrastRatio": "4.5:1"
+                },
+                "relatedNodes": [
+                  {
+                    "html": "<body>",
+                    "target": [
+                      "body"
+                    ]
+                  }
+                ],
+                "impact": "serious",
+                "message": "Element has insufficient color contrast of 4.38 (foreground color: #ed1c24, background color: #ffffff, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": "serious",
+            "html": "<a href=\"https://www.unicefventurefund.org/\" target=\"_blank\" class=\"button-link text-red mt-3-25 project-link w-button\">Live website</a>",
+            "target": [
+              ".button-link"
+            ],
+            "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 4.38 (foreground color: #ed1c24, background color: #ffffff, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+          }
+        ]
+      },
+      {
+        "id": "html-has-lang",
+        "impact": "serious",
+        "tags": [
+          "cat.language",
+          "wcag2a",
+          "wcag311",
+          "TTv5",
+          "TT11.a",
+          "EN-301-549",
+          "EN-9.3.1.1",
+          "ACT"
+        ],
+        "description": "Ensure every HTML document has a lang attribute",
+        "help": "<html> element must have a lang attribute",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/html-has-lang?application=axeAPI",
+        "nodes": [
+          {
+            "any": [
+              {
+                "id": "has-lang",
+                "data": {
+                  "messageKey": "noLang"
+                },
+                "relatedNodes": [],
+                "impact": "serious",
+                "message": "The <html> element does not have a lang attribute"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": "serious",
+            "html": "<html data-wf-domain=\"www.qed42.com\" data-wf-page=\"6582e3121ab8f7b9552a163f\" data-wf-site=\"647068d3c7b3fbdedc13dd4f\" data-wf-collection=\"6582e3121ab8f7b9552a169c\" data-wf-item-slug=\"transforming-unicef-venture-fund-website-with-drupal-9\" class=\"w-mod-js wf-plusjakartasans-n4-active wf-plusjakartasans-n8-active wf-plusjakartasans-n5-active wf-plusjakartasans-n6-active w-mod-ix wf-kalam-n4-active wf-kalam-n7-active wf-courierprime-n4-active wf-sourceserif4-n6-active wf-sourceserif4-n5-active wf-sourceserif4-n4-active wf-sourceserif4-n3-active wf-plusjakartasans-i6-active wf-active\">",
+            "target": [
+              "html"
+            ],
+            "failureSummary": "Fix any of the following:\n  The <html> element does not have a lang attribute"
+          }
+        ]
+      },
+      {
+        "id": "image-redundant-alt",
+        "impact": "minor",
+        "tags": [
+          "cat.text-alternatives",
+          "best-practice"
+        ],
+        "description": "Ensure image alternative is not repeated as text",
+        "help": "Alternative text of images should not be repeated as text",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/image-redundant-alt?application=axeAPI",
+        "nodes": [
+          {
+            "any": [],
+            "all": [],
+            "none": [
+              {
+                "id": "duplicate-img-label",
+                "data": null,
+                "relatedNodes": [],
+                "impact": "minor",
+                "message": "Element contains <img> element with alt text that duplicates existing text"
+              }
+            ],
+            "impact": "minor",
+            "html": "<img loading=\"lazy\" width=\"550\" height=\"280\" src=\"https://cdn.prod.website-files.com/6470768de8327f36a7ae11a5/685579a304f095e3962360e7_cover%20(5).avif\" alt=\"Built on trust and purpose, our 5 years of Digital partnership with the UN\" sizes=\"(max-width: 767px) 100vw, 550px\" srcset=\"https://cdn.prod.website-files.com/6470768de8327f36a7ae11a5/685579a304f095e3962360e7_cover%20(5)-p-500.avif 500w, https://cdn.prod.website-files.com/6470768de8327f36a7ae11a5/685579a304f095e3962360e7_cover%20(5)-p-800.avif 800w, https://cdn.prod.website-files.com/6470768de8327f36a7ae11a5/685579a304f095e3962360e7_cover%20(5)-p-1080.avif 1080w, https://cdn.prod.website-files.com/6470768de8327f36a7ae11a5/685579a304f095e3962360e7_cover%20(5)-p-1600.avif 1600w, https://cdn.prod.website-files.com/6470768de8327f36a7ae11a5/685579a304f095e3962360e7_cover%20(5).avif 2752w\" class=\"media _4-3\">",
+            "target": [
+              ".empty-case-study > .w-dyn-list > .w-dyn-items[role=\"list\"] > .justify---center.w-dyn-item[role=\"listitem\"] > .next-casestudy-item.w-inline-block > .max-width-432:nth-child(1) > ._4-3[width=\"550\"][height=\"280\"]"
+            ],
+            "failureSummary": "Fix all of the following:\n  Element contains <img> element with alt text that duplicates existing text"
+          }
+        ]
+      },
+      {
+        "id": "landmark-one-main",
+        "impact": "moderate",
+        "tags": [
+          "cat.semantics",
+          "best-practice"
+        ],
+        "description": "Ensure the document has a main landmark",
+        "help": "Document should have one main landmark",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/landmark-one-main?application=axeAPI",
+        "nodes": [
+          {
+            "any": [],
+            "all": [
+              {
+                "id": "page-has-main",
+                "data": null,
+                "relatedNodes": [],
+                "impact": "moderate",
+                "message": "Document does not have a main landmark"
+              }
+            ],
+            "none": [],
+            "impact": "moderate",
+            "html": "<html data-wf-domain=\"www.qed42.com\" data-wf-page=\"6582e3121ab8f7b9552a163f\" data-wf-site=\"647068d3c7b3fbdedc13dd4f\" data-wf-collection=\"6582e3121ab8f7b9552a169c\" data-wf-item-slug=\"transforming-unicef-venture-fund-website-with-drupal-9\" class=\"w-mod-js wf-plusjakartasans-n4-active wf-plusjakartasans-n8-active wf-plusjakartasans-n5-active wf-plusjakartasans-n6-active w-mod-ix wf-kalam-n4-active wf-kalam-n7-active wf-courierprime-n4-active wf-sourceserif4-n6-active wf-sourceserif4-n5-active wf-sourceserif4-n4-active wf-sourceserif4-n3-active wf-plusjakartasans-i6-active wf-active\">",
+            "target": [
+              "html"
+            ],
+            "failureSummary": "Fix all of the following:\n  Document does not have a main landmark"
+          }
+        ]
+      },
+      {
+        "id": "region",
+        "impact": "moderate",
+        "tags": [
+          "cat.keyboard",
+          "best-practice"
+        ],
+        "description": "Ensure all page content is contained by landmarks",
+        "help": "All page content should be contained by landmarks",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/region?application=axeAPI",
+        "nodes": [
+          {
+            "any": [
+              {
+                "id": "region",
+                "data": {
+                  "isIframe": false
+                },
+                "relatedNodes": [],
+                "impact": "moderate",
+                "message": "Some page content is not contained by landmarks"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": "moderate",
+            "html": "<div>",
+            "target": [
+              ".page-wrapper > div"
+            ],
+            "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+          },
+          {
+            "any": [
+              {
+                "id": "region",
+                "data": {
+                  "isIframe": false
+                },
+                "relatedNodes": [],
+                "impact": "moderate",
+                "message": "Some page content is not contained by landmarks"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": "moderate",
+            "html": "<section class=\"section_cs-title py-96px pb-20\"><div class=\"container-large w-container\"><div class=\"inner-hero\"><div><div class=\"base---medium text-red mb-20\">Case study</div><h1 class=\"heading-style-h2\">Transforming UNICEF's venture fund website with Drupal 9</h1></div></div></div></section>",
+            "target": [
+              ".section_cs-title"
+            ],
+            "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+          },
+          {
+            "any": [
+              {
+                "id": "region",
+                "data": {
+                  "isIframe": false
+                },
+                "relatedNodes": [],
+                "impact": "moderate",
+                "message": "Some page content is not contained by landmarks"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": "moderate",
+            "html": "<img src=\"https://cdn.prod.website-files.com/6470768de8327f36a7ae11a5/65311629b39efbd3833a84c7_cover.avif\" loading=\"eager\" alt=\"Transforming UNICEF's venture fund website with Drupal 9\" sizes=\"(max-width: 767px) 100vw, (max-width: 991px) 728px, 940px\" srcset=\"https://cdn.prod.website-files.com/6470768de8327f36a7ae11a5/65311629b39efbd3833a84c7_cover-p-500.avif 500w, https://cdn.prod.website-files.com/6470768de8327f36a7ae11a5/65311629b39efbd3833a84c7_cover-p-800.avif 800w, https://cdn.prod.website-files.com/6470768de8327f36a7ae11a5/65311629b39efbd3833a84c7_cover.avif 1376w\" class=\"media _2-1\">",
+            "target": [
+              "._2-1"
+            ],
+            "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+          },
+          {
+            "any": [
+              {
+                "id": "region",
+                "data": {
+                  "isIframe": false
+                },
+                "relatedNodes": [],
+                "impact": "moderate",
+                "message": "Some page content is not contained by landmarks"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": "moderate",
+            "html": "<div class=\"justify---between\">",
+            "target": [
+              ".justify---between"
+            ],
+            "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+          },
+          {
+            "any": [
+              {
+                "id": "region",
+                "data": {
+                  "isIframe": false
+                },
+                "relatedNodes": [],
+                "impact": "moderate",
+                "message": "Some page content is not contained by landmarks"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": "moderate",
+            "html": "<section class=\"section_cs-info py-96px\">",
+            "target": [
+              ".section_cs-info"
+            ],
+            "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+          },
+          {
+            "any": [
+              {
+                "id": "region",
+                "data": {
+                  "isIframe": false
+                },
+                "relatedNodes": [],
+                "impact": "moderate",
+                "message": "Some page content is not contained by landmarks"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": "moderate",
+            "html": "<div role=\"list\" class=\"cs-media-row w-dyn-items\">",
+            "target": [
+              ".cs-media-row"
+            ],
+            "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+          },
+          {
+            "any": [
+              {
+                "id": "region",
+                "data": {
+                  "isIframe": false
+                },
+                "relatedNodes": [],
+                "impact": "moderate",
+                "message": "Some page content is not contained by landmarks"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": "moderate",
+            "html": "<section class=\"section_cs-body py-96px\">",
+            "target": [
+              ".section_cs-body"
+            ],
+            "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+          },
+          {
+            "any": [
+              {
+                "id": "region",
+                "data": {
+                  "isIframe": false
+                },
+                "relatedNodes": [],
+                "impact": "moderate",
+                "message": "Some page content is not contained by landmarks"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": "moderate",
+            "html": "<div class=\"row justify---center\"><div class=\"heading-2-medium text-color-secondary mb-20\">Next case study</div></div>",
+            "target": [
+              ".section_cs-next-items > .w-layout-blockcontainer.w-container.container-large > .row.justify---center"
+            ],
+            "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+          },
+          {
+            "any": [
+              {
+                "id": "region",
+                "data": {
+                  "isIframe": false
+                },
+                "relatedNodes": [],
+                "impact": "moderate",
+                "message": "Some page content is not contained by landmarks"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": "moderate",
+            "html": "<div fs-cmsprevnext-element=\"next\" class=\"next-case-study-placeholder\">",
+            "target": [
+              ".next-case-study-placeholder"
+            ],
+            "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "url": "https://www.qed42.com/work/expanding-global-presence-european-bartending-school-drupal8",
+    "violations": [
+      {
+        "id": "aria-required-parent",
+        "impact": "critical",
+        "tags": [
+          "cat.aria",
+          "wcag2a",
+          "wcag131",
+          "EN-301-549",
+          "EN-9.1.3.1"
+        ],
+        "description": "Ensure elements with an ARIA role that require parent roles are contained by them",
+        "help": "Certain ARIA roles must be contained by particular parents",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/aria-required-parent?application=axeAPI",
+        "nodes": [
+          {
+            "any": [
+              {
+                "id": "aria-required-parent",
+                "data": [
+                  "list"
+                ],
+                "relatedNodes": [],
+                "impact": "critical",
+                "message": "Required ARIA parent role not present: list"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": "critical",
+            "html": "<div role=\"listitem\" class=\"justify---center w-dyn-item\">",
+            "target": [
+              ".next-case-study-placeholder > .justify---center.w-dyn-item[role=\"listitem\"]"
+            ],
+            "failureSummary": "Fix any of the following:\n  Required ARIA parent role not present: list"
+          }
+        ]
+      },
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "tags": [
+          "cat.color",
+          "wcag2aa",
+          "wcag143",
+          "TTv5",
+          "TT13.c",
+          "EN-301-549",
+          "EN-9.1.4.3",
+          "ACT"
+        ],
+        "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/color-contrast?application=axeAPI",
+        "nodes": [
+          {
+            "any": [
+              {
+                "id": "color-contrast",
+                "data": {
+                  "fgColor": "#ed1c24",
+                  "bgColor": "#ffffff",
+                  "contrastRatio": 4.38,
+                  "fontSize": "12.0pt (16px)",
+                  "fontWeight": "normal",
+                  "messageKey": null,
+                  "expectedContrastRatio": "4.5:1"
+                },
+                "relatedNodes": [
+                  {
+                    "html": "<body>",
+                    "target": [
+                      "body"
+                    ]
+                  }
+                ],
+                "impact": "serious",
+                "message": "Element has insufficient color contrast of 4.38 (foreground color: #ed1c24, background color: #ffffff, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": "serious",
+            "html": "<div class=\"base---medium text-red mb-20\">Case study</div>",
+            "target": [
+              ".text-red"
+            ],
+            "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 4.38 (foreground color: #ed1c24, background color: #ffffff, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+          }
+        ]
+      },
+      {
+        "id": "html-has-lang",
+        "impact": "serious",
+        "tags": [
+          "cat.language",
+          "wcag2a",
+          "wcag311",
+          "TTv5",
+          "TT11.a",
+          "EN-301-549",
+          "EN-9.3.1.1",
+          "ACT"
+        ],
+        "description": "Ensure every HTML document has a lang attribute",
+        "help": "<html> element must have a lang attribute",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/html-has-lang?application=axeAPI",
+        "nodes": [
+          {
+            "any": [
+              {
+                "id": "has-lang",
+                "data": {
+                  "messageKey": "noLang"
+                },
+                "relatedNodes": [],
+                "impact": "serious",
+                "message": "The <html> element does not have a lang attribute"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": "serious",
+            "html": "<html data-wf-domain=\"www.qed42.com\" data-wf-page=\"6582e3121ab8f7b9552a163f\" data-wf-site=\"647068d3c7b3fbdedc13dd4f\" data-wf-collection=\"6582e3121ab8f7b9552a169c\" data-wf-item-slug=\"expanding-global-presence-european-bartending-school-drupal8\" class=\"w-mod-js wf-plusjakartasans-n8-active wf-plusjakartasans-n4-active wf-plusjakartasans-n5-active wf-plusjakartasans-n6-active wf-kalam-n4-active wf-kalam-n7-active wf-courierprime-n4-active wf-plusjakartasans-i6-active wf-sourceserif4-n3-active wf-sourceserif4-n5-active wf-sourceserif4-n4-active wf-sourceserif4-n6-active wf-active w-mod-ix\">",
+            "target": [
+              "html"
+            ],
+            "failureSummary": "Fix any of the following:\n  The <html> element does not have a lang attribute"
+          }
+        ]
+      },
+      {
+        "id": "image-redundant-alt",
+        "impact": "minor",
+        "tags": [
+          "cat.text-alternatives",
+          "best-practice"
+        ],
+        "description": "Ensure image alternative is not repeated as text",
+        "help": "Alternative text of images should not be repeated as text",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/image-redundant-alt?application=axeAPI",
+        "nodes": [
+          {
+            "any": [],
+            "all": [],
+            "none": [
+              {
+                "id": "duplicate-img-label",
+                "data": null,
+                "relatedNodes": [],
+                "impact": "minor",
+                "message": "Element contains <img> element with alt text that duplicates existing text"
+              }
+            ],
+            "impact": "minor",
+            "html": "<img loading=\"lazy\" width=\"550\" height=\"280\" src=\"https://cdn.prod.website-files.com/6470768de8327f36a7ae11a5/685d53f87d6dced0647b63d0_employee-working-marketing-setting%201.avif\" alt=\"System-led performance with internal control for Kotak Securities\" sizes=\"(max-width: 767px) 100vw, 550px\" srcset=\"https://cdn.prod.website-files.com/6470768de8327f36a7ae11a5/685d53f87d6dced0647b63d0_employee-working-marketing-setting%201-p-500.avif 500w, https://cdn.prod.website-files.com/6470768de8327f36a7ae11a5/685d53f87d6dced0647b63d0_employee-working-marketing-setting%201-p-800.avif 800w, https://cdn.prod.website-files.com/6470768de8327f36a7ae11a5/685d53f87d6dced0647b63d0_employee-working-marketing-setting%201-p-1080.avif 1080w, https://cdn.prod.website-files.com/6470768de8327f36a7ae11a5/685d53f87d6dced0647b63d0_employee-working-marketing-setting%201-p-1600.avif 1600w, https://cdn.prod.website-files.com/6470768de8327f36a7ae11a5/685d53f87d6dced0647b63d0_employee-working-marketing-setting%201.avif 2751w\" class=\"media _4-3\">",
+            "target": [
+              ".next-case-study-placeholder > .justify---center.w-dyn-item[role=\"listitem\"] > .next-casestudy-item.w-inline-block > .max-width-432:nth-child(1) > ._4-3[width=\"550\"][height=\"280\"]"
+            ],
+            "failureSummary": "Fix all of the following:\n  Element contains <img> element with alt text that duplicates existing text"
+          }
+        ]
+      },
+      {
+        "id": "landmark-one-main",
+        "impact": "moderate",
+        "tags": [
+          "cat.semantics",
+          "best-practice"
+        ],
+        "description": "Ensure the document has a main landmark",
+        "help": "Document should have one main landmark",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/landmark-one-main?application=axeAPI",
+        "nodes": [
+          {
+            "any": [],
+            "all": [
+              {
+                "id": "page-has-main",
+                "data": null,
+                "relatedNodes": [],
+                "impact": "moderate",
+                "message": "Document does not have a main landmark"
+              }
+            ],
+            "none": [],
+            "impact": "moderate",
+            "html": "<html data-wf-domain=\"www.qed42.com\" data-wf-page=\"6582e3121ab8f7b9552a163f\" data-wf-site=\"647068d3c7b3fbdedc13dd4f\" data-wf-collection=\"6582e3121ab8f7b9552a169c\" data-wf-item-slug=\"expanding-global-presence-european-bartending-school-drupal8\" class=\"w-mod-js wf-plusjakartasans-n8-active wf-plusjakartasans-n4-active wf-plusjakartasans-n5-active wf-plusjakartasans-n6-active wf-kalam-n4-active wf-kalam-n7-active wf-courierprime-n4-active wf-plusjakartasans-i6-active wf-sourceserif4-n3-active wf-sourceserif4-n5-active wf-sourceserif4-n4-active wf-sourceserif4-n6-active wf-active w-mod-ix\">",
+            "target": [
+              "html"
+            ],
+            "failureSummary": "Fix all of the following:\n  Document does not have a main landmark"
+          }
+        ]
+      },
+      {
+        "id": "region",
+        "impact": "moderate",
+        "tags": [
+          "cat.keyboard",
+          "best-practice"
+        ],
+        "description": "Ensure all page content is contained by landmarks",
+        "help": "All page content should be contained by landmarks",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/region?application=axeAPI",
+        "nodes": [
+          {
+            "any": [
+              {
+                "id": "region",
+                "data": {
+                  "isIframe": false
+                },
+                "relatedNodes": [],
+                "impact": "moderate",
+                "message": "Some page content is not contained by landmarks"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": "moderate",
+            "html": "<div>",
+            "target": [
+              ".page-wrapper > div"
+            ],
+            "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+          },
+          {
+            "any": [
+              {
+                "id": "region",
+                "data": {
+                  "isIframe": false
+                },
+                "relatedNodes": [],
+                "impact": "moderate",
+                "message": "Some page content is not contained by landmarks"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": "moderate",
+            "html": "<section class=\"section_cs-title py-96px pb-20\">",
+            "target": [
+              ".section_cs-title"
+            ],
+            "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+          },
+          {
+            "any": [
+              {
+                "id": "region",
+                "data": {
+                  "isIframe": false
+                },
+                "relatedNodes": [],
+                "impact": "moderate",
+                "message": "Some page content is not contained by landmarks"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": "moderate",
+            "html": "<img src=\"https://cdn.prod.website-files.com/6470768de8327f36a7ae11a5/65312e4990f98fc5f7b6b30a_Banner%20image.avif\" loading=\"eager\" alt=\"Expanding global presence for the European Bartender School using Drupal 8\" sizes=\"(max-width: 767px) 100vw, (max-width: 991px) 728px, 940px\" srcset=\"https://cdn.prod.website-files.com/6470768de8327f36a7ae11a5/65312e4990f98fc5f7b6b30a_Banner%20image-p-500.avif 500w, https://cdn.prod.website-files.com/6470768de8327f36a7ae11a5/65312e4990f98fc5f7b6b30a_Banner%20image-p-800.avif 800w, https://cdn.prod.website-files.com/6470768de8327f36a7ae11a5/65312e4990f98fc5f7b6b30a_Banner%20image.avif 1376w\" class=\"media _2-1\">",
+            "target": [
+              "._2-1"
+            ],
+            "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+          },
+          {
+            "any": [
+              {
+                "id": "region",
+                "data": {
+                  "isIframe": false
+                },
+                "relatedNodes": [],
+                "impact": "moderate",
+                "message": "Some page content is not contained by landmarks"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": "moderate",
+            "html": "<div class=\"justify---between\">",
+            "target": [
+              ".justify---between"
+            ],
+            "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+          },
+          {
+            "any": [
+              {
+                "id": "region",
+                "data": {
+                  "isIframe": false
+                },
+                "relatedNodes": [],
+                "impact": "moderate",
+                "message": "Some page content is not contained by landmarks"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": "moderate",
+            "html": "<section class=\"section_cs-info py-96px\">",
+            "target": [
+              ".section_cs-info"
+            ],
+            "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+          },
+          {
+            "any": [
+              {
+                "id": "region",
+                "data": {
+                  "isIframe": false
+                },
+                "relatedNodes": [],
+                "impact": "moderate",
+                "message": "Some page content is not contained by landmarks"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": "moderate",
+            "html": "<div role=\"list\" class=\"cs-media-row w-dyn-items\">",
+            "target": [
+              ".cs-media-row"
+            ],
+            "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+          },
+          {
+            "any": [
+              {
+                "id": "region",
+                "data": {
+                  "isIframe": false
+                },
+                "relatedNodes": [],
+                "impact": "moderate",
+                "message": "Some page content is not contained by landmarks"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": "moderate",
+            "html": "<section class=\"section_cs-body py-96px\">",
+            "target": [
+              ".section_cs-body"
+            ],
+            "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+          },
+          {
+            "any": [
+              {
+                "id": "region",
+                "data": {
+                  "isIframe": false
+                },
+                "relatedNodes": [],
+                "impact": "moderate",
+                "message": "Some page content is not contained by landmarks"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": "moderate",
+            "html": "<section class=\"section_cs-testimonials py-96px\">",
+            "target": [
+              ".section_cs-testimonials"
+            ],
+            "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+          },
+          {
+            "any": [
+              {
+                "id": "region",
+                "data": {
+                  "isIframe": false
+                },
+                "relatedNodes": [],
+                "impact": "moderate",
+                "message": "Some page content is not contained by landmarks"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": "moderate",
+            "html": "<div class=\"row justify---center\"><div class=\"heading-2-medium text-color-secondary mb-20\">Next case study</div></div>",
+            "target": [
+              ".section_cs-next-items > .w-layout-blockcontainer.w-container.container-large > .row.justify---center"
+            ],
+            "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+          },
+          {
+            "any": [
+              {
+                "id": "region",
+                "data": {
+                  "isIframe": false
+                },
+                "relatedNodes": [],
+                "impact": "moderate",
+                "message": "Some page content is not contained by landmarks"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": "moderate",
+            "html": "<div fs-cmsprevnext-element=\"next\" class=\"next-case-study-placeholder\">",
+            "target": [
+              ".next-case-study-placeholder"
+            ],
+            "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "url": "https://www.qed42.com/work/national-kidney-foundations-drupal-7-to-10-migration-redefining-digital-operations-and-experience",
+    "violations": [
+      {
+        "id": "aria-required-parent",
+        "impact": "critical",
+        "tags": [
+          "cat.aria",
+          "wcag2a",
+          "wcag131",
+          "EN-301-549",
+          "EN-9.1.3.1"
+        ],
+        "description": "Ensure elements with an ARIA role that require parent roles are contained by them",
+        "help": "Certain ARIA roles must be contained by particular parents",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/aria-required-parent?application=axeAPI",
+        "nodes": [
+          {
+            "any": [
+              {
+                "id": "aria-required-parent",
+                "data": [
+                  "list"
+                ],
+                "relatedNodes": [],
+                "impact": "critical",
+                "message": "Required ARIA parent role not present: list"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": "critical",
+            "html": "<div role=\"listitem\" class=\"justify---center w-dyn-item\">",
+            "target": [
+              ".next-case-study-placeholder > .justify---center.w-dyn-item[role=\"listitem\"]"
+            ],
+            "failureSummary": "Fix any of the following:\n  Required ARIA parent role not present: list"
+          }
+        ]
+      },
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "tags": [
+          "cat.color",
+          "wcag2aa",
+          "wcag143",
+          "TTv5",
+          "TT13.c",
+          "EN-301-549",
+          "EN-9.1.4.3",
+          "ACT"
+        ],
+        "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/color-contrast?application=axeAPI",
+        "nodes": [
+          {
+            "any": [
+              {
+                "id": "color-contrast",
+                "data": {
+                  "fgColor": "#ed1c24",
+                  "bgColor": "#ffffff",
+                  "contrastRatio": 4.38,
+                  "fontSize": "12.0pt (16px)",
+                  "fontWeight": "normal",
+                  "messageKey": null,
+                  "expectedContrastRatio": "4.5:1"
+                },
+                "relatedNodes": [
+                  {
+                    "html": "<body>",
+                    "target": [
+                      "body"
+                    ]
+                  }
+                ],
+                "impact": "serious",
+                "message": "Element has insufficient color contrast of 4.38 (foreground color: #ed1c24, background color: #ffffff, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": "serious",
+            "html": "<div class=\"base---medium text-red mb-20\">Case study</div>",
+            "target": [
+              ".text-red"
+            ],
+            "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 4.38 (foreground color: #ed1c24, background color: #ffffff, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+          }
+        ]
+      },
+      {
+        "id": "html-has-lang",
+        "impact": "serious",
+        "tags": [
+          "cat.language",
+          "wcag2a",
+          "wcag311",
+          "TTv5",
+          "TT11.a",
+          "EN-301-549",
+          "EN-9.3.1.1",
+          "ACT"
+        ],
+        "description": "Ensure every HTML document has a lang attribute",
+        "help": "<html> element must have a lang attribute",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/html-has-lang?application=axeAPI",
+        "nodes": [
+          {
+            "any": [
+              {
+                "id": "has-lang",
+                "data": {
+                  "messageKey": "noLang"
+                },
+                "relatedNodes": [],
+                "impact": "serious",
+                "message": "The <html> element does not have a lang attribute"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": "serious",
+            "html": "<html data-wf-domain=\"www.qed42.com\" data-wf-page=\"6582e3121ab8f7b9552a163f\" data-wf-site=\"647068d3c7b3fbdedc13dd4f\" data-wf-collection=\"6582e3121ab8f7b9552a169c\" data-wf-item-slug=\"national-kidney-foundations-drupal-7-to-10-migration-redefining-digital-operations-and-experience\" class=\"w-mod-js wf-plusjakartasans-n6-active wf-plusjakartasans-n5-active wf-plusjakartasans-n4-active wf-plusjakartasans-n8-active wf-kalam-n4-active wf-kalam-n7-active wf-courierprime-n4-active wf-sourceserif4-n6-active wf-sourceserif4-n3-active wf-sourceserif4-n4-active wf-sourceserif4-n5-active wf-plusjakartasans-i6-active wf-active w-mod-ix\">",
+            "target": [
+              "html"
+            ],
+            "failureSummary": "Fix any of the following:\n  The <html> element does not have a lang attribute"
+          }
+        ]
+      },
+      {
+        "id": "image-redundant-alt",
+        "impact": "minor",
+        "tags": [
+          "cat.text-alternatives",
+          "best-practice"
+        ],
+        "description": "Ensure image alternative is not repeated as text",
+        "help": "Alternative text of images should not be repeated as text",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/image-redundant-alt?application=axeAPI",
+        "nodes": [
+          {
+            "any": [],
+            "all": [],
+            "none": [
+              {
+                "id": "duplicate-img-label",
+                "data": null,
+                "relatedNodes": [],
+                "impact": "minor",
+                "message": "Element contains <img> element with alt text that duplicates existing text"
+              }
+            ],
+            "impact": "minor",
+            "html": "<img loading=\"lazy\" width=\"550\" height=\"280\" src=\"https://cdn.prod.website-files.com/6470768de8327f36a7ae11a5/663332d42163c5e588e9f145_cover%20(1).avif\" alt=\"Interactive data visualization of climate hazards for the International Organization for Migration, UN\" sizes=\"(max-width: 767px) 100vw, 550px\" srcset=\"https://cdn.prod.website-files.com/6470768de8327f36a7ae11a5/663332d42163c5e588e9f145_cover%20(1)-p-500.avif 500w, https://cdn.prod.website-files.com/6470768de8327f36a7ae11a5/663332d42163c5e588e9f145_cover%20(1)-p-800.avif 800w, https://cdn.prod.website-files.com/6470768de8327f36a7ae11a5/663332d42163c5e588e9f145_cover%20(1)-p-1080.avif 1080w, https://cdn.prod.website-files.com/6470768de8327f36a7ae11a5/663332d42163c5e588e9f145_cover%20(1)-p-1600.avif 1600w, https://cdn.prod.website-files.com/6470768de8327f36a7ae11a5/663332d42163c5e588e9f145_cover%20(1)-p-2000.avif 2000w, https://cdn.prod.website-files.com/6470768de8327f36a7ae11a5/663332d42163c5e588e9f145_cover%20(1).avif 2752w\" class=\"media _4-3\">",
+            "target": [
+              ".next-case-study-placeholder > .justify---center.w-dyn-item[role=\"listitem\"] > .next-casestudy-item.w-inline-block > .max-width-432:nth-child(1) > ._4-3[width=\"550\"][height=\"280\"]"
+            ],
+            "failureSummary": "Fix all of the following:\n  Element contains <img> element with alt text that duplicates existing text"
+          }
+        ]
+      },
+      {
+        "id": "landmark-one-main",
+        "impact": "moderate",
+        "tags": [
+          "cat.semantics",
+          "best-practice"
+        ],
+        "description": "Ensure the document has a main landmark",
+        "help": "Document should have one main landmark",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/landmark-one-main?application=axeAPI",
+        "nodes": [
+          {
+            "any": [],
+            "all": [
+              {
+                "id": "page-has-main",
+                "data": null,
+                "relatedNodes": [],
+                "impact": "moderate",
+                "message": "Document does not have a main landmark"
+              }
+            ],
+            "none": [],
+            "impact": "moderate",
+            "html": "<html data-wf-domain=\"www.qed42.com\" data-wf-page=\"6582e3121ab8f7b9552a163f\" data-wf-site=\"647068d3c7b3fbdedc13dd4f\" data-wf-collection=\"6582e3121ab8f7b9552a169c\" data-wf-item-slug=\"national-kidney-foundations-drupal-7-to-10-migration-redefining-digital-operations-and-experience\" class=\"w-mod-js wf-plusjakartasans-n6-active wf-plusjakartasans-n5-active wf-plusjakartasans-n4-active wf-plusjakartasans-n8-active wf-kalam-n4-active wf-kalam-n7-active wf-courierprime-n4-active wf-sourceserif4-n6-active wf-sourceserif4-n3-active wf-sourceserif4-n4-active wf-sourceserif4-n5-active wf-plusjakartasans-i6-active wf-active w-mod-ix\">",
+            "target": [
+              "html"
+            ],
+            "failureSummary": "Fix all of the following:\n  Document does not have a main landmark"
+          }
+        ]
+      },
+      {
+        "id": "region",
+        "impact": "moderate",
+        "tags": [
+          "cat.keyboard",
+          "best-practice"
+        ],
+        "description": "Ensure all page content is contained by landmarks",
+        "help": "All page content should be contained by landmarks",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/region?application=axeAPI",
+        "nodes": [
+          {
+            "any": [
+              {
+                "id": "region",
+                "data": {
+                  "isIframe": false
+                },
+                "relatedNodes": [],
+                "impact": "moderate",
+                "message": "Some page content is not contained by landmarks"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": "moderate",
+            "html": "<div>",
+            "target": [
+              ".page-wrapper > div"
+            ],
+            "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+          },
+          {
+            "any": [
+              {
+                "id": "region",
+                "data": {
+                  "isIframe": false
+                },
+                "relatedNodes": [],
+                "impact": "moderate",
+                "message": "Some page content is not contained by landmarks"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": "moderate",
+            "html": "<section class=\"section_cs-title py-96px pb-20\">",
+            "target": [
+              ".section_cs-title"
+            ],
+            "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+          },
+          {
+            "any": [
+              {
+                "id": "region",
+                "data": {
+                  "isIframe": false
+                },
+                "relatedNodes": [],
+                "impact": "moderate",
+                "message": "Some page content is not contained by landmarks"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": "moderate",
+            "html": "<img src=\"https://cdn.prod.website-files.com/6470768de8327f36a7ae11a5/67179fb59b6bf064635f7a4d_beautiful-grandparents-couple-learning-use-digital-device%201.avif\" loading=\"eager\" alt=\"National Kidney Foundation’s Drupal 7 to 10 migration | Redefining digital operations and experience\" sizes=\"(max-width: 767px) 100vw, (max-width: 991px) 728px, 940px\" srcset=\"https://cdn.prod.website-files.com/6470768de8327f36a7ae11a5/67179fb59b6bf064635f7a4d_beautiful-grandparents-couple-learning-use-digital-device%201-p-500.avif 500w, https://cdn.prod.website-files.com/6470768de8327f36a7ae11a5/67179fb59b6bf064635f7a4d_beautiful-grandparents-couple-learning-use-digital-device%201-p-800.avif 800w, https://cdn.prod.website-files.com/6470768de8327f36a7ae11a5/67179fb59b6bf064635f7a4d_beautiful-grandparents-couple-learning-use-digital-device%201-p-1080.avif 1080w, https://cdn.prod.website-files.com/6470768de8327f36a7ae11a5/67179fb59b6bf064635f7a4d_beautiful-grandparents-couple-learning-use-digital-device%201.avif 2752w\" class=\"media _2-1\">",
+            "target": [
+              "._2-1"
+            ],
+            "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+          },
+          {
+            "any": [
+              {
+                "id": "region",
+                "data": {
+                  "isIframe": false
+                },
+                "relatedNodes": [],
+                "impact": "moderate",
+                "message": "Some page content is not contained by landmarks"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": "moderate",
+            "html": "<div class=\"justify---between\">",
+            "target": [
+              ".justify---between"
+            ],
+            "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+          },
+          {
+            "any": [
+              {
+                "id": "region",
+                "data": {
+                  "isIframe": false
+                },
+                "relatedNodes": [],
+                "impact": "moderate",
+                "message": "Some page content is not contained by landmarks"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": "moderate",
+            "html": "<section class=\"section_cs-info py-96px\">",
+            "target": [
+              ".section_cs-info"
+            ],
+            "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+          },
+          {
+            "any": [
+              {
+                "id": "region",
+                "data": {
+                  "isIframe": false
+                },
+                "relatedNodes": [],
+                "impact": "moderate",
+                "message": "Some page content is not contained by landmarks"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": "moderate",
+            "html": "<div role=\"list\" class=\"cs-media-row w-dyn-items\">",
+            "target": [
+              ".cs-media-row"
+            ],
+            "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+          },
+          {
+            "any": [
+              {
+                "id": "region",
+                "data": {
+                  "isIframe": false
+                },
+                "relatedNodes": [],
+                "impact": "moderate",
+                "message": "Some page content is not contained by landmarks"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": "moderate",
+            "html": "<section class=\"section_cs-body py-96px\">",
+            "target": [
+              ".section_cs-body"
+            ],
+            "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+          },
+          {
+            "any": [
+              {
+                "id": "region",
+                "data": {
+                  "isIframe": false
+                },
+                "relatedNodes": [],
+                "impact": "moderate",
+                "message": "Some page content is not contained by landmarks"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": "moderate",
+            "html": "<section class=\"section_cs-testimonials py-96px\">",
+            "target": [
+              ".section_cs-testimonials"
+            ],
+            "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+          },
+          {
+            "any": [
+              {
+                "id": "region",
+                "data": {
+                  "isIframe": false
+                },
+                "relatedNodes": [],
+                "impact": "moderate",
+                "message": "Some page content is not contained by landmarks"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": "moderate",
+            "html": "<div class=\"row justify---center\"><div class=\"heading-2-medium text-color-secondary mb-20\">Next case study</div></div>",
+            "target": [
+              ".section_cs-next-items > .w-layout-blockcontainer.w-container.container-large > .row.justify---center"
+            ],
+            "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+          },
+          {
+            "any": [
+              {
+                "id": "region",
+                "data": {
+                  "isIframe": false
+                },
+                "relatedNodes": [],
+                "impact": "moderate",
+                "message": "Some page content is not contained by landmarks"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": "moderate",
+            "html": "<div fs-cmsprevnext-element=\"next\" class=\"next-case-study-placeholder\">",
+            "target": [
+              ".next-case-study-placeholder"
+            ],
+            "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "url": "https://www.qed42.com/work/helping-buyers-shop-from-multiple-boutiques-at-one-place-headless-commerce",
+    "violations": [
+      {
+        "id": "aria-required-parent",
+        "impact": "critical",
+        "tags": [
+          "cat.aria",
+          "wcag2a",
+          "wcag131",
+          "EN-301-549",
+          "EN-9.1.3.1"
+        ],
+        "description": "Ensure elements with an ARIA role that require parent roles are contained by them",
+        "help": "Certain ARIA roles must be contained by particular parents",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/aria-required-parent?application=axeAPI",
+        "nodes": [
+          {
+            "any": [
+              {
+                "id": "aria-required-parent",
+                "data": [
+                  "list"
+                ],
+                "relatedNodes": [],
+                "impact": "critical",
+                "message": "Required ARIA parent role not present: list"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": "critical",
+            "html": "<div role=\"listitem\" class=\"justify---center w-dyn-item\">",
+            "target": [
+              ".next-case-study-placeholder > .justify---center.w-dyn-item[role=\"listitem\"]"
+            ],
+            "failureSummary": "Fix any of the following:\n  Required ARIA parent role not present: list"
+          }
+        ]
+      },
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "tags": [
+          "cat.color",
+          "wcag2aa",
+          "wcag143",
+          "TTv5",
+          "TT13.c",
+          "EN-301-549",
+          "EN-9.1.4.3",
+          "ACT"
+        ],
+        "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/color-contrast?application=axeAPI",
+        "nodes": [
+          {
+            "any": [
+              {
+                "id": "color-contrast",
+                "data": {
+                  "fgColor": "#ed1c24",
+                  "bgColor": "#ffffff",
+                  "contrastRatio": 4.38,
+                  "fontSize": "12.0pt (16px)",
+                  "fontWeight": "normal",
+                  "messageKey": null,
+                  "expectedContrastRatio": "4.5:1"
+                },
+                "relatedNodes": [
+                  {
+                    "html": "<body>",
+                    "target": [
+                      "body"
+                    ]
+                  }
+                ],
+                "impact": "serious",
+                "message": "Element has insufficient color contrast of 4.38 (foreground color: #ed1c24, background color: #ffffff, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": "serious",
+            "html": "<div class=\"base---medium text-red mb-20\">Case study</div>",
+            "target": [
+              ".text-red"
+            ],
+            "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 4.38 (foreground color: #ed1c24, background color: #ffffff, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+          }
+        ]
+      },
+      {
+        "id": "html-has-lang",
+        "impact": "serious",
+        "tags": [
+          "cat.language",
+          "wcag2a",
+          "wcag311",
+          "TTv5",
+          "TT11.a",
+          "EN-301-549",
+          "EN-9.3.1.1",
+          "ACT"
+        ],
+        "description": "Ensure every HTML document has a lang attribute",
+        "help": "<html> element must have a lang attribute",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/html-has-lang?application=axeAPI",
+        "nodes": [
+          {
+            "any": [
+              {
+                "id": "has-lang",
+                "data": {
+                  "messageKey": "noLang"
+                },
+                "relatedNodes": [],
+                "impact": "serious",
+                "message": "The <html> element does not have a lang attribute"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": "serious",
+            "html": "<html data-wf-domain=\"www.qed42.com\" data-wf-page=\"6582e3121ab8f7b9552a163f\" data-wf-site=\"647068d3c7b3fbdedc13dd4f\" data-wf-collection=\"6582e3121ab8f7b9552a169c\" data-wf-item-slug=\"helping-buyers-shop-from-multiple-boutiques-at-one-place-headless-commerce\" class=\"w-mod-js wf-plusjakartasans-n8-active wf-plusjakartasans-n6-active wf-plusjakartasans-n4-active wf-plusjakartasans-n5-active wf-kalam-n7-active wf-kalam-n4-active wf-courierprime-n4-active wf-sourceserif4-n3-active wf-sourceserif4-n5-active wf-sourceserif4-n4-active wf-sourceserif4-n6-active wf-plusjakartasans-i6-active wf-active w-mod-ix\">",
+            "target": [
+              "html"
+            ],
+            "failureSummary": "Fix any of the following:\n  The <html> element does not have a lang attribute"
+          }
+        ]
+      },
+      {
+        "id": "image-redundant-alt",
+        "impact": "minor",
+        "tags": [
+          "cat.text-alternatives",
+          "best-practice"
+        ],
+        "description": "Ensure image alternative is not repeated as text",
+        "help": "Alternative text of images should not be repeated as text",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/image-redundant-alt?application=axeAPI",
+        "nodes": [
+          {
+            "any": [],
+            "all": [],
+            "none": [
+              {
+                "id": "duplicate-img-label",
+                "data": null,
+                "relatedNodes": [],
+                "impact": "minor",
+                "message": "Element contains <img> element with alt text that duplicates existing text"
+              }
+            ],
+            "impact": "minor",
+            "html": "<img loading=\"lazy\" width=\"550\" height=\"280\" src=\"https://cdn.prod.website-files.com/6470768de8327f36a7ae11a5/65312e462f590291548eab2f_Teaser%20Image.avif\" alt=\"Expanding global presence for the European Bartender School using Drupal 8\" sizes=\"(max-width: 767px) 100vw, 550px\" srcset=\"https://cdn.prod.website-files.com/6470768de8327f36a7ae11a5/65312e462f590291548eab2f_Teaser%20Image-p-500.avif 500w, https://cdn.prod.website-files.com/6470768de8327f36a7ae11a5/65312e462f590291548eab2f_Teaser%20Image-p-800.avif 800w, https://cdn.prod.website-files.com/6470768de8327f36a7ae11a5/65312e462f590291548eab2f_Teaser%20Image.avif 1334w\" class=\"media _4-3\">",
+            "target": [
+              ".next-case-study-placeholder > .justify---center.w-dyn-item[role=\"listitem\"] > .next-casestudy-item.w-inline-block > .max-width-432:nth-child(1) > ._4-3[width=\"550\"][height=\"280\"]"
+            ],
+            "failureSummary": "Fix all of the following:\n  Element contains <img> element with alt text that duplicates existing text"
+          }
+        ]
+      },
+      {
+        "id": "landmark-one-main",
+        "impact": "moderate",
+        "tags": [
+          "cat.semantics",
+          "best-practice"
+        ],
+        "description": "Ensure the document has a main landmark",
+        "help": "Document should have one main landmark",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/landmark-one-main?application=axeAPI",
+        "nodes": [
+          {
+            "any": [],
+            "all": [
+              {
+                "id": "page-has-main",
+                "data": null,
+                "relatedNodes": [],
+                "impact": "moderate",
+                "message": "Document does not have a main landmark"
+              }
+            ],
+            "none": [],
+            "impact": "moderate",
+            "html": "<html data-wf-domain=\"www.qed42.com\" data-wf-page=\"6582e3121ab8f7b9552a163f\" data-wf-site=\"647068d3c7b3fbdedc13dd4f\" data-wf-collection=\"6582e3121ab8f7b9552a169c\" data-wf-item-slug=\"helping-buyers-shop-from-multiple-boutiques-at-one-place-headless-commerce\" class=\"w-mod-js wf-plusjakartasans-n8-active wf-plusjakartasans-n6-active wf-plusjakartasans-n4-active wf-plusjakartasans-n5-active wf-kalam-n7-active wf-kalam-n4-active wf-courierprime-n4-active wf-sourceserif4-n3-active wf-sourceserif4-n5-active wf-sourceserif4-n4-active wf-sourceserif4-n6-active wf-plusjakartasans-i6-active wf-active w-mod-ix\">",
+            "target": [
+              "html"
+            ],
+            "failureSummary": "Fix all of the following:\n  Document does not have a main landmark"
+          }
+        ]
+      },
+      {
+        "id": "region",
+        "impact": "moderate",
+        "tags": [
+          "cat.keyboard",
+          "best-practice"
+        ],
+        "description": "Ensure all page content is contained by landmarks",
+        "help": "All page content should be contained by landmarks",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/region?application=axeAPI",
+        "nodes": [
+          {
+            "any": [
+              {
+                "id": "region",
+                "data": {
+                  "isIframe": false
+                },
+                "relatedNodes": [],
+                "impact": "moderate",
+                "message": "Some page content is not contained by landmarks"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": "moderate",
+            "html": "<div>",
+            "target": [
+              ".page-wrapper > div"
+            ],
+            "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+          },
+          {
+            "any": [
+              {
+                "id": "region",
+                "data": {
+                  "isIframe": false
+                },
+                "relatedNodes": [],
+                "impact": "moderate",
+                "message": "Some page content is not contained by landmarks"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": "moderate",
+            "html": "<section class=\"section_cs-title py-96px pb-20\">",
+            "target": [
+              ".section_cs-title"
+            ],
+            "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+          },
+          {
+            "any": [
+              {
+                "id": "region",
+                "data": {
+                  "isIframe": false
+                },
+                "relatedNodes": [],
+                "impact": "moderate",
+                "message": "Some page content is not contained by landmarks"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": "moderate",
+            "html": "<img src=\"https://cdn.prod.website-files.com/6470768de8327f36a7ae11a5/6541e0811fd58ca09fb29af7_Banner%20image.avif\" loading=\"eager\" alt=\"Helping buyers shop from multiple boutiques in one place via headless commerce: STA\" sizes=\"(max-width: 767px) 100vw, (max-width: 991px) 728px, 940px\" srcset=\"https://cdn.prod.website-files.com/6470768de8327f36a7ae11a5/6541e0811fd58ca09fb29af7_Banner%20image-p-500.avif 500w, https://cdn.prod.website-files.com/6470768de8327f36a7ae11a5/6541e0811fd58ca09fb29af7_Banner%20image-p-800.avif 800w, https://cdn.prod.website-files.com/6470768de8327f36a7ae11a5/6541e0811fd58ca09fb29af7_Banner%20image.avif 1376w\" class=\"media _2-1\">",
+            "target": [
+              "._2-1"
+            ],
+            "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+          },
+          {
+            "any": [
+              {
+                "id": "region",
+                "data": {
+                  "isIframe": false
+                },
+                "relatedNodes": [],
+                "impact": "moderate",
+                "message": "Some page content is not contained by landmarks"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": "moderate",
+            "html": "<div class=\"justify---between\">",
+            "target": [
+              ".justify---between"
+            ],
+            "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+          },
+          {
+            "any": [
+              {
+                "id": "region",
+                "data": {
+                  "isIframe": false
+                },
+                "relatedNodes": [],
+                "impact": "moderate",
+                "message": "Some page content is not contained by landmarks"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": "moderate",
+            "html": "<section class=\"section_cs-info py-96px\">",
+            "target": [
+              ".section_cs-info"
+            ],
+            "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+          },
+          {
+            "any": [
+              {
+                "id": "region",
+                "data": {
+                  "isIframe": false
+                },
+                "relatedNodes": [],
+                "impact": "moderate",
+                "message": "Some page content is not contained by landmarks"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": "moderate",
+            "html": "<div role=\"list\" class=\"cs-media-row w-dyn-items\">",
+            "target": [
+              ".cs-media-row"
+            ],
+            "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+          },
+          {
+            "any": [
+              {
+                "id": "region",
+                "data": {
+                  "isIframe": false
+                },
+                "relatedNodes": [],
+                "impact": "moderate",
+                "message": "Some page content is not contained by landmarks"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": "moderate",
+            "html": "<section class=\"section_cs-body py-96px\">",
+            "target": [
+              ".section_cs-body"
+            ],
+            "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+          },
+          {
+            "any": [
+              {
+                "id": "region",
+                "data": {
+                  "isIframe": false
+                },
+                "relatedNodes": [],
+                "impact": "moderate",
+                "message": "Some page content is not contained by landmarks"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": "moderate",
+            "html": "<div class=\"row justify---center\"><div class=\"heading-2-medium text-color-secondary mb-20\">Next case study</div></div>",
+            "target": [
+              ".section_cs-next-items > .w-layout-blockcontainer.w-container.container-large > .row.justify---center"
+            ],
+            "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+          },
+          {
+            "any": [
+              {
+                "id": "region",
+                "data": {
+                  "isIframe": false
+                },
+                "relatedNodes": [],
+                "impact": "moderate",
+                "message": "Some page content is not contained by landmarks"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": "moderate",
+            "html": "<div fs-cmsprevnext-element=\"next\" class=\"next-case-study-placeholder\">",
+            "target": [
+              ".next-case-study-placeholder"
+            ],
+            "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "url": "https://www.qed42.com/work/unifying-multiple-brand-sites-for-global-hospitality-group-with-drupal9",
+    "violations": [
+      {
+        "id": "aria-required-parent",
+        "impact": "critical",
+        "tags": [
+          "cat.aria",
+          "wcag2a",
+          "wcag131",
+          "EN-301-549",
+          "EN-9.1.3.1"
+        ],
+        "description": "Ensure elements with an ARIA role that require parent roles are contained by them",
+        "help": "Certain ARIA roles must be contained by particular parents",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/aria-required-parent?application=axeAPI",
+        "nodes": [
+          {
+            "any": [
+              {
+                "id": "aria-required-parent",
+                "data": [
+                  "list"
+                ],
+                "relatedNodes": [],
+                "impact": "critical",
+                "message": "Required ARIA parent role not present: list"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": "critical",
+            "html": "<div role=\"listitem\" class=\"justify---center w-dyn-item\">",
+            "target": [
+              ".next-case-study-placeholder > .justify---center.w-dyn-item[role=\"listitem\"]"
+            ],
+            "failureSummary": "Fix any of the following:\n  Required ARIA parent role not present: list"
+          }
+        ]
+      },
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "tags": [
+          "cat.color",
+          "wcag2aa",
+          "wcag143",
+          "TTv5",
+          "TT13.c",
+          "EN-301-549",
+          "EN-9.1.4.3",
+          "ACT"
+        ],
+        "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/color-contrast?application=axeAPI",
+        "nodes": [
+          {
+            "any": [
+              {
+                "id": "color-contrast",
+                "data": {
+                  "fgColor": "#ed1c24",
+                  "bgColor": "#ffffff",
+                  "contrastRatio": 4.38,
+                  "fontSize": "12.0pt (16px)",
+                  "fontWeight": "normal",
+                  "messageKey": null,
+                  "expectedContrastRatio": "4.5:1"
+                },
+                "relatedNodes": [
+                  {
+                    "html": "<body>",
+                    "target": [
+                      "body"
+                    ]
+                  }
+                ],
+                "impact": "serious",
+                "message": "Element has insufficient color contrast of 4.38 (foreground color: #ed1c24, background color: #ffffff, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": "serious",
+            "html": "<div class=\"base---medium text-red mb-20\">Case study</div>",
+            "target": [
+              ".text-red"
+            ],
+            "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 4.38 (foreground color: #ed1c24, background color: #ffffff, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+          }
+        ]
+      },
+      {
+        "id": "html-has-lang",
+        "impact": "serious",
+        "tags": [
+          "cat.language",
+          "wcag2a",
+          "wcag311",
+          "TTv5",
+          "TT11.a",
+          "EN-301-549",
+          "EN-9.3.1.1",
+          "ACT"
+        ],
+        "description": "Ensure every HTML document has a lang attribute",
+        "help": "<html> element must have a lang attribute",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/html-has-lang?application=axeAPI",
+        "nodes": [
+          {
+            "any": [
+              {
+                "id": "has-lang",
+                "data": {
+                  "messageKey": "noLang"
+                },
+                "relatedNodes": [],
+                "impact": "serious",
+                "message": "The <html> element does not have a lang attribute"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": "serious",
+            "html": "<html data-wf-domain=\"www.qed42.com\" data-wf-page=\"6582e3121ab8f7b9552a163f\" data-wf-site=\"647068d3c7b3fbdedc13dd4f\" data-wf-collection=\"6582e3121ab8f7b9552a169c\" data-wf-item-slug=\"unifying-multiple-brand-sites-for-global-hospitality-group-with-drupal9\" class=\"w-mod-js wf-plusjakartasans-n8-active wf-plusjakartasans-n4-active wf-plusjakartasans-n5-active wf-plusjakartasans-n6-active wf-kalam-n4-active wf-courierprime-n4-active wf-sourceserif4-n4-active wf-sourceserif4-n3-active wf-sourceserif4-n6-active wf-sourceserif4-n5-active wf-kalam-n7-active wf-plusjakartasans-i6-active wf-active w-mod-ix\">",
+            "target": [
+              "html"
+            ],
+            "failureSummary": "Fix any of the following:\n  The <html> element does not have a lang attribute"
+          }
+        ]
+      },
+      {
+        "id": "image-redundant-alt",
+        "impact": "minor",
+        "tags": [
+          "cat.text-alternatives",
+          "best-practice"
+        ],
+        "description": "Ensure image alternative is not repeated as text",
+        "help": "Alternative text of images should not be repeated as text",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/image-redundant-alt?application=axeAPI",
+        "nodes": [
+          {
+            "any": [],
+            "all": [],
+            "none": [
+              {
+                "id": "duplicate-img-label",
+                "data": null,
+                "relatedNodes": [],
+                "impact": "minor",
+                "message": "Element contains <img> element with alt text that duplicates existing text"
+              }
+            ],
+            "impact": "minor",
+            "html": "<img loading=\"lazy\" width=\"550\" height=\"280\" src=\"https://cdn.prod.website-files.com/6470768de8327f36a7ae11a5/65549088d86817f8755c31a5_Teaser%20Image.avif\" alt=\"Launched 11 beer brands via platforming for SABMiller\" sizes=\"(max-width: 767px) 100vw, 550px\" srcset=\"https://cdn.prod.website-files.com/6470768de8327f36a7ae11a5/65549088d86817f8755c31a5_Teaser%20Image-p-500.avif 500w, https://cdn.prod.website-files.com/6470768de8327f36a7ae11a5/65549088d86817f8755c31a5_Teaser%20Image-p-800.avif 800w, https://cdn.prod.website-files.com/6470768de8327f36a7ae11a5/65549088d86817f8755c31a5_Teaser%20Image.avif 1334w\" class=\"media _4-3\">",
+            "target": [
+              ".next-case-study-placeholder > .justify---center.w-dyn-item[role=\"listitem\"] > .next-casestudy-item.w-inline-block > .max-width-432:nth-child(1) > ._4-3[width=\"550\"][height=\"280\"]"
+            ],
+            "failureSummary": "Fix all of the following:\n  Element contains <img> element with alt text that duplicates existing text"
+          }
+        ]
+      },
+      {
+        "id": "landmark-one-main",
+        "impact": "moderate",
+        "tags": [
+          "cat.semantics",
+          "best-practice"
+        ],
+        "description": "Ensure the document has a main landmark",
+        "help": "Document should have one main landmark",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/landmark-one-main?application=axeAPI",
+        "nodes": [
+          {
+            "any": [],
+            "all": [
+              {
+                "id": "page-has-main",
+                "data": null,
+                "relatedNodes": [],
+                "impact": "moderate",
+                "message": "Document does not have a main landmark"
+              }
+            ],
+            "none": [],
+            "impact": "moderate",
+            "html": "<html data-wf-domain=\"www.qed42.com\" data-wf-page=\"6582e3121ab8f7b9552a163f\" data-wf-site=\"647068d3c7b3fbdedc13dd4f\" data-wf-collection=\"6582e3121ab8f7b9552a169c\" data-wf-item-slug=\"unifying-multiple-brand-sites-for-global-hospitality-group-with-drupal9\" class=\"w-mod-js wf-plusjakartasans-n8-active wf-plusjakartasans-n4-active wf-plusjakartasans-n5-active wf-plusjakartasans-n6-active wf-kalam-n4-active wf-courierprime-n4-active wf-sourceserif4-n4-active wf-sourceserif4-n3-active wf-sourceserif4-n6-active wf-sourceserif4-n5-active wf-kalam-n7-active wf-plusjakartasans-i6-active wf-active w-mod-ix\">",
+            "target": [
+              "html"
+            ],
+            "failureSummary": "Fix all of the following:\n  Document does not have a main landmark"
+          }
+        ]
+      },
+      {
+        "id": "region",
+        "impact": "moderate",
+        "tags": [
+          "cat.keyboard",
+          "best-practice"
+        ],
+        "description": "Ensure all page content is contained by landmarks",
+        "help": "All page content should be contained by landmarks",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/region?application=axeAPI",
+        "nodes": [
+          {
+            "any": [
+              {
+                "id": "region",
+                "data": {
+                  "isIframe": false
+                },
+                "relatedNodes": [],
+                "impact": "moderate",
+                "message": "Some page content is not contained by landmarks"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": "moderate",
+            "html": "<div>",
+            "target": [
+              ".page-wrapper > div"
+            ],
+            "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+          },
+          {
+            "any": [
+              {
+                "id": "region",
+                "data": {
+                  "isIframe": false
+                },
+                "relatedNodes": [],
+                "impact": "moderate",
+                "message": "Some page content is not contained by landmarks"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": "moderate",
+            "html": "<section class=\"section_cs-title py-96px pb-20\">",
+            "target": [
+              ".section_cs-title"
+            ],
+            "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+          },
+          {
+            "any": [
+              {
+                "id": "region",
+                "data": {
+                  "isIframe": false
+                },
+                "relatedNodes": [],
+                "impact": "moderate",
+                "message": "Some page content is not contained by landmarks"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": "moderate",
+            "html": "<img src=\"https://cdn.prod.website-files.com/6470768de8327f36a7ae11a5/655d91da64eccb6da3c0af8b_cover.webp\" loading=\"eager\" alt=\"Unifying multiple brand sites for a hospitality group with Drupal 9\" class=\"media _2-1\">",
+            "target": [
+              "._2-1"
+            ],
+            "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+          },
+          {
+            "any": [
+              {
+                "id": "region",
+                "data": {
+                  "isIframe": false
+                },
+                "relatedNodes": [],
+                "impact": "moderate",
+                "message": "Some page content is not contained by landmarks"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": "moderate",
+            "html": "<div class=\"justify---between\">",
+            "target": [
+              ".justify---between"
+            ],
+            "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+          },
+          {
+            "any": [
+              {
+                "id": "region",
+                "data": {
+                  "isIframe": false
+                },
+                "relatedNodes": [],
+                "impact": "moderate",
+                "message": "Some page content is not contained by landmarks"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": "moderate",
+            "html": "<div><p class=\"subheading-2-semi mb-8px\">Focus</p><p class=\"text-size-regular text-color-secondary\">Upgrading to Drupal 9 for brand site consolidation, localized content, and real-time pricing API integration</p></div>",
+            "target": [
+              ".grid-2-col-info > div:nth-child(2)"
+            ],
+            "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+          },
+          {
+            "any": [
+              {
+                "id": "region",
+                "data": {
+                  "isIframe": false
+                },
+                "relatedNodes": [],
+                "impact": "moderate",
+                "message": "Some page content is not contained by landmarks"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": "moderate",
+            "html": "<div>",
+            "target": [
+              ".grid-2-col-info > div:nth-child(3)"
+            ],
+            "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+          },
+          {
+            "any": [
+              {
+                "id": "region",
+                "data": {
+                  "isIframe": false
+                },
+                "relatedNodes": [],
+                "impact": "moderate",
+                "message": "Some page content is not contained by landmarks"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": "moderate",
+            "html": "<div class=\"introduction\">",
+            "target": [
+              ".introduction"
+            ],
+            "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+          },
+          {
+            "any": [
+              {
+                "id": "region",
+                "data": {
+                  "isIframe": false
+                },
+                "relatedNodes": [],
+                "impact": "moderate",
+                "message": "Some page content is not contained by landmarks"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": "moderate",
+            "html": "<div role=\"list\" class=\"cs-media-row w-dyn-items\">",
+            "target": [
+              ".cs-media-row"
+            ],
+            "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+          },
+          {
+            "any": [
+              {
+                "id": "region",
+                "data": {
+                  "isIframe": false
+                },
+                "relatedNodes": [],
+                "impact": "moderate",
+                "message": "Some page content is not contained by landmarks"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": "moderate",
+            "html": "<section class=\"section_cs-body py-96px\">",
+            "target": [
+              ".section_cs-body"
+            ],
+            "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+          },
+          {
+            "any": [
+              {
+                "id": "region",
+                "data": {
+                  "isIframe": false
+                },
+                "relatedNodes": [],
+                "impact": "moderate",
+                "message": "Some page content is not contained by landmarks"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": "moderate",
+            "html": "<div class=\"row justify---center\"><div class=\"heading-2-medium text-color-secondary mb-20\">Next case study</div></div>",
+            "target": [
+              ".section_cs-next-items > .w-layout-blockcontainer.w-container.container-large > .row.justify---center"
+            ],
+            "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+          },
+          {
+            "any": [
+              {
+                "id": "region",
+                "data": {
+                  "isIframe": false
+                },
+                "relatedNodes": [],
+                "impact": "moderate",
+                "message": "Some page content is not contained by landmarks"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": "moderate",
+            "html": "<div fs-cmsprevnext-element=\"next\" class=\"next-case-study-placeholder\">",
+            "target": [
+              ".next-case-study-placeholder"
+            ],
+            "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "url": "https://www.qed42.com/work/restaurant-aggregator-web-mobile-interface-fueled-nodejs",
+    "violations": [
+      {
+        "id": "aria-required-parent",
+        "impact": "critical",
+        "tags": [
+          "cat.aria",
+          "wcag2a",
+          "wcag131",
+          "EN-301-549",
+          "EN-9.1.3.1"
+        ],
+        "description": "Ensure elements with an ARIA role that require parent roles are contained by them",
+        "help": "Certain ARIA roles must be contained by particular parents",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/aria-required-parent?application=axeAPI",
+        "nodes": [
+          {
+            "any": [
+              {
+                "id": "aria-required-parent",
+                "data": [
+                  "list"
+                ],
+                "relatedNodes": [],
+                "impact": "critical",
+                "message": "Required ARIA parent role not present: list"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": "critical",
+            "html": "<div role=\"listitem\" class=\"justify---center w-dyn-item\">",
+            "target": [
+              ".next-case-study-placeholder > .justify---center.w-dyn-item[role=\"listitem\"]"
+            ],
+            "failureSummary": "Fix any of the following:\n  Required ARIA parent role not present: list"
+          }
+        ]
+      },
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "tags": [
+          "cat.color",
+          "wcag2aa",
+          "wcag143",
+          "TTv5",
+          "TT13.c",
+          "EN-301-549",
+          "EN-9.1.4.3",
+          "ACT"
+        ],
+        "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/color-contrast?application=axeAPI",
+        "nodes": [
+          {
+            "any": [
+              {
+                "id": "color-contrast",
+                "data": {
+                  "fgColor": "#ed1c24",
+                  "bgColor": "#ffffff",
+                  "contrastRatio": 4.38,
+                  "fontSize": "12.0pt (16px)",
+                  "fontWeight": "normal",
+                  "messageKey": null,
+                  "expectedContrastRatio": "4.5:1"
+                },
+                "relatedNodes": [
+                  {
+                    "html": "<body>",
+                    "target": [
+                      "body"
+                    ]
+                  }
+                ],
+                "impact": "serious",
+                "message": "Element has insufficient color contrast of 4.38 (foreground color: #ed1c24, background color: #ffffff, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": "serious",
+            "html": "<div class=\"base---medium text-red mb-20\">Case study</div>",
+            "target": [
+              ".text-red"
+            ],
+            "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 4.38 (foreground color: #ed1c24, background color: #ffffff, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+          }
+        ]
+      },
+      {
+        "id": "html-has-lang",
+        "impact": "serious",
+        "tags": [
+          "cat.language",
+          "wcag2a",
+          "wcag311",
+          "TTv5",
+          "TT11.a",
+          "EN-301-549",
+          "EN-9.3.1.1",
+          "ACT"
+        ],
+        "description": "Ensure every HTML document has a lang attribute",
+        "help": "<html> element must have a lang attribute",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/html-has-lang?application=axeAPI",
+        "nodes": [
+          {
+            "any": [
+              {
+                "id": "has-lang",
+                "data": {
+                  "messageKey": "noLang"
+                },
+                "relatedNodes": [],
+                "impact": "serious",
+                "message": "The <html> element does not have a lang attribute"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": "serious",
+            "html": "<html data-wf-domain=\"www.qed42.com\" data-wf-page=\"6582e3121ab8f7b9552a163f\" data-wf-site=\"647068d3c7b3fbdedc13dd4f\" data-wf-collection=\"6582e3121ab8f7b9552a169c\" data-wf-item-slug=\"restaurant-aggregator-web-mobile-interface-fueled-nodejs\" class=\"w-mod-js wf-plusjakartasans-n6-active wf-plusjakartasans-n8-active wf-plusjakartasans-n4-active wf-plusjakartasans-n5-active wf-kalam-n4-active wf-kalam-n7-active wf-sourceserif4-n5-active wf-sourceserif4-n3-active wf-sourceserif4-n6-active wf-sourceserif4-n4-active wf-courierprime-n4-active wf-plusjakartasans-i6-active wf-active w-mod-ix\">",
+            "target": [
+              "html"
+            ],
+            "failureSummary": "Fix any of the following:\n  The <html> element does not have a lang attribute"
+          }
+        ]
+      },
+      {
+        "id": "image-redundant-alt",
+        "impact": "minor",
+        "tags": [
+          "cat.text-alternatives",
+          "best-practice"
+        ],
+        "description": "Ensure image alternative is not repeated as text",
+        "help": "Alternative text of images should not be repeated as text",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/image-redundant-alt?application=axeAPI",
+        "nodes": [
+          {
+            "any": [],
+            "all": [],
+            "none": [
+              {
+                "id": "duplicate-img-label",
+                "data": null,
+                "relatedNodes": [],
+                "impact": "minor",
+                "message": "Element contains <img> element with alt text that duplicates existing text"
+              }
+            ],
+            "impact": "minor",
+            "html": "<img loading=\"lazy\" width=\"550\" height=\"280\" src=\"https://cdn.prod.website-files.com/6470768de8327f36a7ae11a5/675a98b5af74c5f68e490521_Thumbnail-dark%20(1).avif\" alt=\"Transforming diabetes.org's digital experience with a multisite architecture\" sizes=\"(max-width: 767px) 100vw, 550px\" srcset=\"https://cdn.prod.website-files.com/6470768de8327f36a7ae11a5/675a98b5af74c5f68e490521_Thumbnail-dark%20(1)-p-500.avif 500w, https://cdn.prod.website-files.com/6470768de8327f36a7ae11a5/675a98b5af74c5f68e490521_Thumbnail-dark%20(1)-p-800.avif 800w, https://cdn.prod.website-files.com/6470768de8327f36a7ae11a5/675a98b5af74c5f68e490521_Thumbnail-dark%20(1).avif 1836w\" class=\"media _4-3\">",
+            "target": [
+              ".next-case-study-placeholder > .justify---center.w-dyn-item[role=\"listitem\"] > .next-casestudy-item.w-inline-block > .max-width-432:nth-child(1) > ._4-3[width=\"550\"][height=\"280\"]"
+            ],
+            "failureSummary": "Fix all of the following:\n  Element contains <img> element with alt text that duplicates existing text"
+          }
+        ]
+      },
+      {
+        "id": "landmark-one-main",
+        "impact": "moderate",
+        "tags": [
+          "cat.semantics",
+          "best-practice"
+        ],
+        "description": "Ensure the document has a main landmark",
+        "help": "Document should have one main landmark",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/landmark-one-main?application=axeAPI",
+        "nodes": [
+          {
+            "any": [],
+            "all": [
+              {
+                "id": "page-has-main",
+                "data": null,
+                "relatedNodes": [],
+                "impact": "moderate",
+                "message": "Document does not have a main landmark"
+              }
+            ],
+            "none": [],
+            "impact": "moderate",
+            "html": "<html data-wf-domain=\"www.qed42.com\" data-wf-page=\"6582e3121ab8f7b9552a163f\" data-wf-site=\"647068d3c7b3fbdedc13dd4f\" data-wf-collection=\"6582e3121ab8f7b9552a169c\" data-wf-item-slug=\"restaurant-aggregator-web-mobile-interface-fueled-nodejs\" class=\"w-mod-js wf-plusjakartasans-n6-active wf-plusjakartasans-n8-active wf-plusjakartasans-n4-active wf-plusjakartasans-n5-active wf-kalam-n4-active wf-kalam-n7-active wf-sourceserif4-n5-active wf-sourceserif4-n3-active wf-sourceserif4-n6-active wf-sourceserif4-n4-active wf-courierprime-n4-active wf-plusjakartasans-i6-active wf-active w-mod-ix\">",
+            "target": [
+              "html"
+            ],
+            "failureSummary": "Fix all of the following:\n  Document does not have a main landmark"
+          }
+        ]
+      },
+      {
+        "id": "region",
+        "impact": "moderate",
+        "tags": [
+          "cat.keyboard",
+          "best-practice"
+        ],
+        "description": "Ensure all page content is contained by landmarks",
+        "help": "All page content should be contained by landmarks",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/region?application=axeAPI",
+        "nodes": [
+          {
+            "any": [
+              {
+                "id": "region",
+                "data": {
+                  "isIframe": false
+                },
+                "relatedNodes": [],
+                "impact": "moderate",
+                "message": "Some page content is not contained by landmarks"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": "moderate",
+            "html": "<div>",
+            "target": [
+              ".page-wrapper > div"
+            ],
+            "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+          },
+          {
+            "any": [
+              {
+                "id": "region",
+                "data": {
+                  "isIframe": false
+                },
+                "relatedNodes": [],
+                "impact": "moderate",
+                "message": "Some page content is not contained by landmarks"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": "moderate",
+            "html": "<section class=\"section_cs-title py-96px pb-20\">",
+            "target": [
+              ".section_cs-title"
+            ],
+            "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+          },
+          {
+            "any": [
+              {
+                "id": "region",
+                "data": {
+                  "isIframe": false
+                },
+                "relatedNodes": [],
+                "impact": "moderate",
+                "message": "Some page content is not contained by landmarks"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": "moderate",
+            "html": "<img src=\"https://cdn.prod.website-files.com/6470768de8327f36a7ae11a5/65f18316de91cfe40019adc0_Cover.avif\" loading=\"eager\" alt=\"Restaurant aggregator web &amp; mobile interface fueled by NodeJS\" sizes=\"(max-width: 767px) 100vw, (max-width: 991px) 728px, 940px\" srcset=\"https://cdn.prod.website-files.com/6470768de8327f36a7ae11a5/65f18316de91cfe40019adc0_Cover-p-500.avif 500w, https://cdn.prod.website-files.com/6470768de8327f36a7ae11a5/65f18316de91cfe40019adc0_Cover-p-800.avif 800w, https://cdn.prod.website-files.com/6470768de8327f36a7ae11a5/65f18316de91cfe40019adc0_Cover-p-1080.avif 1080w, https://cdn.prod.website-files.com/6470768de8327f36a7ae11a5/65f18316de91cfe40019adc0_Cover.avif 1376w\" class=\"media _2-1\">",
+            "target": [
+              "._2-1"
+            ],
+            "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+          },
+          {
+            "any": [
+              {
+                "id": "region",
+                "data": {
+                  "isIframe": false
+                },
+                "relatedNodes": [],
+                "impact": "moderate",
+                "message": "Some page content is not contained by landmarks"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": "moderate",
+            "html": "<div class=\"justify---between\">",
+            "target": [
+              ".justify---between"
+            ],
+            "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+          },
+          {
+            "any": [
+              {
+                "id": "region",
+                "data": {
+                  "isIframe": false
+                },
+                "relatedNodes": [],
+                "impact": "moderate",
+                "message": "Some page content is not contained by landmarks"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": "moderate",
+            "html": "<section class=\"section_cs-info py-96px\">",
+            "target": [
+              ".section_cs-info"
+            ],
+            "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+          },
+          {
+            "any": [
+              {
+                "id": "region",
+                "data": {
+                  "isIframe": false
+                },
+                "relatedNodes": [],
+                "impact": "moderate",
+                "message": "Some page content is not contained by landmarks"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": "moderate",
+            "html": "<div role=\"list\" class=\"cs-media-row w-dyn-items\">",
+            "target": [
+              ".cs-media-row"
+            ],
+            "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+          },
+          {
+            "any": [
+              {
+                "id": "region",
+                "data": {
+                  "isIframe": false
+                },
+                "relatedNodes": [],
+                "impact": "moderate",
+                "message": "Some page content is not contained by landmarks"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": "moderate",
+            "html": "<section class=\"section_cs-body py-96px\">",
+            "target": [
+              ".section_cs-body"
+            ],
+            "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+          },
+          {
+            "any": [
+              {
+                "id": "region",
+                "data": {
+                  "isIframe": false
+                },
+                "relatedNodes": [],
+                "impact": "moderate",
+                "message": "Some page content is not contained by landmarks"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": "moderate",
+            "html": "<div class=\"row justify---center\"><div class=\"heading-2-medium text-color-secondary mb-20\">Next case study</div></div>",
+            "target": [
+              ".section_cs-next-items > .w-layout-blockcontainer.w-container.container-large > .row.justify---center"
+            ],
+            "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+          },
+          {
+            "any": [
+              {
+                "id": "region",
+                "data": {
+                  "isIframe": false
+                },
+                "relatedNodes": [],
+                "impact": "moderate",
+                "message": "Some page content is not contained by landmarks"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": "moderate",
+            "html": "<div fs-cmsprevnext-element=\"next\" class=\"next-case-study-placeholder\">",
+            "target": [
+              ".next-case-study-placeholder"
+            ],
+            "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "url": "https://www.qed42.com/work/drupal-multisite-powered-hcp-portal-for-a-fortune-500-pharma-company",
+    "violations": [
+      {
+        "id": "aria-required-parent",
+        "impact": "critical",
+        "tags": [
+          "cat.aria",
+          "wcag2a",
+          "wcag131",
+          "EN-301-549",
+          "EN-9.1.3.1"
+        ],
+        "description": "Ensure elements with an ARIA role that require parent roles are contained by them",
+        "help": "Certain ARIA roles must be contained by particular parents",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/aria-required-parent?application=axeAPI",
+        "nodes": [
+          {
+            "any": [
+              {
+                "id": "aria-required-parent",
+                "data": [
+                  "list"
+                ],
+                "relatedNodes": [],
+                "impact": "critical",
+                "message": "Required ARIA parent role not present: list"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": "critical",
+            "html": "<div role=\"listitem\" class=\"justify---center w-dyn-item\">",
+            "target": [
+              ".next-case-study-placeholder > .justify---center.w-dyn-item[role=\"listitem\"]"
+            ],
+            "failureSummary": "Fix any of the following:\n  Required ARIA parent role not present: list"
+          }
+        ]
+      },
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "tags": [
+          "cat.color",
+          "wcag2aa",
+          "wcag143",
+          "TTv5",
+          "TT13.c",
+          "EN-301-549",
+          "EN-9.1.4.3",
+          "ACT"
+        ],
+        "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/color-contrast?application=axeAPI",
+        "nodes": [
+          {
+            "any": [
+              {
+                "id": "color-contrast",
+                "data": {
+                  "fgColor": "#ed1c24",
+                  "bgColor": "#ffffff",
+                  "contrastRatio": 4.38,
+                  "fontSize": "12.0pt (16px)",
+                  "fontWeight": "normal",
+                  "messageKey": null,
+                  "expectedContrastRatio": "4.5:1"
+                },
+                "relatedNodes": [
+                  {
+                    "html": "<body>",
+                    "target": [
+                      "body"
+                    ]
+                  }
+                ],
+                "impact": "serious",
+                "message": "Element has insufficient color contrast of 4.38 (foreground color: #ed1c24, background color: #ffffff, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": "serious",
+            "html": "<div class=\"base---medium text-red mb-20\">Case study</div>",
+            "target": [
+              ".text-red"
+            ],
+            "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 4.38 (foreground color: #ed1c24, background color: #ffffff, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+          }
+        ]
+      },
+      {
+        "id": "html-has-lang",
+        "impact": "serious",
+        "tags": [
+          "cat.language",
+          "wcag2a",
+          "wcag311",
+          "TTv5",
+          "TT11.a",
+          "EN-301-549",
+          "EN-9.3.1.1",
+          "ACT"
+        ],
+        "description": "Ensure every HTML document has a lang attribute",
+        "help": "<html> element must have a lang attribute",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/html-has-lang?application=axeAPI",
+        "nodes": [
+          {
+            "any": [
+              {
+                "id": "has-lang",
+                "data": {
+                  "messageKey": "noLang"
+                },
+                "relatedNodes": [],
+                "impact": "serious",
+                "message": "The <html> element does not have a lang attribute"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": "serious",
+            "html": "<html data-wf-domain=\"www.qed42.com\" data-wf-page=\"6582e3121ab8f7b9552a163f\" data-wf-site=\"647068d3c7b3fbdedc13dd4f\" data-wf-collection=\"6582e3121ab8f7b9552a169c\" data-wf-item-slug=\"drupal-multisite-powered-hcp-portal-for-a-fortune-500-pharma-company\" class=\"w-mod-js w-mod-ix wf-plusjakartasans-n6-active wf-plusjakartasans-n8-active wf-plusjakartasans-n4-active wf-plusjakartasans-n5-active wf-kalam-n4-active wf-kalam-n7-active wf-courierprime-n4-active wf-sourceserif4-n3-active wf-sourceserif4-n4-active wf-sourceserif4-n6-active wf-sourceserif4-n5-active wf-plusjakartasans-i6-active wf-active\">",
+            "target": [
+              "html"
+            ],
+            "failureSummary": "Fix any of the following:\n  The <html> element does not have a lang attribute"
+          }
+        ]
+      },
+      {
+        "id": "image-redundant-alt",
+        "impact": "minor",
+        "tags": [
+          "cat.text-alternatives",
+          "best-practice"
+        ],
+        "description": "Ensure image alternative is not repeated as text",
+        "help": "Alternative text of images should not be repeated as text",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/image-redundant-alt?application=axeAPI",
+        "nodes": [
+          {
+            "any": [],
+            "all": [],
+            "none": [
+              {
+                "id": "duplicate-img-label",
+                "data": null,
+                "relatedNodes": [],
+                "impact": "minor",
+                "message": "Element contains <img> element with alt text that duplicates existing text"
+              }
+            ],
+            "impact": "minor",
+            "html": "<img loading=\"lazy\" width=\"550\" height=\"280\" src=\"https://cdn.prod.website-files.com/6470768de8327f36a7ae11a5/657020a1e2ae7c6ffad2f15c_Teaser%20Image.avif\" alt=\"Bringing 70 brands under one umbrella platform for the world's largest FMCG company\" sizes=\"(max-width: 767px) 100vw, 550px\" srcset=\"https://cdn.prod.website-files.com/6470768de8327f36a7ae11a5/657020a1e2ae7c6ffad2f15c_Teaser%20Image-p-500.avif 500w, https://cdn.prod.website-files.com/6470768de8327f36a7ae11a5/657020a1e2ae7c6ffad2f15c_Teaser%20Image-p-800.avif 800w, https://cdn.prod.website-files.com/6470768de8327f36a7ae11a5/657020a1e2ae7c6ffad2f15c_Teaser%20Image.avif 1334w\" class=\"media _4-3\">",
+            "target": [
+              ".next-case-study-placeholder > .justify---center.w-dyn-item[role=\"listitem\"] > .next-casestudy-item.w-inline-block > .max-width-432:nth-child(1) > ._4-3[width=\"550\"][height=\"280\"]"
+            ],
+            "failureSummary": "Fix all of the following:\n  Element contains <img> element with alt text that duplicates existing text"
+          }
+        ]
+      },
+      {
+        "id": "landmark-one-main",
+        "impact": "moderate",
+        "tags": [
+          "cat.semantics",
+          "best-practice"
+        ],
+        "description": "Ensure the document has a main landmark",
+        "help": "Document should have one main landmark",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/landmark-one-main?application=axeAPI",
+        "nodes": [
+          {
+            "any": [],
+            "all": [
+              {
+                "id": "page-has-main",
+                "data": null,
+                "relatedNodes": [],
+                "impact": "moderate",
+                "message": "Document does not have a main landmark"
+              }
+            ],
+            "none": [],
+            "impact": "moderate",
+            "html": "<html data-wf-domain=\"www.qed42.com\" data-wf-page=\"6582e3121ab8f7b9552a163f\" data-wf-site=\"647068d3c7b3fbdedc13dd4f\" data-wf-collection=\"6582e3121ab8f7b9552a169c\" data-wf-item-slug=\"drupal-multisite-powered-hcp-portal-for-a-fortune-500-pharma-company\" class=\"w-mod-js w-mod-ix wf-plusjakartasans-n6-active wf-plusjakartasans-n8-active wf-plusjakartasans-n4-active wf-plusjakartasans-n5-active wf-kalam-n4-active wf-kalam-n7-active wf-courierprime-n4-active wf-sourceserif4-n3-active wf-sourceserif4-n4-active wf-sourceserif4-n6-active wf-sourceserif4-n5-active wf-plusjakartasans-i6-active wf-active\">",
+            "target": [
+              "html"
+            ],
+            "failureSummary": "Fix all of the following:\n  Document does not have a main landmark"
+          }
+        ]
+      },
+      {
+        "id": "region",
+        "impact": "moderate",
+        "tags": [
+          "cat.keyboard",
+          "best-practice"
+        ],
+        "description": "Ensure all page content is contained by landmarks",
+        "help": "All page content should be contained by landmarks",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/region?application=axeAPI",
+        "nodes": [
+          {
+            "any": [
+              {
+                "id": "region",
+                "data": {
+                  "isIframe": false
+                },
+                "relatedNodes": [],
+                "impact": "moderate",
+                "message": "Some page content is not contained by landmarks"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": "moderate",
+            "html": "<div>",
+            "target": [
+              ".page-wrapper > div"
+            ],
+            "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+          },
+          {
+            "any": [
+              {
+                "id": "region",
+                "data": {
+                  "isIframe": false
+                },
+                "relatedNodes": [],
+                "impact": "moderate",
+                "message": "Some page content is not contained by landmarks"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": "moderate",
+            "html": "<section class=\"section_cs-title py-96px pb-20\">",
+            "target": [
+              ".section_cs-title"
+            ],
+            "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+          },
+          {
+            "any": [
+              {
+                "id": "region",
+                "data": {
+                  "isIframe": false
+                },
+                "relatedNodes": [],
+                "impact": "moderate",
+                "message": "Some page content is not contained by landmarks"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": "moderate",
+            "html": "<img src=\"https://cdn.prod.website-files.com/6470768de8327f36a7ae11a5/65719c08013e230929c5ff52_cover.avif\" loading=\"eager\" alt=\"Drupal multisite powered HCP portal for a Fortune 500 pharma company\" sizes=\"(max-width: 767px) 100vw, (max-width: 991px) 728px, 940px\" srcset=\"https://cdn.prod.website-files.com/6470768de8327f36a7ae11a5/65719c08013e230929c5ff52_cover-p-500.avif 500w, https://cdn.prod.website-files.com/6470768de8327f36a7ae11a5/65719c08013e230929c5ff52_cover-p-800.avif 800w, https://cdn.prod.website-files.com/6470768de8327f36a7ae11a5/65719c08013e230929c5ff52_cover.avif 1376w\" class=\"media _2-1\">",
+            "target": [
+              "._2-1"
+            ],
+            "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+          },
+          {
+            "any": [
+              {
+                "id": "region",
+                "data": {
+                  "isIframe": false
+                },
+                "relatedNodes": [],
+                "impact": "moderate",
+                "message": "Some page content is not contained by landmarks"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": "moderate",
+            "html": "<div class=\"justify---between\">",
+            "target": [
+              ".justify---between"
+            ],
+            "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+          },
+          {
+            "any": [
+              {
+                "id": "region",
+                "data": {
+                  "isIframe": false
+                },
+                "relatedNodes": [],
+                "impact": "moderate",
+                "message": "Some page content is not contained by landmarks"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": "moderate",
+            "html": "<div><p class=\"subheading-2-semi mb-8px\">Focus</p><p class=\"text-size-regular text-color-secondary\">Drupal multisite platform - to provide HCPs with easy access to high-value medical resources</p></div>",
+            "target": [
+              ".grid-2-col-info > div:nth-child(2)"
+            ],
+            "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+          },
+          {
+            "any": [
+              {
+                "id": "region",
+                "data": {
+                  "isIframe": false
+                },
+                "relatedNodes": [],
+                "impact": "moderate",
+                "message": "Some page content is not contained by landmarks"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": "moderate",
+            "html": "<div>",
+            "target": [
+              ".grid-2-col-info > div:nth-child(3)"
+            ],
+            "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+          },
+          {
+            "any": [
+              {
+                "id": "region",
+                "data": {
+                  "isIframe": false
+                },
+                "relatedNodes": [],
+                "impact": "moderate",
+                "message": "Some page content is not contained by landmarks"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": "moderate",
+            "html": "<div class=\"introduction\">",
+            "target": [
+              ".introduction"
+            ],
+            "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+          },
+          {
+            "any": [
+              {
+                "id": "region",
+                "data": {
+                  "isIframe": false
+                },
+                "relatedNodes": [],
+                "impact": "moderate",
+                "message": "Some page content is not contained by landmarks"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": "moderate",
+            "html": "<div role=\"list\" class=\"cs-media-row w-dyn-items\">",
+            "target": [
+              ".cs-media-row"
+            ],
+            "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+          },
+          {
+            "any": [
+              {
+                "id": "region",
+                "data": {
+                  "isIframe": false
+                },
+                "relatedNodes": [],
+                "impact": "moderate",
+                "message": "Some page content is not contained by landmarks"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": "moderate",
+            "html": "<section class=\"section_cs-body py-96px\">",
+            "target": [
+              ".section_cs-body"
+            ],
+            "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+          },
+          {
+            "any": [
+              {
+                "id": "region",
+                "data": {
+                  "isIframe": false
+                },
+                "relatedNodes": [],
+                "impact": "moderate",
+                "message": "Some page content is not contained by landmarks"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": "moderate",
+            "html": "<div class=\"row justify---center\"><div class=\"heading-2-medium text-color-secondary mb-20\">Next case study</div></div>",
+            "target": [
+              ".section_cs-next-items > .w-layout-blockcontainer.w-container.container-large > .row.justify---center"
+            ],
+            "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+          },
+          {
+            "any": [
+              {
+                "id": "region",
+                "data": {
+                  "isIframe": false
+                },
+                "relatedNodes": [],
+                "impact": "moderate",
+                "message": "Some page content is not contained by landmarks"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": "moderate",
+            "html": "<div class=\"max-width-432\">",
+            "target": [
+              ".next-case-study-placeholder > .justify---center.w-dyn-item[role=\"listitem\"] > .next-casestudy-item.w-inline-block > .max-width-432:nth-child(1)"
+            ],
+            "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+          },
+          {
+            "any": [
+              {
+                "id": "region",
+                "data": {
+                  "isIframe": false
+                },
+                "relatedNodes": [],
+                "impact": "moderate",
+                "message": "Some page content is not contained by landmarks"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": "moderate",
+            "html": "<p class=\"heading-style-h4 semibold text-black\">Bringing 70 brands under one umbrella platform for the world's largest FMCG company</p>",
+            "target": [
+              ".next-case-study-placeholder > .justify---center.w-dyn-item[role=\"listitem\"] > .next-casestudy-item.w-inline-block > .max-width-432:nth-child(3) > .heading-style-h4.text-black.semibold"
+            ],
+            "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "url": "https://www.qed42.com/work/overhauling-the-digital-landscape-of-ada-with-drupal-10-multisite-architecture",
+    "violations": [
+      {
+        "id": "aria-required-parent",
+        "impact": "critical",
+        "tags": [
+          "cat.aria",
+          "wcag2a",
+          "wcag131",
+          "EN-301-549",
+          "EN-9.1.3.1"
+        ],
+        "description": "Ensure elements with an ARIA role that require parent roles are contained by them",
+        "help": "Certain ARIA roles must be contained by particular parents",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/aria-required-parent?application=axeAPI",
+        "nodes": [
+          {
+            "any": [
+              {
+                "id": "aria-required-parent",
+                "data": [
+                  "list"
+                ],
+                "relatedNodes": [],
+                "impact": "critical",
+                "message": "Required ARIA parent role not present: list"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": "critical",
+            "html": "<div role=\"listitem\" class=\"justify---center w-dyn-item\">",
+            "target": [
+              ".next-case-study-placeholder > .justify---center.w-dyn-item[role=\"listitem\"]"
+            ],
+            "failureSummary": "Fix any of the following:\n  Required ARIA parent role not present: list"
+          }
+        ]
+      },
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "tags": [
+          "cat.color",
+          "wcag2aa",
+          "wcag143",
+          "TTv5",
+          "TT13.c",
+          "EN-301-549",
+          "EN-9.1.4.3",
+          "ACT"
+        ],
+        "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/color-contrast?application=axeAPI",
+        "nodes": [
+          {
+            "any": [
+              {
+                "id": "color-contrast",
+                "data": {
+                  "fgColor": "#ed1c24",
+                  "bgColor": "#ffffff",
+                  "contrastRatio": 4.38,
+                  "fontSize": "12.0pt (16px)",
+                  "fontWeight": "normal",
+                  "messageKey": null,
+                  "expectedContrastRatio": "4.5:1"
+                },
+                "relatedNodes": [
+                  {
+                    "html": "<body>",
+                    "target": [
+                      "body"
+                    ]
+                  }
+                ],
+                "impact": "serious",
+                "message": "Element has insufficient color contrast of 4.38 (foreground color: #ed1c24, background color: #ffffff, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": "serious",
+            "html": "<div class=\"base---medium text-red mb-20\">Case study</div>",
+            "target": [
+              ".text-red.mb-20.base---medium"
+            ],
+            "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 4.38 (foreground color: #ed1c24, background color: #ffffff, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "any": [
+              {
+                "id": "color-contrast",
+                "data": {
+                  "fgColor": "#ed1c24",
+                  "bgColor": "#ffffff",
+                  "contrastRatio": 4.38,
+                  "fontSize": "12.0pt (16px)",
+                  "fontWeight": "normal",
+                  "messageKey": null,
+                  "expectedContrastRatio": "4.5:1"
+                },
+                "relatedNodes": [
+                  {
+                    "html": "<body>",
+                    "target": [
+                      "body"
+                    ]
+                  }
+                ],
+                "impact": "serious",
+                "message": "Element has insufficient color contrast of 4.38 (foreground color: #ed1c24, background color: #ffffff, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": "serious",
+            "html": "<a href=\"https://diabetes.org/\" target=\"_blank\" class=\"button-link text-red mt-3-25 project-link w-button\">Live website</a>",
+            "target": [
+              ".button-link"
+            ],
+            "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 4.38 (foreground color: #ed1c24, background color: #ffffff, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+          }
+        ]
+      },
+      {
+        "id": "html-has-lang",
+        "impact": "serious",
+        "tags": [
+          "cat.language",
+          "wcag2a",
+          "wcag311",
+          "TTv5",
+          "TT11.a",
+          "EN-301-549",
+          "EN-9.3.1.1",
+          "ACT"
+        ],
+        "description": "Ensure every HTML document has a lang attribute",
+        "help": "<html> element must have a lang attribute",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/html-has-lang?application=axeAPI",
+        "nodes": [
+          {
+            "any": [
+              {
+                "id": "has-lang",
+                "data": {
+                  "messageKey": "noLang"
+                },
+                "relatedNodes": [],
+                "impact": "serious",
+                "message": "The <html> element does not have a lang attribute"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": "serious",
+            "html": "<html data-wf-domain=\"www.qed42.com\" data-wf-page=\"6582e3121ab8f7b9552a163f\" data-wf-site=\"647068d3c7b3fbdedc13dd4f\" data-wf-collection=\"6582e3121ab8f7b9552a169c\" data-wf-item-slug=\"overhauling-the-digital-landscape-of-ada-with-drupal-10-multisite-architecture\" class=\"w-mod-js w-mod-ix wf-plusjakartasans-n4-active wf-plusjakartasans-n8-active wf-plusjakartasans-n6-active wf-plusjakartasans-n5-active wf-kalam-n4-active wf-kalam-n7-active wf-courierprime-n4-active wf-sourceserif4-n6-active wf-sourceserif4-n4-active wf-sourceserif4-n5-active wf-sourceserif4-n3-active wf-plusjakartasans-i6-active wf-active\">",
+            "target": [
+              "html"
+            ],
+            "failureSummary": "Fix any of the following:\n  The <html> element does not have a lang attribute"
+          }
+        ]
+      },
+      {
+        "id": "image-redundant-alt",
+        "impact": "minor",
+        "tags": [
+          "cat.text-alternatives",
+          "best-practice"
+        ],
+        "description": "Ensure image alternative is not repeated as text",
+        "help": "Alternative text of images should not be repeated as text",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/image-redundant-alt?application=axeAPI",
+        "nodes": [
+          {
+            "any": [],
+            "all": [],
+            "none": [
+              {
+                "id": "duplicate-img-label",
+                "data": null,
+                "relatedNodes": [],
+                "impact": "minor",
+                "message": "Element contains <img> element with alt text that duplicates existing text"
+              }
+            ],
+            "impact": "minor",
+            "html": "<img loading=\"lazy\" width=\"550\" height=\"280\" src=\"https://cdn.prod.website-files.com/6470768de8327f36a7ae11a5/65719c05d7b1a366e10e12eb_Teaser%20Image.avif\" alt=\"Drupal multisite powered HCP portal for a Fortune 500 pharma company\" sizes=\"(max-width: 767px) 100vw, 550px\" srcset=\"https://cdn.prod.website-files.com/6470768de8327f36a7ae11a5/65719c05d7b1a366e10e12eb_Teaser%20Image-p-500.avif 500w, https://cdn.prod.website-files.com/6470768de8327f36a7ae11a5/65719c05d7b1a366e10e12eb_Teaser%20Image-p-800.avif 800w, https://cdn.prod.website-files.com/6470768de8327f36a7ae11a5/65719c05d7b1a366e10e12eb_Teaser%20Image.avif 1334w\" class=\"media _4-3\">",
+            "target": [
+              ".next-case-study-placeholder > .justify---center.w-dyn-item[role=\"listitem\"] > .next-casestudy-item.w-inline-block > .max-width-432:nth-child(1) > ._4-3[width=\"550\"][height=\"280\"]"
+            ],
+            "failureSummary": "Fix all of the following:\n  Element contains <img> element with alt text that duplicates existing text"
+          }
+        ]
+      },
+      {
+        "id": "landmark-one-main",
+        "impact": "moderate",
+        "tags": [
+          "cat.semantics",
+          "best-practice"
+        ],
+        "description": "Ensure the document has a main landmark",
+        "help": "Document should have one main landmark",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/landmark-one-main?application=axeAPI",
+        "nodes": [
+          {
+            "any": [],
+            "all": [
+              {
+                "id": "page-has-main",
+                "data": null,
+                "relatedNodes": [],
+                "impact": "moderate",
+                "message": "Document does not have a main landmark"
+              }
+            ],
+            "none": [],
+            "impact": "moderate",
+            "html": "<html data-wf-domain=\"www.qed42.com\" data-wf-page=\"6582e3121ab8f7b9552a163f\" data-wf-site=\"647068d3c7b3fbdedc13dd4f\" data-wf-collection=\"6582e3121ab8f7b9552a169c\" data-wf-item-slug=\"overhauling-the-digital-landscape-of-ada-with-drupal-10-multisite-architecture\" class=\"w-mod-js w-mod-ix wf-plusjakartasans-n4-active wf-plusjakartasans-n8-active wf-plusjakartasans-n6-active wf-plusjakartasans-n5-active wf-kalam-n4-active wf-kalam-n7-active wf-courierprime-n4-active wf-sourceserif4-n6-active wf-sourceserif4-n4-active wf-sourceserif4-n5-active wf-sourceserif4-n3-active wf-plusjakartasans-i6-active wf-active\">",
+            "target": [
+              "html"
+            ],
+            "failureSummary": "Fix all of the following:\n  Document does not have a main landmark"
+          }
+        ]
+      },
+      {
+        "id": "region",
+        "impact": "moderate",
+        "tags": [
+          "cat.keyboard",
+          "best-practice"
+        ],
+        "description": "Ensure all page content is contained by landmarks",
+        "help": "All page content should be contained by landmarks",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/region?application=axeAPI",
+        "nodes": [
+          {
+            "any": [
+              {
+                "id": "region",
+                "data": {
+                  "isIframe": false
+                },
+                "relatedNodes": [],
+                "impact": "moderate",
+                "message": "Some page content is not contained by landmarks"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": "moderate",
+            "html": "<div>",
+            "target": [
+              ".page-wrapper > div"
+            ],
+            "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+          },
+          {
+            "any": [
+              {
+                "id": "region",
+                "data": {
+                  "isIframe": false
+                },
+                "relatedNodes": [],
+                "impact": "moderate",
+                "message": "Some page content is not contained by landmarks"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": "moderate",
+            "html": "<section class=\"section_cs-title py-96px pb-20\">",
+            "target": [
+              ".section_cs-title"
+            ],
+            "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+          },
+          {
+            "any": [
+              {
+                "id": "region",
+                "data": {
+                  "isIframe": false
+                },
+                "relatedNodes": [],
+                "impact": "moderate",
+                "message": "Some page content is not contained by landmarks"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": "moderate",
+            "html": "<img src=\"https://cdn.prod.website-files.com/6470768de8327f36a7ae11a5/675a98bcff3ee2ccc583d3dd_cover-dark%20(1).avif\" loading=\"eager\" alt=\"Transforming diabetes.org's digital experience with a multisite architecture\" sizes=\"(max-width: 767px) 100vw, (max-width: 991px) 728px, 940px\" srcset=\"https://cdn.prod.website-files.com/6470768de8327f36a7ae11a5/675a98bcff3ee2ccc583d3dd_cover-dark%20(1)-p-500.avif 500w, https://cdn.prod.website-files.com/6470768de8327f36a7ae11a5/675a98bcff3ee2ccc583d3dd_cover-dark%20(1)-p-800.avif 800w, https://cdn.prod.website-files.com/6470768de8327f36a7ae11a5/675a98bcff3ee2ccc583d3dd_cover-dark%20(1)-p-1080.avif 1080w, https://cdn.prod.website-files.com/6470768de8327f36a7ae11a5/675a98bcff3ee2ccc583d3dd_cover-dark%20(1).avif 2752w\" class=\"media _2-1\">",
+            "target": [
+              "._2-1"
+            ],
+            "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+          },
+          {
+            "any": [
+              {
+                "id": "region",
+                "data": {
+                  "isIframe": false
+                },
+                "relatedNodes": [],
+                "impact": "moderate",
+                "message": "Some page content is not contained by landmarks"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": "moderate",
+            "html": "<div class=\"justify---between\">",
+            "target": [
+              ".justify---between"
+            ],
+            "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+          },
+          {
+            "any": [
+              {
+                "id": "region",
+                "data": {
+                  "isIframe": false
+                },
+                "relatedNodes": [],
+                "impact": "moderate",
+                "message": "Some page content is not contained by landmarks"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": "moderate",
+            "html": "<section class=\"section_cs-info py-96px\">",
+            "target": [
+              ".section_cs-info"
+            ],
+            "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+          },
+          {
+            "any": [
+              {
+                "id": "region",
+                "data": {
+                  "isIframe": false
+                },
+                "relatedNodes": [],
+                "impact": "moderate",
+                "message": "Some page content is not contained by landmarks"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": "moderate",
+            "html": "<div role=\"list\" class=\"cs-media-row w-dyn-items\">",
+            "target": [
+              ".cs-media-row"
+            ],
+            "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+          },
+          {
+            "any": [
+              {
+                "id": "region",
+                "data": {
+                  "isIframe": false
+                },
+                "relatedNodes": [],
+                "impact": "moderate",
+                "message": "Some page content is not contained by landmarks"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": "moderate",
+            "html": "<section class=\"section_cs-body py-96px\">",
+            "target": [
+              ".section_cs-body"
+            ],
+            "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+          },
+          {
+            "any": [
+              {
+                "id": "region",
+                "data": {
+                  "isIframe": false
+                },
+                "relatedNodes": [],
+                "impact": "moderate",
+                "message": "Some page content is not contained by landmarks"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": "moderate",
+            "html": "<div class=\"row justify---center\"><div class=\"heading-2-medium text-color-secondary mb-20\">Next case study</div></div>",
+            "target": [
+              ".section_cs-next-items > .w-layout-blockcontainer.w-container.container-large > .row.justify---center"
+            ],
+            "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+          },
+          {
+            "any": [
+              {
+                "id": "region",
+                "data": {
+                  "isIframe": false
+                },
+                "relatedNodes": [],
+                "impact": "moderate",
+                "message": "Some page content is not contained by landmarks"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": "moderate",
+            "html": "<div class=\"max-width-432\">",
+            "target": [
+              ".next-case-study-placeholder > .justify---center.w-dyn-item[role=\"listitem\"] > .next-casestudy-item.w-inline-block > .max-width-432:nth-child(1)"
+            ],
+            "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+          },
+          {
+            "any": [
+              {
+                "id": "region",
+                "data": {
+                  "isIframe": false
+                },
+                "relatedNodes": [],
+                "impact": "moderate",
+                "message": "Some page content is not contained by landmarks"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": "moderate",
+            "html": "<p class=\"heading-style-h4 semibold text-black\">Drupal multisite powered HCP portal for a Fortune 500 pharma company</p>",
+            "target": [
+              ".next-case-study-placeholder > .justify---center.w-dyn-item[role=\"listitem\"] > .next-casestudy-item.w-inline-block > .max-width-432:nth-child(3) > .heading-style-h4.semibold.text-black"
+            ],
+            "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+          }
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,818 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Accessibility Report</title>
+<style>
+html, body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  padding: 20px 50px;
+  background: #f9f9f9;
+  color: #333;
+}
+h1 {
+  color: #2c3e50;
+  border-bottom: 2px solid #ddd;
+  padding-bottom: 5px;
+}
+h2 {
+  color: #34495e;
+}
+.no-violations {
+  color: green;
+  font-weight: bold;
+}
+code {
+  background: #f0f0f0;
+  padding: 2px 4px;
+  border-radius: 3px;
+  word-break: break-word;
+}
+.table-wrapper {
+  overflow-x: auto;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+th {
+  background: #3498db;
+  color: white;
+  font-weight: bold;
+  padding: 6px;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+td, th {
+  border: 1px solid #ccc;
+  padding: 6px;
+  vertical-align: top;
+  font-size: 0.9em;
+  word-wrap: break-word;
+}
+tr.impact-critical { background: #f8d7da; }
+tr.impact-serious { background: #f5c6cb; }
+tr.impact-moderate { background: #fff3cd; }
+tr.impact-minor { background: #d1ecf1; }
+tr.impact-unknown { background: #eee; }
+
+/* Column widths */
+th:nth-child(1), td:nth-child(1) { width: 10%; }
+th:nth-child(2), td:nth-child(2) { width: 10%; }
+th:nth-child(3), td:nth-child(3) { width: 25%; }
+th:nth-child(4), td:nth-child(4) { width: 25%; }
+th:nth-child(5), td:nth-child(5) { width: 20%; }
+th:nth-child(6), td:nth-child(6) { width: 10%; }
+
+details summary {
+  cursor: pointer;
+  background: #ecf0f1;
+  padding: 8px;
+  border-radius: 3px;
+  margin-bottom: 5px;
+}
+section {
+  margin-bottom: 2em;
+  border-bottom: 1px solid #ddd;
+  padding-bottom: 1em;
+}
+a {
+  color: #2980b9;
+  text-decoration: none;
+}
+a:hover {
+  text-decoration: underline;
+}
+@media (max-width: 768px) {
+  table, thead, tbody, th, td, tr {
+    font-size: 0.8em;
+  }
+}
+
+/* Popup styles */
+#popupOverlay {
+  display: none;
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: rgba(0,0,0,0.5);
+  z-index: 999;
+}
+#popupContent {
+  display: none;
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: white;
+  border: 1px solid #ccc;
+  padding: 20px;
+  max-height: 80%;
+  overflow: auto;
+  z-index: 1000;
+  max-width: 95%;
+  width: 60%;
+}
+</style>
+</head>
+<body>
+<h1>Accessibility Report — <span class="group-name"></span></h1>
+
+
+<section id="https%3A%2F%2Fwww.qed42.com%2Fservices%2Fdrupal%2Fdrupal-staff-augmentation">
+<details open>
+<summary><strong>1. 🔗 <a href="https://www.qed42.com/services/drupal/drupal-staff-augmentation" target="_blank">https://www.qed42.com/services/drupal/drupal-staff-augmentation</a> (4 violations)</strong></summary>
+
+<div class="table-wrapper">
+<table>
+<thead>
+<tr>
+  <th>Impact</th>
+  <th>Issue Type</th>
+  <th>HTML Snippet</th>
+  <th>Targets</th>
+  <th>Description</th>
+  <th>Help</th>
+</tr>
+</thead>
+<tbody>
+
+<tr class="impact-serious">
+  <td><strong>Serious</strong></td>
+  <td>html-has-lang</td>
+  <td><code>&lt;html data-wf-domain=&quot;www.qed42.com&quot; data-wf-page=&quot;6582e3121ab8f7b9552a165a&quot; data-wf-site=&quot;647068d3c7b3fbdedc13dd4f&quot; class=&quot;w-mod-js w-mod-ix wf-plusjakartasans-n4-active wf-plusjakartasans-n5-active wf-plusjakartasans-n6-active wf-plusjakartasans-n8-active wf-kalam-n7-active wf-kalam-n4-active wf-sourceserif4-n6-active wf-sourceserif4-n4-active wf-sourceserif4-n3-active wf-sourceserif4-n5-active wf-courierprime-n4-active wf-plusjakartasans-i6-active wf-active&quot;&gt;</code></td>
+  <td><code>html</code></td>
+  <td>Fix any of the following:
+  The &lt;html&gt; element does not have a lang attribute</td>
+  <td><a href="https://dequeuniversity.com/rules/axe/4.10/html-has-lang?application=axeAPI" target="_blank">Help</a></td>
+</tr>
+<tr class="impact-moderate">
+  <td><strong>Moderate</strong></td>
+  <td>landmark-one-main</td>
+  <td><code>&lt;html data-wf-domain=&quot;www.qed42.com&quot; data-wf-page=&quot;6582e3121ab8f7b9552a165a&quot; data-wf-site=&quot;647068d3c7b3fbdedc13dd4f&quot; class=&quot;w-mod-js w-mod-ix wf-plusjakartasans-n4-active wf-plusjakartasans-n5-active wf-plusjakartasans-n6-active wf-plusjakartasans-n8-active wf-kalam-n7-active wf-kalam-n4-active wf-sourceserif4-n6-active wf-sourceserif4-n4-active wf-sourceserif4-n3-active wf-sourceserif4-n5-active wf-courierprime-n4-active wf-plusjakartasans-i6-active wf-active&quot;&gt;</code></td>
+  <td><code>html</code></td>
+  <td>Fix all of the following:
+  Document does not have a main landmark</td>
+  <td><a href="https://dequeuniversity.com/rules/axe/4.10/landmark-one-main?application=axeAPI" target="_blank">Help</a></td>
+</tr>
+<tr class="impact-moderate">
+  <td><strong>Moderate</strong></td>
+  <td>landmark-unique</td>
+  <td><code>&lt;aside class=&quot;section_cta-banner&quot;&gt;</code></td>
+  <td><code>.section_cta-banner:nth-child(4)</code></td>
+  <td>Fix any of the following:
+  The landmark must have a unique aria-label, aria-labelledby, or title to make landmarks distinguishable</td>
+  <td><a href="https://dequeuniversity.com/rules/axe/4.10/landmark-unique?application=axeAPI" target="_blank">Help</a></td>
+</tr>
+<tr class="impact-moderate">
+  <td><strong>Moderate</strong></td>
+  <td>region</td>
+  <td><code>&lt;div class=&quot;cookie-content&quot;&gt;</code></td>
+  <td>
+      <code>.cookie-content&lt;br/&gt;.is-link&lt;br/&gt;.section_hero&lt;br/&gt;.section_process-diagram&lt;br/&gt;.section_drupal-solutions&lt;br/&gt;.w-layout-blockcontainer.container-large.w-container &amp;gt; .mb-4.section-header&lt;br/&gt;.acc-active&lt;br/&gt;.accordion-item:nth-child(3) &amp;gt; .accordion-heading&lt;br/&gt;.accordion-item:nth-child(5) &amp;gt; .accordion-heading&lt;br/&gt;.accordion-item:nth-child(7) &amp;gt;…</code>
+      <br/>
+      <a href="javascript:void(0)" onclick="showPopup('<pre>.cookie-content<br/>.is-link<br/>.section_hero<br/>.section_process-diagram<br/>.section_drupal-solutions<br/>.w-layout-blockcontainer.container-large.w-container &gt; .mb-4.section-header<br/>.acc-active<br/>.accordion-item:nth-child(3) &gt; .accordion-heading<br/>.accordion-item:nth-child(5) &gt; .accordion-heading<br/>.accordion-item:nth-child(7) &gt; .accordion-heading<br/>.accordion-item:nth-child(9) &gt; .accordion-heading<br/>.accordion-item:nth-child(11) &gt; .accordion-heading<br/>.accordion-item:nth-child(13) &gt; .accordion-heading<br/>.accordion-item:nth-child(15) &gt; .accordion-heading<br/>.accordion-item:nth-child(17) &gt; .accordion-heading<br/>.accordion-item:nth-child(19) &gt; .accordion-heading<br/>.accordion-item:nth-child(21) &gt; .accordion-heading<br/>.section_related-blogs</pre>')">View Full</a>
+    </td>
+  <td>Fix any of the following:
+  Some page content is not contained by landmarks</td>
+  <td><a href="https://dequeuniversity.com/rules/axe/4.10/region?application=axeAPI" target="_blank">Help</a></td>
+</tr>
+</tbody>
+</table>
+</div>
+
+</details>
+</section>
+<section id="https%3A%2F%2Fwww.qed42.com%2Fservices%2Fjs-engineering%2Fapi">
+<details >
+<summary><strong>2. 🔗 <a href="https://www.qed42.com/services/js-engineering/api" target="_blank">https://www.qed42.com/services/js-engineering/api</a> (4 violations)</strong></summary>
+
+<div class="table-wrapper">
+<table>
+<thead>
+<tr>
+  <th>Impact</th>
+  <th>Issue Type</th>
+  <th>HTML Snippet</th>
+  <th>Targets</th>
+  <th>Description</th>
+  <th>Help</th>
+</tr>
+</thead>
+<tbody>
+
+<tr class="impact-serious">
+  <td><strong>Serious</strong></td>
+  <td>html-has-lang</td>
+  <td><code>&lt;html data-wf-domain=&quot;www.qed42.com&quot; data-wf-page=&quot;6582e3121ab8f7b9552a15ff&quot; data-wf-site=&quot;647068d3c7b3fbdedc13dd4f&quot; class=&quot;w-mod-js w-mod-ix wf-plusjakartasans-n5-active wf-plusjakartasans-n6-active wf-plusjakartasans-n8-active wf-plusjakartasans-n4-active wf-kalam-n7-active wf-kalam-n4-active wf-courierprime-n4-active wf-sourceserif4-n5-active wf-sourceserif4-n6-active wf-sourceserif4-n3-active wf-sourceserif4-n4-active wf-plusjakartasans-i6-active wf-active&quot;&gt;</code></td>
+  <td><code>html</code></td>
+  <td>Fix any of the following:
+  The &lt;html&gt; element does not have a lang attribute</td>
+  <td><a href="https://dequeuniversity.com/rules/axe/4.10/html-has-lang?application=axeAPI" target="_blank">Help</a></td>
+</tr>
+<tr class="impact-moderate">
+  <td><strong>Moderate</strong></td>
+  <td>landmark-one-main</td>
+  <td><code>&lt;html data-wf-domain=&quot;www.qed42.com&quot; data-wf-page=&quot;6582e3121ab8f7b9552a15ff&quot; data-wf-site=&quot;647068d3c7b3fbdedc13dd4f&quot; class=&quot;w-mod-js w-mod-ix wf-plusjakartasans-n5-active wf-plusjakartasans-n6-active wf-plusjakartasans-n8-active wf-plusjakartasans-n4-active wf-kalam-n7-active wf-kalam-n4-active wf-courierprime-n4-active wf-sourceserif4-n5-active wf-sourceserif4-n6-active wf-sourceserif4-n3-active wf-sourceserif4-n4-active wf-plusjakartasans-i6-active wf-active&quot;&gt;</code></td>
+  <td><code>html</code></td>
+  <td>Fix all of the following:
+  Document does not have a main landmark</td>
+  <td><a href="https://dequeuniversity.com/rules/axe/4.10/landmark-one-main?application=axeAPI" target="_blank">Help</a></td>
+</tr>
+<tr class="impact-moderate">
+  <td><strong>Moderate</strong></td>
+  <td>landmark-unique</td>
+  <td><code>&lt;aside class=&quot;section_cta-banner&quot;&gt;</code></td>
+  <td><code>.section_cta-banner:nth-child(4)</code></td>
+  <td>Fix any of the following:
+  The landmark must have a unique aria-label, aria-labelledby, or title to make landmarks distinguishable</td>
+  <td><a href="https://dequeuniversity.com/rules/axe/4.10/landmark-unique?application=axeAPI" target="_blank">Help</a></td>
+</tr>
+<tr class="impact-moderate">
+  <td><strong>Moderate</strong></td>
+  <td>region</td>
+  <td><code>&lt;div class=&quot;cookie-content&quot;&gt;</code></td>
+  <td>
+      <code>.cookie-content&lt;br/&gt;.is-link&lt;br/&gt;.section_hero&lt;br/&gt;.section_process-diagram&lt;br/&gt;.section_accordion &amp;gt; .padding-section-medium.padding-global &amp;gt; .w-layout-blockcontainer.container-large.w-container &amp;gt; .row:nth-child(1)&lt;br/&gt;.section_accordion &amp;gt; .padding-section-medium.padding-global &amp;gt; .w-layout-blockcontainer.container-large.w-container &amp;gt; .justify---center.row &amp;gt; .accordion &amp;gt;…</code>
+      <br/>
+      <a href="javascript:void(0)" onclick="showPopup('<pre>.cookie-content<br/>.is-link<br/>.section_hero<br/>.section_process-diagram<br/>.section_accordion &gt; .padding-section-medium.padding-global &gt; .w-layout-blockcontainer.container-large.w-container &gt; .row:nth-child(1)<br/>.section_accordion &gt; .padding-section-medium.padding-global &gt; .w-layout-blockcontainer.container-large.w-container &gt; .justify---center.row &gt; .accordion &gt; .acc-active.accordion-item<br/>.section_accordion &gt; .padding-section-medium.padding-global &gt; .w-layout-blockcontainer.container-large.w-container &gt; .justify---center.row &gt; .accordion &gt; .accordion-item:nth-child(3) &gt; .accordion-heading<br/>.section_accordion &gt; .padding-section-medium.padding-global &gt; .w-layout-blockcontainer.container-large.w-container &gt; .justify---center.row &gt; .accordion &gt; .accordion-item:nth-child(5) &gt; .accordion-heading<br/>.section_accordion &gt; .padding-section-medium.padding-global &gt; .w-layout-blockcontainer.container-large.w-container &gt; .justify---center.row &gt; .accordion &gt; .accordion-item:nth-child(7) &gt; .accordion-heading<br/>.section_accordion &gt; .padding-section-medium.padding-global &gt; .w-layout-blockcontainer.container-large.w-container &gt; .justify---center.row &gt; .accordion &gt; .accordion-item:nth-child(9) &gt; .accordion-heading<br/>.section_accordion &gt; .padding-section-medium.padding-global &gt; .w-layout-blockcontainer.container-large.w-container &gt; .justify---center.row &gt; .accordion &gt; .accordion-item:nth-child(11) &gt; .accordion-heading<br/>.section_accordion &gt; .padding-section-medium.padding-global &gt; .w-layout-blockcontainer.container-large.w-container &gt; .justify---center.row &gt; .accordion &gt; .accordion-item:nth-child(13) &gt; .accordion-heading<br/>.w-layout-blockcontainer.container-large.w-container &gt; .section-header.mb-4<br/>.background-color-secondary &gt; .padding-section-medium.padding-global &gt; .w-layout-blockcontainer.container-large.w-container &gt; .justify---center.row &gt; .accordion &gt; .acc-active.accordion-item<br/>.background-color-secondary &gt; .padding-section-medium.padding-global &gt; .w-layout-blockcontainer.container-large.w-container &gt; .justify---center.row &gt; .accordion &gt; .accordion-item:nth-child(3) &gt; .accordion-heading<br/>.background-color-secondary &gt; .padding-section-medium.padding-global &gt; .w-layout-blockcontainer.container-large.w-container &gt; .justify---center.row &gt; .accordion &gt; .accordion-item:nth-child(5) &gt; .accordion-heading<br/>.background-color-secondary &gt; .padding-section-medium.padding-global &gt; .w-layout-blockcontainer.container-large.w-container &gt; .justify---center.row &gt; .accordion &gt; .accordion-item:nth-child(7) &gt; .accordion-heading<br/>.background-color-secondary &gt; .padding-section-medium.padding-global &gt; .w-layout-blockcontainer.container-large.w-container &gt; .justify---center.row &gt; .accordion &gt; .accordion-item:nth-child(9) &gt; .accordion-heading<br/>.background-color-secondary &gt; .padding-section-medium.padding-global &gt; .w-layout-blockcontainer.container-large.w-container &gt; .justify---center.row &gt; .accordion &gt; .accordion-item:nth-child(11) &gt; .accordion-heading<br/>.background-color-secondary &gt; .padding-section-medium.padding-global &gt; .w-layout-blockcontainer.container-large.w-container &gt; .justify---center.row &gt; .accordion &gt; .accordion-item:nth-child(13) &gt; .accordion-heading<br/>.d-none<br/>.fade-up-card.w-dyn-item[role=&quot;listitem&quot;]:nth-child(1) &gt; .blog-card_item[data-scroll-speed=&quot;1.5&quot;][data-scroll=&quot;1&quot;] &gt; .blog-card_medium &gt; .w-inline-block<br/>.fade-up-card.w-dyn-item[role=&quot;listitem&quot;]:nth-child(1) &gt; .blog-card_item[data-scroll-speed=&quot;1.5&quot;][data-scroll=&quot;1&quot;] &gt; .blog-card_medium &gt; .blog-card---body &gt; .w-dyn-list<br/>.fade-up-card.w-dyn-item[role=&quot;listitem&quot;]:nth-child(1) &gt; .blog-card_item[data-scroll-speed=&quot;1.5&quot;][data-scroll=&quot;1&quot;] &gt; .blog-card_medium &gt; .blog-card---body &gt; .text-style-no-decoration.w-inline-block &gt; .max-width-375<br/>.fade-up-card.w-dyn-item[role=&quot;listitem&quot;]:nth-child(2) &gt; .blog-card_item[data-scroll-speed=&quot;1.5&quot;][data-scroll=&quot;1&quot;] &gt; .blog-card_medium &gt; .w-inline-block<br/>.fade-up-card.w-dyn-item[role=&quot;listitem&quot;]:nth-child(2) &gt; .blog-card_item[data-scroll-speed=&quot;1.5&quot;][data-scroll=&quot;1&quot;] &gt; .blog-card_medium &gt; .blog-card---body &gt; .w-dyn-list<br/>.fade-up-card.w-dyn-item[role=&quot;listitem&quot;]:nth-child(2) &gt; .blog-card_item[data-scroll-speed=&quot;1.5&quot;][data-scroll=&quot;1&quot;] &gt; .blog-card_medium &gt; .blog-card---body &gt; .text-style-no-decoration.w-inline-block &gt; .max-width-375<br/>.fade-up-card.w-dyn-item[role=&quot;listitem&quot;]:nth-child(3) &gt; .blog-card_item[data-scroll-speed=&quot;1.5&quot;][data-scroll=&quot;1&quot;] &gt; .blog-card_medium &gt; .w-inline-block<br/>.fade-up-card.w-dyn-item[role=&quot;listitem&quot;]:nth-child(3) &gt; .blog-card_item[data-scroll-speed=&quot;1.5&quot;][data-scroll=&quot;1&quot;] &gt; .blog-card_medium &gt; .blog-card---body &gt; .w-dyn-list<br/>.fade-up-card.w-dyn-item[role=&quot;listitem&quot;]:nth-child(3) &gt; .blog-card_item[data-scroll-speed=&quot;1.5&quot;][data-scroll=&quot;1&quot;] &gt; .blog-card_medium &gt; .blog-card---body &gt; .text-style-no-decoration.w-inline-block &gt; .max-width-375<br/>.overflow-hidden &gt; .padding-section-medium.padding-global &gt; .w-layout-blockcontainer.container-large.w-container &gt; .justify---center.row</pre>')">View Full</a>
+    </td>
+  <td>Fix any of the following:
+  Some page content is not contained by landmarks</td>
+  <td><a href="https://dequeuniversity.com/rules/axe/4.10/region?application=axeAPI" target="_blank">Help</a></td>
+</tr>
+</tbody>
+</table>
+</div>
+
+</details>
+</section>
+<section id="https%3A%2F%2Fwww.qed42.com%2Fservices%2Fquality-engineering">
+<details >
+<summary><strong>3. 🔗 <a href="https://www.qed42.com/services/quality-engineering" target="_blank">https://www.qed42.com/services/quality-engineering</a> (4 violations)</strong></summary>
+
+<div class="table-wrapper">
+<table>
+<thead>
+<tr>
+  <th>Impact</th>
+  <th>Issue Type</th>
+  <th>HTML Snippet</th>
+  <th>Targets</th>
+  <th>Description</th>
+  <th>Help</th>
+</tr>
+</thead>
+<tbody>
+
+<tr class="impact-serious">
+  <td><strong>Serious</strong></td>
+  <td>html-has-lang</td>
+  <td><code>&lt;html data-wf-domain=&quot;www.qed42.com&quot; data-wf-page=&quot;6582e3121ab8f7b9552a1698&quot; data-wf-site=&quot;647068d3c7b3fbdedc13dd4f&quot; class=&quot;w-mod-js w-mod-ix wf-plusjakartasans-n8-active wf-plusjakartasans-n4-active wf-plusjakartasans-n6-active wf-plusjakartasans-n5-active wf-kalam-n4-active wf-kalam-n7-active wf-courierprime-n4-active wf-sourceserif4-n3-active wf-sourceserif4-n5-active wf-sourceserif4-n4-active wf-sourceserif4-n6-active wf-plusjakartasans-i6-active wf-active&quot;&gt;</code></td>
+  <td><code>html</code></td>
+  <td>Fix any of the following:
+  The &lt;html&gt; element does not have a lang attribute</td>
+  <td><a href="https://dequeuniversity.com/rules/axe/4.10/html-has-lang?application=axeAPI" target="_blank">Help</a></td>
+</tr>
+<tr class="impact-moderate">
+  <td><strong>Moderate</strong></td>
+  <td>landmark-one-main</td>
+  <td><code>&lt;html data-wf-domain=&quot;www.qed42.com&quot; data-wf-page=&quot;6582e3121ab8f7b9552a1698&quot; data-wf-site=&quot;647068d3c7b3fbdedc13dd4f&quot; class=&quot;w-mod-js w-mod-ix wf-plusjakartasans-n8-active wf-plusjakartasans-n4-active wf-plusjakartasans-n6-active wf-plusjakartasans-n5-active wf-kalam-n4-active wf-kalam-n7-active wf-courierprime-n4-active wf-sourceserif4-n3-active wf-sourceserif4-n5-active wf-sourceserif4-n4-active wf-sourceserif4-n6-active wf-plusjakartasans-i6-active wf-active&quot;&gt;</code></td>
+  <td><code>html</code></td>
+  <td>Fix all of the following:
+  Document does not have a main landmark</td>
+  <td><a href="https://dequeuniversity.com/rules/axe/4.10/landmark-one-main?application=axeAPI" target="_blank">Help</a></td>
+</tr>
+<tr class="impact-moderate">
+  <td><strong>Moderate</strong></td>
+  <td>landmark-unique</td>
+  <td><code>&lt;aside class=&quot;section_cta-banner&quot;&gt;</code></td>
+  <td><code>.section_cta-banner:nth-child(5)</code></td>
+  <td>Fix any of the following:
+  The landmark must have a unique aria-label, aria-labelledby, or title to make landmarks distinguishable</td>
+  <td><a href="https://dequeuniversity.com/rules/axe/4.10/landmark-unique?application=axeAPI" target="_blank">Help</a></td>
+</tr>
+<tr class="impact-moderate">
+  <td><strong>Moderate</strong></td>
+  <td>region</td>
+  <td><code>&lt;div class=&quot;cookie-content&quot;&gt;</code></td>
+  <td>
+      <code>.cookie-content&lt;br/&gt;.is-link.button[href$=&amp;quot;cookie-policy&amp;quot;]&lt;br/&gt;.section_hero&lt;br/&gt;.media-row&lt;br/&gt;.banner-content-row&lt;br/&gt;.section_accordion &amp;gt; .padding-section-medium.padding-global &amp;gt; .w-layout-blockcontainer.w-container.container-large &amp;gt; .row:nth-child(1)&lt;br/&gt;.section_accordion &amp;gt; .padding-section-medium.padding-global &amp;gt; .w-layout-blockcontainer.w-container.container-large…</code>
+      <br/>
+      <a href="javascript:void(0)" onclick="showPopup('<pre>.cookie-content<br/>.is-link.button[href$=&quot;cookie-policy&quot;]<br/>.section_hero<br/>.media-row<br/>.banner-content-row<br/>.section_accordion &gt; .padding-section-medium.padding-global &gt; .w-layout-blockcontainer.w-container.container-large &gt; .row:nth-child(1)<br/>.section_accordion &gt; .padding-section-medium.padding-global &gt; .w-layout-blockcontainer.w-container.container-large &gt; .justify---center.row &gt; .accordion &gt; .acc-active.accordion-item<br/>.section_accordion &gt; .padding-section-medium.padding-global &gt; .w-layout-blockcontainer.w-container.container-large &gt; .justify---center.row &gt; .accordion &gt; .accordion-item:nth-child(3) &gt; .accordion-heading<br/>.section_accordion &gt; .padding-section-medium.padding-global &gt; .w-layout-blockcontainer.w-container.container-large &gt; .justify---center.row &gt; .accordion &gt; .accordion-item:nth-child(5) &gt; .accordion-heading<br/>.section_accordion &gt; .padding-section-medium.padding-global &gt; .w-layout-blockcontainer.w-container.container-large &gt; .justify---center.row &gt; .accordion &gt; .accordion-item:nth-child(7) &gt; .accordion-heading<br/>.section_accordion &gt; .padding-section-medium.padding-global &gt; .w-layout-blockcontainer.w-container.container-large &gt; .justify---center.row &gt; .accordion &gt; .accordion-item:nth-child(9) &gt; .accordion-heading<br/>.section_related-works<br/>.w-layout-blockcontainer.w-container.container-large &gt; .section-header.mb-4<br/>.background-color-secondary &gt; .padding-section-medium.padding-global &gt; .w-layout-blockcontainer.w-container.container-large &gt; .justify---center.row &gt; .accordion &gt; .acc-active.accordion-item<br/>.background-color-secondary &gt; .padding-section-medium.padding-global &gt; .w-layout-blockcontainer.w-container.container-large &gt; .justify---center.row &gt; .accordion &gt; .accordion-item:nth-child(3) &gt; .accordion-heading<br/>.background-color-secondary &gt; .padding-section-medium.padding-global &gt; .w-layout-blockcontainer.w-container.container-large &gt; .justify---center.row &gt; .accordion &gt; .accordion-item:nth-child(5) &gt; .accordion-heading<br/>.background-color-secondary &gt; .padding-section-medium.padding-global &gt; .w-layout-blockcontainer.w-container.container-large &gt; .justify---center.row &gt; .accordion &gt; .accordion-item:nth-child(7) &gt; .accordion-heading<br/>.background-color-secondary &gt; .padding-section-medium.padding-global &gt; .w-layout-blockcontainer.w-container.container-large &gt; .justify---center.row &gt; .accordion &gt; .accordion-item:nth-child(9) &gt; .accordion-heading<br/>.d-none<br/>.fade-up-card.w-dyn-item[role=&quot;listitem&quot;]:nth-child(1) &gt; .blog-card_item[data-scroll-speed=&quot;1.5&quot;][data-scroll=&quot;1&quot;] &gt; .blog-card_medium &gt; .w-inline-block<br/>.fade-up-card.w-dyn-item[role=&quot;listitem&quot;]:nth-child(1) &gt; .blog-card_item[data-scroll-speed=&quot;1.5&quot;][data-scroll=&quot;1&quot;] &gt; .blog-card_medium &gt; .blog-card---body &gt; .w-dyn-list<br/>.fade-up-card.w-dyn-item[role=&quot;listitem&quot;]:nth-child(1) &gt; .blog-card_item[data-scroll-speed=&quot;1.5&quot;][data-scroll=&quot;1&quot;] &gt; .blog-card_medium &gt; .blog-card---body &gt; .text-style-no-decoration.w-inline-block &gt; .max-width-375<br/>.fade-up-card.w-dyn-item[role=&quot;listitem&quot;]:nth-child(2) &gt; .blog-card_item[data-scroll-speed=&quot;1.5&quot;][data-scroll=&quot;1&quot;] &gt; .blog-card_medium &gt; .w-inline-block<br/>.fade-up-card.w-dyn-item[role=&quot;listitem&quot;]:nth-child(2) &gt; .blog-card_item[data-scroll-speed=&quot;1.5&quot;][data-scroll=&quot;1&quot;] &gt; .blog-card_medium &gt; .blog-card---body &gt; .w-dyn-list<br/>.fade-up-card.w-dyn-item[role=&quot;listitem&quot;]:nth-child(2) &gt; .blog-card_item[data-scroll-speed=&quot;1.5&quot;][data-scroll=&quot;1&quot;] &gt; .blog-card_medium &gt; .blog-card---body &gt; .text-style-no-decoration.w-inline-block &gt; .max-width-375<br/>.fade-up-card.w-dyn-item[role=&quot;listitem&quot;]:nth-child(3) &gt; .blog-card_item[data-scroll-speed=&quot;1.5&quot;][data-scroll=&quot;1&quot;] &gt; .blog-card_medium &gt; .w-inline-block<br/>.fade-up-card.w-dyn-item[role=&quot;listitem&quot;]:nth-child(3) &gt; .blog-card_item[data-scroll-speed=&quot;1.5&quot;][data-scroll=&quot;1&quot;] &gt; .blog-card_medium &gt; .blog-card---body &gt; .w-dyn-list<br/>.fade-up-card.w-dyn-item[role=&quot;listitem&quot;]:nth-child(3) &gt; .blog-card_item[data-scroll-speed=&quot;1.5&quot;][data-scroll=&quot;1&quot;] &gt; .blog-card_medium &gt; .blog-card---body &gt; .text-style-no-decoration.w-inline-block &gt; .max-width-375<br/>.overflow-hidden &gt; .padding-section-medium.padding-global &gt; .w-layout-blockcontainer.w-container.container-large &gt; .justify---center.row</pre>')">View Full</a>
+    </td>
+  <td>Fix any of the following:
+  Some page content is not contained by landmarks</td>
+  <td><a href="https://dequeuniversity.com/rules/axe/4.10/region?application=axeAPI" target="_blank">Help</a></td>
+</tr>
+</tbody>
+</table>
+</div>
+
+</details>
+</section>
+<section id="https%3A%2F%2Fwww.qed42.com%2Fservices%2Fjs-engineering%2Fmobile-application">
+<details >
+<summary><strong>4. 🔗 <a href="https://www.qed42.com/services/js-engineering/mobile-application" target="_blank">https://www.qed42.com/services/js-engineering/mobile-application</a> (4 violations)</strong></summary>
+
+<div class="table-wrapper">
+<table>
+<thead>
+<tr>
+  <th>Impact</th>
+  <th>Issue Type</th>
+  <th>HTML Snippet</th>
+  <th>Targets</th>
+  <th>Description</th>
+  <th>Help</th>
+</tr>
+</thead>
+<tbody>
+
+<tr class="impact-serious">
+  <td><strong>Serious</strong></td>
+  <td>html-has-lang</td>
+  <td><code>&lt;html data-wf-domain=&quot;www.qed42.com&quot; data-wf-page=&quot;6582e3121ab8f7b9552a1677&quot; data-wf-site=&quot;647068d3c7b3fbdedc13dd4f&quot; class=&quot;w-mod-js wf-kalam-n7-active wf-kalam-n4-active wf-courierprime-n4-active wf-sourceserif4-n3-active wf-sourceserif4-n5-active wf-sourceserif4-n4-active wf-sourceserif4-n6-active wf-plusjakartasans-i6-active w-mod-ix wf-plusjakartasans-n5-active wf-plusjakartasans-n8-active wf-plusjakartasans-n6-active wf-plusjakartasans-n4-active wf-active&quot;&gt;</code></td>
+  <td><code>html</code></td>
+  <td>Fix any of the following:
+  The &lt;html&gt; element does not have a lang attribute</td>
+  <td><a href="https://dequeuniversity.com/rules/axe/4.10/html-has-lang?application=axeAPI" target="_blank">Help</a></td>
+</tr>
+<tr class="impact-moderate">
+  <td><strong>Moderate</strong></td>
+  <td>landmark-one-main</td>
+  <td><code>&lt;html data-wf-domain=&quot;www.qed42.com&quot; data-wf-page=&quot;6582e3121ab8f7b9552a1677&quot; data-wf-site=&quot;647068d3c7b3fbdedc13dd4f&quot; class=&quot;w-mod-js wf-kalam-n7-active wf-kalam-n4-active wf-courierprime-n4-active wf-sourceserif4-n3-active wf-sourceserif4-n5-active wf-sourceserif4-n4-active wf-sourceserif4-n6-active wf-plusjakartasans-i6-active w-mod-ix wf-plusjakartasans-n5-active wf-plusjakartasans-n8-active wf-plusjakartasans-n6-active wf-plusjakartasans-n4-active wf-active&quot;&gt;</code></td>
+  <td><code>html</code></td>
+  <td>Fix all of the following:
+  Document does not have a main landmark</td>
+  <td><a href="https://dequeuniversity.com/rules/axe/4.10/landmark-one-main?application=axeAPI" target="_blank">Help</a></td>
+</tr>
+<tr class="impact-moderate">
+  <td><strong>Moderate</strong></td>
+  <td>landmark-unique</td>
+  <td><code>&lt;aside class=&quot;section_cta-banner&quot;&gt;</code></td>
+  <td><code>.section_cta-banner:nth-child(4)</code></td>
+  <td>Fix any of the following:
+  The landmark must have a unique aria-label, aria-labelledby, or title to make landmarks distinguishable</td>
+  <td><a href="https://dequeuniversity.com/rules/axe/4.10/landmark-unique?application=axeAPI" target="_blank">Help</a></td>
+</tr>
+<tr class="impact-moderate">
+  <td><strong>Moderate</strong></td>
+  <td>region</td>
+  <td><code>&lt;div class=&quot;cookie-content&quot;&gt;</code></td>
+  <td>
+      <code>.cookie-content&lt;br/&gt;.is-link&lt;br/&gt;.section_hero&lt;br/&gt;.section_process-diagram&lt;br/&gt;.section_accordion &amp;gt; .padding-section-medium.padding-global &amp;gt; .w-layout-blockcontainer.container-large.w-container &amp;gt; .row:nth-child(1)&lt;br/&gt;.section_accordion &amp;gt; .padding-section-medium.padding-global &amp;gt; .w-layout-blockcontainer.container-large.w-container &amp;gt; .justify---center.row &amp;gt; .accordion &amp;gt;…</code>
+      <br/>
+      <a href="javascript:void(0)" onclick="showPopup('<pre>.cookie-content<br/>.is-link<br/>.section_hero<br/>.section_process-diagram<br/>.section_accordion &gt; .padding-section-medium.padding-global &gt; .w-layout-blockcontainer.container-large.w-container &gt; .row:nth-child(1)<br/>.section_accordion &gt; .padding-section-medium.padding-global &gt; .w-layout-blockcontainer.container-large.w-container &gt; .justify---center.row &gt; .accordion &gt; .acc-active.accordion-item<br/>.section_accordion &gt; .padding-section-medium.padding-global &gt; .w-layout-blockcontainer.container-large.w-container &gt; .justify---center.row &gt; .accordion &gt; .accordion-item:nth-child(3) &gt; .accordion-heading<br/>.section_accordion &gt; .padding-section-medium.padding-global &gt; .w-layout-blockcontainer.container-large.w-container &gt; .justify---center.row &gt; .accordion &gt; .accordion-item:nth-child(5) &gt; .accordion-heading<br/>.section_accordion &gt; .padding-section-medium.padding-global &gt; .w-layout-blockcontainer.container-large.w-container &gt; .justify---center.row &gt; .accordion &gt; .accordion-item:nth-child(7) &gt; .accordion-heading<br/>.section_accordion &gt; .padding-section-medium.padding-global &gt; .w-layout-blockcontainer.container-large.w-container &gt; .justify---center.row &gt; .accordion &gt; .accordion-item:nth-child(9) &gt; .accordion-heading<br/>.w-layout-blockcontainer.container-large.w-container &gt; .section-header.mb-4<br/>.background-color-secondary &gt; .padding-section-medium.padding-global &gt; .w-layout-blockcontainer.container-large.w-container &gt; .justify---center.row &gt; .accordion &gt; .acc-active.accordion-item<br/>.background-color-secondary &gt; .padding-section-medium.padding-global &gt; .w-layout-blockcontainer.container-large.w-container &gt; .justify---center.row &gt; .accordion &gt; .accordion-item:nth-child(3) &gt; .accordion-heading<br/>.background-color-secondary &gt; .padding-section-medium.padding-global &gt; .w-layout-blockcontainer.container-large.w-container &gt; .justify---center.row &gt; .accordion &gt; .accordion-item:nth-child(5) &gt; .accordion-heading<br/>.background-color-secondary &gt; .padding-section-medium.padding-global &gt; .w-layout-blockcontainer.container-large.w-container &gt; .justify---center.row &gt; .accordion &gt; .accordion-item:nth-child(7) &gt; .accordion-heading<br/>.background-color-secondary &gt; .padding-section-medium.padding-global &gt; .w-layout-blockcontainer.container-large.w-container &gt; .justify---center.row &gt; .accordion &gt; .accordion-item:nth-child(9) &gt; .accordion-heading<br/>.accordion-item:nth-child(11) &gt; .accordion-heading<br/>.accordion-item:nth-child(13) &gt; .accordion-heading<br/>.d-none<br/>.fade-up-card.w-dyn-item[role=&quot;listitem&quot;]:nth-child(1) &gt; .blog-card_item[data-scroll-speed=&quot;1.5&quot;][data-scroll=&quot;1&quot;] &gt; .blog-card_medium &gt; .w-inline-block<br/>.fade-up-card.w-dyn-item[role=&quot;listitem&quot;]:nth-child(1) &gt; .blog-card_item[data-scroll-speed=&quot;1.5&quot;][data-scroll=&quot;1&quot;] &gt; .blog-card_medium &gt; .blog-card---body &gt; .w-dyn-list<br/>.fade-up-card.w-dyn-item[role=&quot;listitem&quot;]:nth-child(1) &gt; .blog-card_item[data-scroll-speed=&quot;1.5&quot;][data-scroll=&quot;1&quot;] &gt; .blog-card_medium &gt; .blog-card---body &gt; .text-style-no-decoration.w-inline-block &gt; .max-width-375<br/>.fade-up-card.w-dyn-item[role=&quot;listitem&quot;]:nth-child(2) &gt; .blog-card_item[data-scroll-speed=&quot;1.5&quot;][data-scroll=&quot;1&quot;] &gt; .blog-card_medium &gt; .w-inline-block<br/>.fade-up-card.w-dyn-item[role=&quot;listitem&quot;]:nth-child(2) &gt; .blog-card_item[data-scroll-speed=&quot;1.5&quot;][data-scroll=&quot;1&quot;] &gt; .blog-card_medium &gt; .blog-card---body &gt; .w-dyn-list<br/>.fade-up-card.w-dyn-item[role=&quot;listitem&quot;]:nth-child(2) &gt; .blog-card_item[data-scroll-speed=&quot;1.5&quot;][data-scroll=&quot;1&quot;] &gt; .blog-card_medium &gt; .blog-card---body &gt; .text-style-no-decoration.w-inline-block &gt; .max-width-375<br/>.fade-up-card.w-dyn-item[role=&quot;listitem&quot;]:nth-child(3) &gt; .blog-card_item[data-scroll-speed=&quot;1.5&quot;][data-scroll=&quot;1&quot;] &gt; .blog-card_medium &gt; .w-inline-block<br/>.fade-up-card.w-dyn-item[role=&quot;listitem&quot;]:nth-child(3) &gt; .blog-card_item[data-scroll-speed=&quot;1.5&quot;][data-scroll=&quot;1&quot;] &gt; .blog-card_medium &gt; .blog-card---body &gt; .w-dyn-list<br/>.fade-up-card.w-dyn-item[role=&quot;listitem&quot;]:nth-child(3) &gt; .blog-card_item[data-scroll-speed=&quot;1.5&quot;][data-scroll=&quot;1&quot;] &gt; .blog-card_medium &gt; .blog-card---body &gt; .text-style-no-decoration.w-inline-block &gt; .max-width-375<br/>.overflow-hidden &gt; .padding-section-medium.padding-global &gt; .w-layout-blockcontainer.container-large.w-container &gt; .justify---center.row</pre>')">View Full</a>
+    </td>
+  <td>Fix any of the following:
+  Some page content is not contained by landmarks</td>
+  <td><a href="https://dequeuniversity.com/rules/axe/4.10/region?application=axeAPI" target="_blank">Help</a></td>
+</tr>
+</tbody>
+</table>
+</div>
+
+</details>
+</section>
+<section id="https%3A%2F%2Fwww.qed42.com%2Fservices%2Fquality-engineering%2Fautomation-testing">
+<details >
+<summary><strong>5. 🔗 <a href="https://www.qed42.com/services/quality-engineering/automation-testing" target="_blank">https://www.qed42.com/services/quality-engineering/automation-testing</a> (4 violations)</strong></summary>
+
+<div class="table-wrapper">
+<table>
+<thead>
+<tr>
+  <th>Impact</th>
+  <th>Issue Type</th>
+  <th>HTML Snippet</th>
+  <th>Targets</th>
+  <th>Description</th>
+  <th>Help</th>
+</tr>
+</thead>
+<tbody>
+
+<tr class="impact-serious">
+  <td><strong>Serious</strong></td>
+  <td>html-has-lang</td>
+  <td><code>&lt;html data-wf-domain=&quot;www.qed42.com&quot; data-wf-page=&quot;6582e3121ab8f7b9552a1600&quot; data-wf-site=&quot;647068d3c7b3fbdedc13dd4f&quot; class=&quot;w-mod-js w-mod-ix wf-plusjakartasans-n5-active wf-plusjakartasans-n4-active wf-plusjakartasans-n8-active wf-plusjakartasans-n6-active wf-kalam-n7-active wf-kalam-n4-active wf-plusjakartasans-i6-active wf-sourceserif4-n4-active wf-sourceserif4-n3-active wf-sourceserif4-n5-active wf-sourceserif4-n6-active wf-courierprime-n4-active wf-active&quot;&gt;</code></td>
+  <td><code>html</code></td>
+  <td>Fix any of the following:
+  The &lt;html&gt; element does not have a lang attribute</td>
+  <td><a href="https://dequeuniversity.com/rules/axe/4.10/html-has-lang?application=axeAPI" target="_blank">Help</a></td>
+</tr>
+<tr class="impact-moderate">
+  <td><strong>Moderate</strong></td>
+  <td>landmark-one-main</td>
+  <td><code>&lt;html data-wf-domain=&quot;www.qed42.com&quot; data-wf-page=&quot;6582e3121ab8f7b9552a1600&quot; data-wf-site=&quot;647068d3c7b3fbdedc13dd4f&quot; class=&quot;w-mod-js w-mod-ix wf-plusjakartasans-n5-active wf-plusjakartasans-n4-active wf-plusjakartasans-n8-active wf-plusjakartasans-n6-active wf-kalam-n7-active wf-kalam-n4-active wf-plusjakartasans-i6-active wf-sourceserif4-n4-active wf-sourceserif4-n3-active wf-sourceserif4-n5-active wf-sourceserif4-n6-active wf-courierprime-n4-active wf-active&quot;&gt;</code></td>
+  <td><code>html</code></td>
+  <td>Fix all of the following:
+  Document does not have a main landmark</td>
+  <td><a href="https://dequeuniversity.com/rules/axe/4.10/landmark-one-main?application=axeAPI" target="_blank">Help</a></td>
+</tr>
+<tr class="impact-moderate">
+  <td><strong>Moderate</strong></td>
+  <td>landmark-unique</td>
+  <td><code>&lt;aside class=&quot;section_cta-banner&quot;&gt;</code></td>
+  <td><code>.section_cta-banner:nth-child(4)</code></td>
+  <td>Fix any of the following:
+  The landmark must have a unique aria-label, aria-labelledby, or title to make landmarks distinguishable</td>
+  <td><a href="https://dequeuniversity.com/rules/axe/4.10/landmark-unique?application=axeAPI" target="_blank">Help</a></td>
+</tr>
+<tr class="impact-moderate">
+  <td><strong>Moderate</strong></td>
+  <td>region</td>
+  <td><code>&lt;div class=&quot;cookie-content&quot;&gt;</code></td>
+  <td>
+      <code>.cookie-content&lt;br/&gt;.is-link&lt;br/&gt;.section_hero&lt;br/&gt;.section_process-diagram&lt;br/&gt;.section_accordion &amp;gt; .padding-section-medium.padding-global &amp;gt; .w-layout-blockcontainer.container-large.w-container &amp;gt; .row:nth-child(1)&lt;br/&gt;.section_accordion &amp;gt; .padding-section-medium.padding-global &amp;gt; .w-layout-blockcontainer.container-large.w-container &amp;gt; .justify---center.row &amp;gt; .accordion &amp;gt;…</code>
+      <br/>
+      <a href="javascript:void(0)" onclick="showPopup('<pre>.cookie-content<br/>.is-link<br/>.section_hero<br/>.section_process-diagram<br/>.section_accordion &gt; .padding-section-medium.padding-global &gt; .w-layout-blockcontainer.container-large.w-container &gt; .row:nth-child(1)<br/>.section_accordion &gt; .padding-section-medium.padding-global &gt; .w-layout-blockcontainer.container-large.w-container &gt; .justify---center.row &gt; .accordion &gt; .acc-active.accordion-item<br/>.section_accordion &gt; .padding-section-medium.padding-global &gt; .w-layout-blockcontainer.container-large.w-container &gt; .justify---center.row &gt; .accordion &gt; .accordion-item:nth-child(3) &gt; .accordion-heading<br/>.section_accordion &gt; .padding-section-medium.padding-global &gt; .w-layout-blockcontainer.container-large.w-container &gt; .justify---center.row &gt; .accordion &gt; .accordion-item:nth-child(5) &gt; .accordion-heading<br/>.section_accordion &gt; .padding-section-medium.padding-global &gt; .w-layout-blockcontainer.container-large.w-container &gt; .justify---center.row &gt; .accordion &gt; .accordion-item:nth-child(7) &gt; .accordion-heading<br/>.section_accordion &gt; .padding-section-medium.padding-global &gt; .w-layout-blockcontainer.container-large.w-container &gt; .justify---center.row &gt; .accordion &gt; .accordion-item:nth-child(9) &gt; .accordion-heading<br/>.section_accordion &gt; .padding-section-medium.padding-global &gt; .w-layout-blockcontainer.container-large.w-container &gt; .justify---center.row &gt; .accordion &gt; .accordion-item:nth-child(11) &gt; .accordion-heading<br/>.accordion-item:nth-child(13) &gt; .accordion-heading<br/>.accordion-item:nth-child(15) &gt; .accordion-heading<br/>.accordion-item:nth-child(17) &gt; .accordion-heading<br/>.w-layout-blockcontainer.container-large.w-container &gt; .section-header.mb-4<br/>.background-color-secondary &gt; .padding-section-medium.padding-global &gt; .w-layout-blockcontainer.container-large.w-container &gt; .justify---center.row &gt; .accordion &gt; .acc-active.accordion-item<br/>.background-color-secondary &gt; .padding-section-medium.padding-global &gt; .w-layout-blockcontainer.container-large.w-container &gt; .justify---center.row &gt; .accordion &gt; .accordion-item:nth-child(3) &gt; .accordion-heading<br/>.background-color-secondary &gt; .padding-section-medium.padding-global &gt; .w-layout-blockcontainer.container-large.w-container &gt; .justify---center.row &gt; .accordion &gt; .accordion-item:nth-child(5) &gt; .accordion-heading<br/>.background-color-secondary &gt; .padding-section-medium.padding-global &gt; .w-layout-blockcontainer.container-large.w-container &gt; .justify---center.row &gt; .accordion &gt; .accordion-item:nth-child(7) &gt; .accordion-heading<br/>.background-color-secondary &gt; .padding-section-medium.padding-global &gt; .w-layout-blockcontainer.container-large.w-container &gt; .justify---center.row &gt; .accordion &gt; .accordion-item:nth-child(9) &gt; .accordion-heading<br/>.background-color-secondary &gt; .padding-section-medium.padding-global &gt; .w-layout-blockcontainer.container-large.w-container &gt; .justify---center.row &gt; .accordion &gt; .accordion-item:nth-child(11) &gt; .accordion-heading<br/>.d-none<br/>.fade-up-card.w-dyn-item[role=&quot;listitem&quot;]:nth-child(1) &gt; .blog-card_item[data-scroll-speed=&quot;1.5&quot;][data-scroll=&quot;1&quot;] &gt; .blog-card_medium &gt; .w-inline-block<br/>.fade-up-card.w-dyn-item[role=&quot;listitem&quot;]:nth-child(1) &gt; .blog-card_item[data-scroll-speed=&quot;1.5&quot;][data-scroll=&quot;1&quot;] &gt; .blog-card_medium &gt; .blog-card---body &gt; .w-dyn-list<br/>.fade-up-card.w-dyn-item[role=&quot;listitem&quot;]:nth-child(1) &gt; .blog-card_item[data-scroll-speed=&quot;1.5&quot;][data-scroll=&quot;1&quot;] &gt; .blog-card_medium &gt; .blog-card---body &gt; .text-style-no-decoration.w-inline-block &gt; .max-width-375<br/>.fade-up-card.w-dyn-item[role=&quot;listitem&quot;]:nth-child(2) &gt; .blog-card_item[data-scroll-speed=&quot;1.5&quot;][data-scroll=&quot;1&quot;] &gt; .blog-card_medium &gt; .w-inline-block<br/>.fade-up-card.w-dyn-item[role=&quot;listitem&quot;]:nth-child(2) &gt; .blog-card_item[data-scroll-speed=&quot;1.5&quot;][data-scroll=&quot;1&quot;] &gt; .blog-card_medium &gt; .blog-card---body &gt; .w-dyn-list<br/>.fade-up-card.w-dyn-item[role=&quot;listitem&quot;]:nth-child(2) &gt; .blog-card_item[data-scroll-speed=&quot;1.5&quot;][data-scroll=&quot;1&quot;] &gt; .blog-card_medium &gt; .blog-card---body &gt; .text-style-no-decoration.w-inline-block &gt; .max-width-375<br/>.fade-up-card.w-dyn-item[role=&quot;listitem&quot;]:nth-child(3) &gt; .blog-card_item[data-scroll-speed=&quot;1.5&quot;][data-scroll=&quot;1&quot;] &gt; .blog-card_medium &gt; .w-inline-block<br/>.fade-up-card.w-dyn-item[role=&quot;listitem&quot;]:nth-child(3) &gt; .blog-card_item[data-scroll-speed=&quot;1.5&quot;][data-scroll=&quot;1&quot;] &gt; .blog-card_medium &gt; .blog-card---body &gt; .w-dyn-list<br/>.fade-up-card.w-dyn-item[role=&quot;listitem&quot;]:nth-child(3) &gt; .blog-card_item[data-scroll-speed=&quot;1.5&quot;][data-scroll=&quot;1&quot;] &gt; .blog-card_medium &gt; .blog-card---body &gt; .text-style-no-decoration.w-inline-block &gt; .max-width-375<br/>.overflow-hidden &gt; .padding-section-medium.padding-global &gt; .w-layout-blockcontainer.container-large.w-container &gt; .justify---center.row</pre>')">View Full</a>
+    </td>
+  <td>Fix any of the following:
+  Some page content is not contained by landmarks</td>
+  <td><a href="https://dequeuniversity.com/rules/axe/4.10/region?application=axeAPI" target="_blank">Help</a></td>
+</tr>
+</tbody>
+</table>
+</div>
+
+</details>
+</section>
+<section id="https%3A%2F%2Fwww.qed42.com%2Fservices%2Fdrupal%2Fdrupal-migration">
+<details >
+<summary><strong>6. 🔗 <a href="https://www.qed42.com/services/drupal/drupal-migration" target="_blank">https://www.qed42.com/services/drupal/drupal-migration</a> (4 violations)</strong></summary>
+
+<div class="table-wrapper">
+<table>
+<thead>
+<tr>
+  <th>Impact</th>
+  <th>Issue Type</th>
+  <th>HTML Snippet</th>
+  <th>Targets</th>
+  <th>Description</th>
+  <th>Help</th>
+</tr>
+</thead>
+<tbody>
+
+<tr class="impact-serious">
+  <td><strong>Serious</strong></td>
+  <td>html-has-lang</td>
+  <td><code>&lt;html data-wf-domain=&quot;www.qed42.com&quot; data-wf-page=&quot;6582e3121ab8f7b9552a1659&quot; data-wf-site=&quot;647068d3c7b3fbdedc13dd4f&quot; class=&quot;w-mod-js wf-kalam-n4-active wf-kalam-n7-active wf-courierprime-n4-active wf-sourceserif4-n5-active wf-sourceserif4-n3-active wf-sourceserif4-n4-active wf-sourceserif4-n6-active wf-plusjakartasans-i6-active w-mod-ix wf-plusjakartasans-n4-active wf-plusjakartasans-n5-active wf-plusjakartasans-n6-active wf-plusjakartasans-n8-active wf-active&quot;&gt;</code></td>
+  <td><code>html</code></td>
+  <td>Fix any of the following:
+  The &lt;html&gt; element does not have a lang attribute</td>
+  <td><a href="https://dequeuniversity.com/rules/axe/4.10/html-has-lang?application=axeAPI" target="_blank">Help</a></td>
+</tr>
+<tr class="impact-moderate">
+  <td><strong>Moderate</strong></td>
+  <td>landmark-one-main</td>
+  <td><code>&lt;html data-wf-domain=&quot;www.qed42.com&quot; data-wf-page=&quot;6582e3121ab8f7b9552a1659&quot; data-wf-site=&quot;647068d3c7b3fbdedc13dd4f&quot; class=&quot;w-mod-js wf-kalam-n4-active wf-kalam-n7-active wf-courierprime-n4-active wf-sourceserif4-n5-active wf-sourceserif4-n3-active wf-sourceserif4-n4-active wf-sourceserif4-n6-active wf-plusjakartasans-i6-active w-mod-ix wf-plusjakartasans-n4-active wf-plusjakartasans-n5-active wf-plusjakartasans-n6-active wf-plusjakartasans-n8-active wf-active&quot;&gt;</code></td>
+  <td><code>html</code></td>
+  <td>Fix all of the following:
+  Document does not have a main landmark</td>
+  <td><a href="https://dequeuniversity.com/rules/axe/4.10/landmark-one-main?application=axeAPI" target="_blank">Help</a></td>
+</tr>
+<tr class="impact-moderate">
+  <td><strong>Moderate</strong></td>
+  <td>landmark-unique</td>
+  <td><code>&lt;aside class=&quot;section_cta-banner&quot;&gt;</code></td>
+  <td><code>.section_cta-banner:nth-child(4)</code></td>
+  <td>Fix any of the following:
+  The landmark must have a unique aria-label, aria-labelledby, or title to make landmarks distinguishable</td>
+  <td><a href="https://dequeuniversity.com/rules/axe/4.10/landmark-unique?application=axeAPI" target="_blank">Help</a></td>
+</tr>
+<tr class="impact-moderate">
+  <td><strong>Moderate</strong></td>
+  <td>region</td>
+  <td><code>&lt;div class=&quot;cookie-content&quot;&gt;</code></td>
+  <td>
+      <code>.cookie-content&lt;br/&gt;.is-link&lt;br/&gt;.section_hero&lt;br/&gt;.section_process-diagram&lt;br/&gt;.section_accordion &amp;gt; .padding-section-medium.padding-global &amp;gt; .w-layout-blockcontainer.container-large.w-container &amp;gt; .row:nth-child(1)&lt;br/&gt;.section_accordion &amp;gt; .padding-section-medium.padding-global &amp;gt; .w-layout-blockcontainer.container-large.w-container &amp;gt; .justify---center.row &amp;gt; .accordion &amp;gt;…</code>
+      <br/>
+      <a href="javascript:void(0)" onclick="showPopup('<pre>.cookie-content<br/>.is-link<br/>.section_hero<br/>.section_process-diagram<br/>.section_accordion &gt; .padding-section-medium.padding-global &gt; .w-layout-blockcontainer.container-large.w-container &gt; .row:nth-child(1)<br/>.section_accordion &gt; .padding-section-medium.padding-global &gt; .w-layout-blockcontainer.container-large.w-container &gt; .justify---center.row &gt; .accordion &gt; .acc-active.accordion-item<br/>.section_accordion &gt; .padding-section-medium.padding-global &gt; .w-layout-blockcontainer.container-large.w-container &gt; .justify---center.row &gt; .accordion &gt; .accordion-item:nth-child(3) &gt; .accordion-heading<br/>.section_accordion &gt; .padding-section-medium.padding-global &gt; .w-layout-blockcontainer.container-large.w-container &gt; .justify---center.row &gt; .accordion &gt; .accordion-item:nth-child(5) &gt; .accordion-heading<br/>.section_accordion &gt; .padding-section-medium.padding-global &gt; .w-layout-blockcontainer.container-large.w-container &gt; .justify---center.row &gt; .accordion &gt; .accordion-item:nth-child(7) &gt; .accordion-heading<br/>.section_accordion &gt; .padding-section-medium.padding-global &gt; .w-layout-blockcontainer.container-large.w-container &gt; .justify---center.row &gt; .accordion &gt; .accordion-item:nth-child(9) &gt; .accordion-heading<br/>.section_accordion &gt; .padding-section-medium.padding-global &gt; .w-layout-blockcontainer.container-large.w-container &gt; .justify---center.row &gt; .accordion &gt; .accordion-item:nth-child(11) &gt; .accordion-heading<br/>.w-layout-blockcontainer.container-large.w-container &gt; .section-header.mb-4<br/>.background-color-secondary &gt; .padding-section-medium.padding-global &gt; .w-layout-blockcontainer.container-large.w-container &gt; .justify---center.row &gt; .accordion &gt; .acc-active.accordion-item<br/>.background-color-secondary &gt; .padding-section-medium.padding-global &gt; .w-layout-blockcontainer.container-large.w-container &gt; .justify---center.row &gt; .accordion &gt; .accordion-item:nth-child(3) &gt; .accordion-heading<br/>.background-color-secondary &gt; .padding-section-medium.padding-global &gt; .w-layout-blockcontainer.container-large.w-container &gt; .justify---center.row &gt; .accordion &gt; .accordion-item:nth-child(5) &gt; .accordion-heading<br/>.background-color-secondary &gt; .padding-section-medium.padding-global &gt; .w-layout-blockcontainer.container-large.w-container &gt; .justify---center.row &gt; .accordion &gt; .accordion-item:nth-child(7) &gt; .accordion-heading<br/>.background-color-secondary &gt; .padding-section-medium.padding-global &gt; .w-layout-blockcontainer.container-large.w-container &gt; .justify---center.row &gt; .accordion &gt; .accordion-item:nth-child(9) &gt; .accordion-heading<br/>.background-color-secondary &gt; .padding-section-medium.padding-global &gt; .w-layout-blockcontainer.container-large.w-container &gt; .justify---center.row &gt; .accordion &gt; .accordion-item:nth-child(11) &gt; .accordion-heading<br/>.accordion-item:nth-child(13) &gt; .accordion-heading<br/>.accordion-item:nth-child(15) &gt; .accordion-heading<br/>.accordion-item:nth-child(17) &gt; .accordion-heading<br/>.accordion-item:nth-child(19) &gt; .accordion-heading<br/>.accordion-item:nth-child(21) &gt; .accordion-heading<br/>.accordion-item:nth-child(23) &gt; .accordion-heading<br/>.accordion-item:nth-child(25) &gt; .accordion-heading<br/>.section_related-blogs</pre>')">View Full</a>
+    </td>
+  <td>Fix any of the following:
+  Some page content is not contained by landmarks</td>
+  <td><a href="https://dequeuniversity.com/rules/axe/4.10/region?application=axeAPI" target="_blank">Help</a></td>
+</tr>
+</tbody>
+</table>
+</div>
+
+</details>
+</section>
+<section id="https%3A%2F%2Fwww.qed42.com%2Fservices%2Fjs-engineering">
+<details >
+<summary><strong>7. 🔗 <a href="https://www.qed42.com/services/js-engineering" target="_blank">https://www.qed42.com/services/js-engineering</a> (4 violations)</strong></summary>
+
+<div class="table-wrapper">
+<table>
+<thead>
+<tr>
+  <th>Impact</th>
+  <th>Issue Type</th>
+  <th>HTML Snippet</th>
+  <th>Targets</th>
+  <th>Description</th>
+  <th>Help</th>
+</tr>
+</thead>
+<tbody>
+
+<tr class="impact-serious">
+  <td><strong>Serious</strong></td>
+  <td>aria-prohibited-attr</td>
+  <td><code>&lt;div id=&quot;animate-text&quot; aria-label=&quot;Frontend is built with React.js, Next.js, and Vue.js, frameworks chosen for flexibility, performance, and strong community support.Hybrid mobile apps are delivered using React Native from a shared codebase.Backend systems run on Node.js and Strapi CMS, designed for custom workflows and rapid iteration.Python is used for machine learning tasks, backend logic, and data APIs powering AI features.GenAI is integrated into development workflows to automate testing, improve delivery speed, and support data-informed decisions.With over 110+ notable contributions to Strapi and Next.js, we bring deep expertise and active participation in advancing these technologies&quot;&gt;</code></td>
+  <td><code>#animate-text</code></td>
+  <td>Fix all of the following:
+  aria-label attribute cannot be used on a div with no valid role attribute.</td>
+  <td><a href="https://dequeuniversity.com/rules/axe/4.10/aria-prohibited-attr?application=axeAPI" target="_blank">Help</a></td>
+</tr>
+<tr class="impact-serious">
+  <td><strong>Serious</strong></td>
+  <td>html-has-lang</td>
+  <td><code>&lt;html data-wf-domain=&quot;www.qed42.com&quot; data-wf-page=&quot;6582e3121ab8f7b9552a1655&quot; data-wf-site=&quot;647068d3c7b3fbdedc13dd4f&quot; class=&quot;w-mod-js w-mod-ix wf-plusjakartasans-n6-active wf-plusjakartasans-n4-active wf-plusjakartasans-n5-active wf-plusjakartasans-n8-active wf-kalam-n4-active wf-kalam-n7-active wf-courierprime-n4-active wf-sourceserif4-n5-active wf-sourceserif4-n6-active wf-sourceserif4-n4-active wf-sourceserif4-n3-active wf-plusjakartasans-i6-active wf-active&quot; style=&quot;scroll-behavior: auto;&quot;&gt;</code></td>
+  <td><code>html</code></td>
+  <td>Fix any of the following:
+  The &lt;html&gt; element does not have a lang attribute</td>
+  <td><a href="https://dequeuniversity.com/rules/axe/4.10/html-has-lang?application=axeAPI" target="_blank">Help</a></td>
+</tr>
+<tr class="impact-serious">
+  <td><strong>Serious</strong></td>
+  <td>link-name</td>
+  <td><code>&lt;a href=&quot;/blog-categories/javascript&quot; class=&quot;link-placeholder w-inline-block&quot;&gt;&lt;/a&gt;</code></td>
+  <td>
+      <code>.w-dyn-item[role=&amp;quot;listitem&amp;quot;]:nth-child(1) &amp;gt; .text-style-no-decoration.w-inline-block[fs-list-element=&amp;quot;item-link&amp;quot;] &amp;gt; .blog-card_item &amp;gt; .blog-card---body &amp;gt; .blog-card_category-grid &amp;gt; .w-dyn-list &amp;gt; .w-dyn-items[fs-cmsnest-collection=&amp;quot;categories&amp;quot;][fs-cmsnest-element=&amp;quot;nest-source&amp;quot;] &amp;gt;…</code>
+      <br/>
+      <a href="javascript:void(0)" onclick="showPopup('<pre>.w-dyn-item[role=&quot;listitem&quot;]:nth-child(1) &gt; .text-style-no-decoration.w-inline-block[fs-list-element=&quot;item-link&quot;] &gt; .blog-card_item &gt; .blog-card---body &gt; .blog-card_category-grid &gt; .w-dyn-list &gt; .w-dyn-items[fs-cmsnest-collection=&quot;categories&quot;][fs-cmsnest-element=&quot;nest-source&quot;] &gt; .blog-card_category-item.w-dyn-item[role=&quot;listitem&quot;] &gt; .link-placeholder.w-inline-block[href$=&quot;javascript&quot;]<br/>.w-dyn-item[role=&quot;listitem&quot;]:nth-child(2) &gt; .text-style-no-decoration.w-inline-block[fs-list-element=&quot;item-link&quot;] &gt; .blog-card_item &gt; .blog-card---body &gt; .blog-card_category-grid &gt; .w-dyn-list &gt; .w-dyn-items[fs-cmsnest-collection=&quot;categories&quot;][fs-cmsnest-element=&quot;nest-source&quot;] &gt; .blog-card_category-item.w-dyn-item[role=&quot;listitem&quot;]:nth-child(1) &gt; .link-placeholder.w-inline-block[href$=&quot;javascript&quot;]<br/>.blog-card_category-item.w-dyn-item[role=&quot;listitem&quot;]:nth-child(2) &gt; .link-placeholder.w-inline-block[href$=&quot;drupal&quot;]<br/>.w-dyn-item[role=&quot;listitem&quot;]:nth-child(3) &gt; .text-style-no-decoration.w-inline-block[fs-list-element=&quot;item-link&quot;] &gt; .blog-card_item &gt; .blog-card---body &gt; .blog-card_category-grid &gt; .w-dyn-list &gt; .w-dyn-items[fs-cmsnest-collection=&quot;categories&quot;][fs-cmsnest-element=&quot;nest-source&quot;] &gt; .blog-card_category-item.w-dyn-item[role=&quot;listitem&quot;] &gt; .link-placeholder.w-inline-block[href$=&quot;javascript&quot;]</pre>')">View Full</a>
+    </td>
+  <td>Fix all of the following:
+  Element is in tab order and does not have accessible text
+
+Fix any of the following:
+  Element does not have text that is visible to screen readers
+  aria-label attribute does not exist or is empty
+  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty
+  Element has no title attribute</td>
+  <td><a href="https://dequeuniversity.com/rules/axe/4.10/link-name?application=axeAPI" target="_blank">Help</a></td>
+</tr>
+<tr class="impact-moderate">
+  <td><strong>Moderate</strong></td>
+  <td>region</td>
+  <td><code>&lt;div class=&quot;cookie-content&quot;&gt;</code></td>
+  <td>
+      <code>.cookie-content&lt;br/&gt;.is-link.button[href$=&amp;quot;cookie-policy&amp;quot;]&lt;br/&gt;.section_hero&lt;br/&gt;.media-row&lt;br/&gt;.section_icon-cards&lt;br/&gt;.section_related-works&lt;br/&gt;.padding-section-medium.padding-global &amp;gt; .w-layout-blockcontainer.w-container.container-large &amp;gt; .section-header&lt;br/&gt;.hide-mobile-landscape&lt;br/&gt;.main-wrapper &amp;gt; div&lt;br/&gt;._50-50 &amp;gt; .max-width-xlarge&lt;br/&gt;.form-input-grid&lt;br/&gt;form &amp;gt;…</code>
+      <br/>
+      <a href="javascript:void(0)" onclick="showPopup('<pre>.cookie-content<br/>.is-link.button[href$=&quot;cookie-policy&quot;]<br/>.section_hero<br/>.media-row<br/>.section_icon-cards<br/>.section_related-works<br/>.padding-section-medium.padding-global &gt; .w-layout-blockcontainer.w-container.container-large &gt; .section-header<br/>.hide-mobile-landscape<br/>.main-wrapper &gt; div<br/>._50-50 &gt; .max-width-xlarge<br/>.form-input-grid<br/>form &gt; .cf-form_field-wrapper:nth-child(2)<br/>form &gt; .cf-form_field-wrapper:nth-child(3)<br/>.section-header_wrapper<br/>.acc-active<br/>.accordion-item:nth-child(3) &gt; .accordion-heading<br/>.accordion-item:nth-child(5) &gt; .accordion-heading<br/>.accordion-item:nth-child(7) &gt; .accordion-heading<br/>.width-full<br/>.button-group-center</pre>')">View Full</a>
+    </td>
+  <td>Fix any of the following:
+  Some page content is not contained by landmarks</td>
+  <td><a href="https://dequeuniversity.com/rules/axe/4.10/region?application=axeAPI" target="_blank">Help</a></td>
+</tr>
+</tbody>
+</table>
+</div>
+
+</details>
+</section>
+<section id="https%3A%2F%2Fwww.qed42.com%2Fservices%2Fquality-engineering%2Fweb-application-testing">
+<details >
+<summary><strong>8. 🔗 <a href="https://www.qed42.com/services/quality-engineering/web-application-testing" target="_blank">https://www.qed42.com/services/quality-engineering/web-application-testing</a> (4 violations)</strong></summary>
+
+<div class="table-wrapper">
+<table>
+<thead>
+<tr>
+  <th>Impact</th>
+  <th>Issue Type</th>
+  <th>HTML Snippet</th>
+  <th>Targets</th>
+  <th>Description</th>
+  <th>Help</th>
+</tr>
+</thead>
+<tbody>
+
+<tr class="impact-serious">
+  <td><strong>Serious</strong></td>
+  <td>html-has-lang</td>
+  <td><code>&lt;html data-wf-domain=&quot;www.qed42.com&quot; data-wf-page=&quot;6582e3121ab8f7b9552a16cc&quot; data-wf-site=&quot;647068d3c7b3fbdedc13dd4f&quot; class=&quot;w-mod-js w-mod-ix wf-plusjakartasans-i6-active wf-kalam-n4-active wf-plusjakartasans-n8-active wf-plusjakartasans-n4-active wf-plusjakartasans-n6-active wf-plusjakartasans-n5-active wf-sourceserif4-n5-active wf-sourceserif4-n4-active wf-sourceserif4-n6-active wf-sourceserif4-n3-active wf-courierprime-n4-active wf-kalam-n7-active wf-active&quot;&gt;</code></td>
+  <td><code>html</code></td>
+  <td>Fix any of the following:
+  The &lt;html&gt; element does not have a lang attribute</td>
+  <td><a href="https://dequeuniversity.com/rules/axe/4.10/html-has-lang?application=axeAPI" target="_blank">Help</a></td>
+</tr>
+<tr class="impact-moderate">
+  <td><strong>Moderate</strong></td>
+  <td>landmark-one-main</td>
+  <td><code>&lt;html data-wf-domain=&quot;www.qed42.com&quot; data-wf-page=&quot;6582e3121ab8f7b9552a16cc&quot; data-wf-site=&quot;647068d3c7b3fbdedc13dd4f&quot; class=&quot;w-mod-js w-mod-ix wf-plusjakartasans-i6-active wf-kalam-n4-active wf-plusjakartasans-n8-active wf-plusjakartasans-n4-active wf-plusjakartasans-n6-active wf-plusjakartasans-n5-active wf-sourceserif4-n5-active wf-sourceserif4-n4-active wf-sourceserif4-n6-active wf-sourceserif4-n3-active wf-courierprime-n4-active wf-kalam-n7-active wf-active&quot;&gt;</code></td>
+  <td><code>html</code></td>
+  <td>Fix all of the following:
+  Document does not have a main landmark</td>
+  <td><a href="https://dequeuniversity.com/rules/axe/4.10/landmark-one-main?application=axeAPI" target="_blank">Help</a></td>
+</tr>
+<tr class="impact-moderate">
+  <td><strong>Moderate</strong></td>
+  <td>landmark-unique</td>
+  <td><code>&lt;aside class=&quot;section_cta-banner&quot;&gt;</code></td>
+  <td><code>.section_cta-banner:nth-child(4)</code></td>
+  <td>Fix any of the following:
+  The landmark must have a unique aria-label, aria-labelledby, or title to make landmarks distinguishable</td>
+  <td><a href="https://dequeuniversity.com/rules/axe/4.10/landmark-unique?application=axeAPI" target="_blank">Help</a></td>
+</tr>
+<tr class="impact-moderate">
+  <td><strong>Moderate</strong></td>
+  <td>region</td>
+  <td><code>&lt;div class=&quot;cookie-content&quot;&gt;</code></td>
+  <td>
+      <code>.cookie-content&lt;br/&gt;.is-link&lt;br/&gt;.section_hero&lt;br/&gt;.section_process-diagram&lt;br/&gt;.section_accordion &amp;gt; .padding-section-medium.padding-global &amp;gt; .w-layout-blockcontainer.container-large.w-container &amp;gt; .row:nth-child(1)&lt;br/&gt;.section_accordion &amp;gt; .padding-section-medium.padding-global &amp;gt; .w-layout-blockcontainer.container-large.w-container &amp;gt; .justify---center.row &amp;gt; .accordion &amp;gt;…</code>
+      <br/>
+      <a href="javascript:void(0)" onclick="showPopup('<pre>.cookie-content<br/>.is-link<br/>.section_hero<br/>.section_process-diagram<br/>.section_accordion &gt; .padding-section-medium.padding-global &gt; .w-layout-blockcontainer.container-large.w-container &gt; .row:nth-child(1)<br/>.section_accordion &gt; .padding-section-medium.padding-global &gt; .w-layout-blockcontainer.container-large.w-container &gt; .justify---center.row &gt; .accordion &gt; .acc-active.accordion-item<br/>.section_accordion &gt; .padding-section-medium.padding-global &gt; .w-layout-blockcontainer.container-large.w-container &gt; .justify---center.row &gt; .accordion &gt; .accordion-item:nth-child(3) &gt; .accordion-heading<br/>.section_accordion &gt; .padding-section-medium.padding-global &gt; .w-layout-blockcontainer.container-large.w-container &gt; .justify---center.row &gt; .accordion &gt; .accordion-item:nth-child(5) &gt; .accordion-heading<br/>.section_accordion &gt; .padding-section-medium.padding-global &gt; .w-layout-blockcontainer.container-large.w-container &gt; .justify---center.row &gt; .accordion &gt; .accordion-item:nth-child(7) &gt; .accordion-heading<br/>.section_accordion &gt; .padding-section-medium.padding-global &gt; .w-layout-blockcontainer.container-large.w-container &gt; .justify---center.row &gt; .accordion &gt; .accordion-item:nth-child(9) &gt; .accordion-heading<br/>.section_accordion &gt; .padding-section-medium.padding-global &gt; .w-layout-blockcontainer.container-large.w-container &gt; .justify---center.row &gt; .accordion &gt; .accordion-item:nth-child(11) &gt; .accordion-heading<br/>.w-layout-blockcontainer.container-large.w-container &gt; .section-header.mb-4<br/>.background-color-secondary &gt; .padding-section-medium.padding-global &gt; .w-layout-blockcontainer.container-large.w-container &gt; .justify---center.row &gt; .accordion &gt; .acc-active.accordion-item<br/>.background-color-secondary &gt; .padding-section-medium.padding-global &gt; .w-layout-blockcontainer.container-large.w-container &gt; .justify---center.row &gt; .accordion &gt; .accordion-item:nth-child(3) &gt; .accordion-heading<br/>.background-color-secondary &gt; .padding-section-medium.padding-global &gt; .w-layout-blockcontainer.container-large.w-container &gt; .justify---center.row &gt; .accordion &gt; .accordion-item:nth-child(5) &gt; .accordion-heading<br/>.background-color-secondary &gt; .padding-section-medium.padding-global &gt; .w-layout-blockcontainer.container-large.w-container &gt; .justify---center.row &gt; .accordion &gt; .accordion-item:nth-child(7) &gt; .accordion-heading<br/>.background-color-secondary &gt; .padding-section-medium.padding-global &gt; .w-layout-blockcontainer.container-large.w-container &gt; .justify---center.row &gt; .accordion &gt; .accordion-item:nth-child(9) &gt; .accordion-heading<br/>.background-color-secondary &gt; .padding-section-medium.padding-global &gt; .w-layout-blockcontainer.container-large.w-container &gt; .justify---center.row &gt; .accordion &gt; .accordion-item:nth-child(11) &gt; .accordion-heading<br/>.d-none<br/>.fade-up-card.w-dyn-item[role=&quot;listitem&quot;]:nth-child(1) &gt; .blog-card_item[data-scroll-speed=&quot;1.5&quot;][data-scroll=&quot;1&quot;] &gt; .blog-card_medium &gt; .w-inline-block<br/>.fade-up-card.w-dyn-item[role=&quot;listitem&quot;]:nth-child(1) &gt; .blog-card_item[data-scroll-speed=&quot;1.5&quot;][data-scroll=&quot;1&quot;] &gt; .blog-card_medium &gt; .blog-card---body &gt; .w-dyn-list<br/>.fade-up-card.w-dyn-item[role=&quot;listitem&quot;]:nth-child(1) &gt; .blog-card_item[data-scroll-speed=&quot;1.5&quot;][data-scroll=&quot;1&quot;] &gt; .blog-card_medium &gt; .blog-card---body &gt; .text-style-no-decoration.w-inline-block &gt; .max-width-375<br/>.fade-up-card.w-dyn-item[role=&quot;listitem&quot;]:nth-child(2) &gt; .blog-card_item[data-scroll-speed=&quot;1.5&quot;][data-scroll=&quot;1&quot;] &gt; .blog-card_medium &gt; .w-inline-block<br/>.fade-up-card.w-dyn-item[role=&quot;listitem&quot;]:nth-child(2) &gt; .blog-card_item[data-scroll-speed=&quot;1.5&quot;][data-scroll=&quot;1&quot;] &gt; .blog-card_medium &gt; .blog-card---body &gt; .w-dyn-list<br/>.fade-up-card.w-dyn-item[role=&quot;listitem&quot;]:nth-child(2) &gt; .blog-card_item[data-scroll-speed=&quot;1.5&quot;][data-scroll=&quot;1&quot;] &gt; .blog-card_medium &gt; .blog-card---body &gt; .text-style-no-decoration.w-inline-block &gt; .max-width-375<br/>.fade-up-card.w-dyn-item[role=&quot;listitem&quot;]:nth-child(3) &gt; .blog-card_item[data-scroll-speed=&quot;1.5&quot;][data-scroll=&quot;1&quot;] &gt; .blog-card_medium &gt; .w-inline-block<br/>.fade-up-card.w-dyn-item[role=&quot;listitem&quot;]:nth-child(3) &gt; .blog-card_item[data-scroll-speed=&quot;1.5&quot;][data-scroll=&quot;1&quot;] &gt; .blog-card_medium &gt; .blog-card---body &gt; .w-dyn-list<br/>.fade-up-card.w-dyn-item[role=&quot;listitem&quot;]:nth-child(3) &gt; .blog-card_item[data-scroll-speed=&quot;1.5&quot;][data-scroll=&quot;1&quot;] &gt; .blog-card_medium &gt; .blog-card---body &gt; .text-style-no-decoration.w-inline-block &gt; .max-width-375<br/>.overflow-hidden &gt; .padding-section-medium.padding-global &gt; .w-layout-blockcontainer.container-large.w-container &gt; .justify---center.row</pre>')">View Full</a>
+    </td>
+  <td>Fix any of the following:
+  Some page content is not contained by landmarks</td>
+  <td><a href="https://dequeuniversity.com/rules/axe/4.10/region?application=axeAPI" target="_blank">Help</a></td>
+</tr>
+</tbody>
+</table>
+</div>
+
+</details>
+</section>
+<section id="https%3A%2F%2Fwww.qed42.com%2Fservices%2Fdrupal%2Fdrupal-development">
+<details >
+<summary><strong>9. 🔗 <a href="https://www.qed42.com/services/drupal/drupal-development" target="_blank">https://www.qed42.com/services/drupal/drupal-development</a> (4 violations)</strong></summary>
+
+<div class="table-wrapper">
+<table>
+<thead>
+<tr>
+  <th>Impact</th>
+  <th>Issue Type</th>
+  <th>HTML Snippet</th>
+  <th>Targets</th>
+  <th>Description</th>
+  <th>Help</th>
+</tr>
+</thead>
+<tbody>
+
+<tr class="impact-serious">
+  <td><strong>Serious</strong></td>
+  <td>html-has-lang</td>
+  <td><code>&lt;html data-wf-domain=&quot;www.qed42.com&quot; data-wf-page=&quot;6582e3121ab8f7b9552a1658&quot; data-wf-site=&quot;647068d3c7b3fbdedc13dd4f&quot; class=&quot;w-mod-js w-mod-ix wf-plusjakartasans-n5-active wf-plusjakartasans-n6-active wf-plusjakartasans-n8-active wf-plusjakartasans-n4-active wf-kalam-n4-active wf-kalam-n7-active wf-plusjakartasans-i6-active wf-courierprime-n4-active wf-sourceserif4-n6-active wf-sourceserif4-n3-active wf-sourceserif4-n5-active wf-sourceserif4-n4-active wf-active&quot;&gt;</code></td>
+  <td><code>html</code></td>
+  <td>Fix any of the following:
+  The &lt;html&gt; element does not have a lang attribute</td>
+  <td><a href="https://dequeuniversity.com/rules/axe/4.10/html-has-lang?application=axeAPI" target="_blank">Help</a></td>
+</tr>
+<tr class="impact-moderate">
+  <td><strong>Moderate</strong></td>
+  <td>landmark-one-main</td>
+  <td><code>&lt;html data-wf-domain=&quot;www.qed42.com&quot; data-wf-page=&quot;6582e3121ab8f7b9552a1658&quot; data-wf-site=&quot;647068d3c7b3fbdedc13dd4f&quot; class=&quot;w-mod-js w-mod-ix wf-plusjakartasans-n5-active wf-plusjakartasans-n6-active wf-plusjakartasans-n8-active wf-plusjakartasans-n4-active wf-kalam-n4-active wf-kalam-n7-active wf-plusjakartasans-i6-active wf-courierprime-n4-active wf-sourceserif4-n6-active wf-sourceserif4-n3-active wf-sourceserif4-n5-active wf-sourceserif4-n4-active wf-active&quot;&gt;</code></td>
+  <td><code>html</code></td>
+  <td>Fix all of the following:
+  Document does not have a main landmark</td>
+  <td><a href="https://dequeuniversity.com/rules/axe/4.10/landmark-one-main?application=axeAPI" target="_blank">Help</a></td>
+</tr>
+<tr class="impact-moderate">
+  <td><strong>Moderate</strong></td>
+  <td>landmark-unique</td>
+  <td><code>&lt;aside class=&quot;section_cta-banner&quot;&gt;</code></td>
+  <td><code>.section_cta-banner:nth-child(4)</code></td>
+  <td>Fix any of the following:
+  The landmark must have a unique aria-label, aria-labelledby, or title to make landmarks distinguishable</td>
+  <td><a href="https://dequeuniversity.com/rules/axe/4.10/landmark-unique?application=axeAPI" target="_blank">Help</a></td>
+</tr>
+<tr class="impact-moderate">
+  <td><strong>Moderate</strong></td>
+  <td>region</td>
+  <td><code>&lt;div class=&quot;cookie-content&quot;&gt;</code></td>
+  <td>
+      <code>.cookie-content&lt;br/&gt;.is-link&lt;br/&gt;.section_hero&lt;br/&gt;.section_process-diagram&lt;br/&gt;.section_accordion &amp;gt; .padding-section-medium.padding-global &amp;gt; .w-layout-blockcontainer.container-large.w-container &amp;gt; .row:nth-child(1)&lt;br/&gt;.padding-section-medium.padding-global &amp;gt; .w-layout-blockcontainer.container-large.w-container &amp;gt; .justify---center.row &amp;gt; .accordion &amp;gt;…</code>
+      <br/>
+      <a href="javascript:void(0)" onclick="showPopup('<pre>.cookie-content<br/>.is-link<br/>.section_hero<br/>.section_process-diagram<br/>.section_accordion &gt; .padding-section-medium.padding-global &gt; .w-layout-blockcontainer.container-large.w-container &gt; .row:nth-child(1)<br/>.padding-section-medium.padding-global &gt; .w-layout-blockcontainer.container-large.w-container &gt; .justify---center.row &gt; .accordion &gt; .acc-active.accordion-item<br/>.padding-section-medium.padding-global &gt; .w-layout-blockcontainer.container-large.w-container &gt; .justify---center.row &gt; .accordion &gt; .accordion-item:nth-child(3) &gt; .accordion-heading<br/>.padding-section-medium.padding-global &gt; .w-layout-blockcontainer.container-large.w-container &gt; .justify---center.row &gt; .accordion &gt; .accordion-item:nth-child(5) &gt; .accordion-heading<br/>.padding-section-medium.padding-global &gt; .w-layout-blockcontainer.container-large.w-container &gt; .justify---center.row &gt; .accordion &gt; .accordion-item:nth-child(7) &gt; .accordion-heading<br/>.w-layout-blockcontainer.container-large.w-container &gt; .section-header.mb-4<br/>.padding-section-large &gt; .w-layout-blockcontainer.container-large.w-container &gt; .justify---center.row &gt; .accordion &gt; .acc-active.accordion-item<br/>.padding-section-large &gt; .w-layout-blockcontainer.container-large.w-container &gt; .justify---center.row &gt; .accordion &gt; .accordion-item:nth-child(3) &gt; .accordion-heading<br/>.padding-section-large &gt; .w-layout-blockcontainer.container-large.w-container &gt; .justify---center.row &gt; .accordion &gt; .accordion-item:nth-child(5) &gt; .accordion-heading<br/>.padding-section-large &gt; .w-layout-blockcontainer.container-large.w-container &gt; .justify---center.row &gt; .accordion &gt; .accordion-item:nth-child(7) &gt; .accordion-heading<br/>.accordion-item:nth-child(9) &gt; .accordion-heading<br/>.accordion-item:nth-child(11) &gt; .accordion-heading<br/>.accordion-item:nth-child(13) &gt; .accordion-heading<br/>.accordion-item:nth-child(15) &gt; .accordion-heading<br/>.accordion-item:nth-child(17) &gt; .accordion-heading<br/>.section_related-blogs</pre>')">View Full</a>
+    </td>
+  <td>Fix any of the following:
+  Some page content is not contained by landmarks</td>
+  <td><a href="https://dequeuniversity.com/rules/axe/4.10/region?application=axeAPI" target="_blank">Help</a></td>
+</tr>
+</tbody>
+</table>
+</div>
+
+</details>
+</section>
+<section id="https%3A%2F%2Fwww.qed42.com%2Fservices%2Fdrupal">
+<details >
+<summary><strong>10. 🔗 <a href="https://www.qed42.com/services/drupal" target="_blank">https://www.qed42.com/services/drupal</a> (5 violations)</strong></summary>
+
+<div class="table-wrapper">
+<table>
+<thead>
+<tr>
+  <th>Impact</th>
+  <th>Issue Type</th>
+  <th>HTML Snippet</th>
+  <th>Targets</th>
+  <th>Description</th>
+  <th>Help</th>
+</tr>
+</thead>
+<tbody>
+
+<tr class="impact-serious">
+  <td><strong>Serious</strong></td>
+  <td>frame-title</td>
+  <td><code>&lt;iframe src=&quot;https://player.vimeo.com/video/951924156?transparent=0&amp;amp;autoplay=1&amp;amp;loop=1&amp;amp;muted=1&amp;amp;autopause=0&amp;amp;background=1&quot; webkitallowfullscreen=&quot;&quot; mozallowfullscreen=&quot;&quot; allowfullscreen=&quot;&quot; frameborder=&quot;0&quot; data-ready=&quot;true&quot;&gt;&lt;/iframe&gt;</code></td>
+  <td><code>iframe</code></td>
+  <td>Fix any of the following:
+  Element has no title attribute
+  aria-label attribute does not exist or is empty
+  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty
+  Element&#39;s default semantics were not overridden with role=&quot;none&quot; or role=&quot;presentation&quot;</td>
+  <td><a href="https://dequeuniversity.com/rules/axe/4.10/frame-title?application=axeAPI" target="_blank">Help</a></td>
+</tr>
+<tr class="impact-serious">
+  <td><strong>Serious</strong></td>
+  <td>html-has-lang</td>
+  <td><code>&lt;html data-wf-domain=&quot;www.qed42.com&quot; data-wf-page=&quot;6582e3121ab8f7b9552a1657&quot; data-wf-site=&quot;647068d3c7b3fbdedc13dd4f&quot; class=&quot;w-mod-js w-mod-ix wf-plusjakartasans-n5-active wf-plusjakartasans-n8-active wf-plusjakartasans-n4-active wf-plusjakartasans-n6-active wf-kalam-n4-active wf-kalam-n7-active wf-courierprime-n4-active wf-sourceserif4-n5-active wf-sourceserif4-n3-active wf-sourceserif4-n6-active wf-sourceserif4-n4-active wf-plusjakartasans-i6-active wf-active&quot;&gt;</code></td>
+  <td><code>html</code></td>
+  <td>Fix any of the following:
+  The &lt;html&gt; element does not have a lang attribute</td>
+  <td><a href="https://dequeuniversity.com/rules/axe/4.10/html-has-lang?application=axeAPI" target="_blank">Help</a></td>
+</tr>
+<tr class="impact-serious">
+  <td><strong>Serious</strong></td>
+  <td>link-name</td>
+  <td><code>&lt;a href=&quot;/blog-categories/drupal&quot; class=&quot;link-placeholder w-inline-block&quot;&gt;&lt;/a&gt;</code></td>
+  <td>
+      <code>.w-dyn-item[role=&amp;quot;listitem&amp;quot;]:nth-child(1) &amp;gt; .text-style-no-decoration.w-inline-block[fs-list-element=&amp;quot;item-link&amp;quot;] &amp;gt; .blog-card_item &amp;gt; .blog-card---body &amp;gt; .blog-card_category-grid &amp;gt; .w-dyn-list &amp;gt; .blog-card_category-grid[fs-cmsnest-collection=&amp;quot;categories&amp;quot;][fs-cmsnest-element=&amp;quot;nest-source&amp;quot;] &amp;gt;…</code>
+      <br/>
+      <a href="javascript:void(0)" onclick="showPopup('<pre>.w-dyn-item[role=&quot;listitem&quot;]:nth-child(1) &gt; .text-style-no-decoration.w-inline-block[fs-list-element=&quot;item-link&quot;] &gt; .blog-card_item &gt; .blog-card---body &gt; .blog-card_category-grid &gt; .w-dyn-list &gt; .blog-card_category-grid[fs-cmsnest-collection=&quot;categories&quot;][fs-cmsnest-element=&quot;nest-source&quot;] &gt; .blog-card_category-item.w-dyn-item[role=&quot;listitem&quot;] &gt; .link-placeholder.w-inline-block[href$=&quot;drupal&quot;]<br/>.w-dyn-item[role=&quot;listitem&quot;]:nth-child(2) &gt; .text-style-no-decoration.w-inline-block[fs-list-element=&quot;item-link&quot;] &gt; .blog-card_item &gt; .blog-card---body &gt; .blog-card_category-grid &gt; .w-dyn-list &gt; .blog-card_category-grid[fs-cmsnest-collection=&quot;categories&quot;][fs-cmsnest-element=&quot;nest-source&quot;] &gt; .blog-card_category-item.w-dyn-item[role=&quot;listitem&quot;]:nth-child(1) &gt; .link-placeholder.w-inline-block[href$=&quot;open-source&quot;]<br/>.w-dyn-item[role=&quot;listitem&quot;]:nth-child(2) &gt; .text-style-no-decoration.w-inline-block[fs-list-element=&quot;item-link&quot;] &gt; .blog-card_item &gt; .blog-card---body &gt; .blog-card_category-grid &gt; .w-dyn-list &gt; .blog-card_category-grid[fs-cmsnest-collection=&quot;categories&quot;][fs-cmsnest-element=&quot;nest-source&quot;] &gt; .blog-card_category-item.w-dyn-item[role=&quot;listitem&quot;]:nth-child(2) &gt; .link-placeholder.w-inline-block[href$=&quot;drupal&quot;]<br/>.w-dyn-item[role=&quot;listitem&quot;]:nth-child(3) &gt; .text-style-no-decoration.w-inline-block[fs-list-element=&quot;item-link&quot;] &gt; .blog-card_item &gt; .blog-card---body &gt; .blog-card_category-grid &gt; .w-dyn-list &gt; .blog-card_category-grid[fs-cmsnest-collection=&quot;categories&quot;][fs-cmsnest-element=&quot;nest-source&quot;] &gt; .blog-card_category-item.w-dyn-item[role=&quot;listitem&quot;]:nth-child(1) &gt; .link-placeholder.w-inline-block[href$=&quot;open-source&quot;]<br/>.w-dyn-item[role=&quot;listitem&quot;]:nth-child(3) &gt; .text-style-no-decoration.w-inline-block[fs-list-element=&quot;item-link&quot;] &gt; .blog-card_item &gt; .blog-card---body &gt; .blog-card_category-grid &gt; .w-dyn-list &gt; .blog-card_category-grid[fs-cmsnest-collection=&quot;categories&quot;][fs-cmsnest-element=&quot;nest-source&quot;] &gt; .blog-card_category-item.w-dyn-item[role=&quot;listitem&quot;]:nth-child(2) &gt; .link-placeholder.w-inline-block[href$=&quot;drupal&quot;]</pre>')">View Full</a>
+    </td>
+  <td>Fix all of the following:
+  Element is in tab order and does not have accessible text
+
+Fix any of the following:
+  Element does not have text that is visible to screen readers
+  aria-label attribute does not exist or is empty
+  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty
+  Element has no title attribute</td>
+  <td><a href="https://dequeuniversity.com/rules/axe/4.10/link-name?application=axeAPI" target="_blank">Help</a></td>
+</tr>
+<tr class="impact-moderate">
+  <td><strong>Moderate</strong></td>
+  <td>landmark-one-main</td>
+  <td><code>&lt;html data-wf-domain=&quot;www.qed42.com&quot; data-wf-page=&quot;6582e3121ab8f7b9552a1657&quot; data-wf-site=&quot;647068d3c7b3fbdedc13dd4f&quot; class=&quot;w-mod-js w-mod-ix wf-plusjakartasans-n5-active wf-plusjakartasans-n8-active wf-plusjakartasans-n4-active wf-plusjakartasans-n6-active wf-kalam-n4-active wf-kalam-n7-active wf-courierprime-n4-active wf-sourceserif4-n5-active wf-sourceserif4-n3-active wf-sourceserif4-n6-active wf-sourceserif4-n4-active wf-plusjakartasans-i6-active wf-active&quot;&gt;</code></td>
+  <td><code>html</code></td>
+  <td>Fix all of the following:
+  Document does not have a main landmark</td>
+  <td><a href="https://dequeuniversity.com/rules/axe/4.10/landmark-one-main?application=axeAPI" target="_blank">Help</a></td>
+</tr>
+<tr class="impact-moderate">
+  <td><strong>Moderate</strong></td>
+  <td>region</td>
+  <td><code>&lt;div class=&quot;cookie-content&quot;&gt;</code></td>
+  <td>
+      <code>.cookie-content&lt;br/&gt;.is-link.button[href$=&amp;quot;cookie-policy&amp;quot;]&lt;br/&gt;.section_hero&lt;br/&gt;div[data-scroll-delay=&amp;quot;0.05&amp;quot;]&lt;br/&gt;div[data-scroll-delay=&amp;quot;0.03&amp;quot;]&lt;br/&gt;div[data-scroll-speed=&amp;quot;-2&amp;quot;]&lt;br/&gt;.banner-content-row&lt;br/&gt;.section_icon-cards&lt;br/&gt;.button-link&lt;br/&gt;.related-works &amp;gt;…</code>
+      <br/>
+      <a href="javascript:void(0)" onclick="showPopup('<pre>.cookie-content<br/>.is-link.button[href$=&quot;cookie-policy&quot;]<br/>.section_hero<br/>div[data-scroll-delay=&quot;0.05&quot;]<br/>div[data-scroll-delay=&quot;0.03&quot;]<br/>div[data-scroll-speed=&quot;-2&quot;]<br/>.banner-content-row<br/>.section_icon-cards<br/>.button-link<br/>.related-works &gt; .w-dyn-list<br/>.section_testimonials<br/>.section-header_wrapper<br/>.acc-active<br/>.accordion-item:nth-child(3) &gt; .accordion-heading<br/>.accordion-item:nth-child(5) &gt; .accordion-heading<br/>.accordion-item:nth-child(7) &gt; .accordion-heading<br/>.accordion-item:nth-child(9) &gt; .accordion-heading<br/>.accordion-item:nth-child(11) &gt; .accordion-heading<br/>.accordion-item:nth-child(13) &gt; .accordion-heading<br/>.accordion-item:nth-child(15) &gt; .accordion-heading<br/>.accordion-item:nth-child(17) &gt; .accordion-heading<br/>.width-full<br/>.button-group-center</pre>')">View Full</a>
+    </td>
+  <td>Fix any of the following:
+  Some page content is not contained by landmarks</td>
+  <td><a href="https://dequeuniversity.com/rules/axe/4.10/region?application=axeAPI" target="_blank">Help</a></td>
+</tr>
+</tbody>
+</table>
+</div>
+
+</details>
+</section>
+
+<div id="popupOverlay"></div>
+<div id="popupContent"></div>
+
+<script>
+function showPopup(content) {
+  document.getElementById('popupContent').innerHTML = content;
+  document.getElementById('popupOverlay').style.display = 'block';
+  document.getElementById('popupContent').style.display = 'block';
+}
+function hidePopup() {
+  document.getElementById('popupOverlay').style.display = 'none';
+  document.getElementById('popupContent').style.display = 'none';
+}
+document.getElementById('popupOverlay').addEventListener('click', hidePopup);
+</script>
+
+</body>
+</html>

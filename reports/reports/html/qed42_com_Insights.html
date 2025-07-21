@@ -1,0 +1,1061 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Accessibility Report</title>
+<style>
+html, body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  padding: 20px 50px;
+  background: #f9f9f9;
+  color: #333;
+}
+h1 {
+  color: #2c3e50;
+  border-bottom: 2px solid #ddd;
+  padding-bottom: 5px;
+}
+h2 {
+  color: #34495e;
+}
+.no-violations {
+  color: green;
+  font-weight: bold;
+}
+code {
+  background: #f0f0f0;
+  padding: 2px 4px;
+  border-radius: 3px;
+  word-break: break-word;
+}
+.table-wrapper {
+  overflow-x: auto;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+th {
+  background: #3498db;
+  color: white;
+  font-weight: bold;
+  padding: 6px;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+td, th {
+  border: 1px solid #ccc;
+  padding: 6px;
+  vertical-align: top;
+  font-size: 0.9em;
+  word-wrap: break-word;
+}
+tr.impact-critical { background: #f8d7da; }
+tr.impact-serious { background: #f5c6cb; }
+tr.impact-moderate { background: #fff3cd; }
+tr.impact-minor { background: #d1ecf1; }
+tr.impact-unknown { background: #eee; }
+
+/* Column widths */
+th:nth-child(1), td:nth-child(1) { width: 10%; }
+th:nth-child(2), td:nth-child(2) { width: 10%; }
+th:nth-child(3), td:nth-child(3) { width: 25%; }
+th:nth-child(4), td:nth-child(4) { width: 25%; }
+th:nth-child(5), td:nth-child(5) { width: 20%; }
+th:nth-child(6), td:nth-child(6) { width: 10%; }
+
+details summary {
+  cursor: pointer;
+  background: #ecf0f1;
+  padding: 8px;
+  border-radius: 3px;
+  margin-bottom: 5px;
+}
+section {
+  margin-bottom: 2em;
+  border-bottom: 1px solid #ddd;
+  padding-bottom: 1em;
+}
+a {
+  color: #2980b9;
+  text-decoration: none;
+}
+a:hover {
+  text-decoration: underline;
+}
+@media (max-width: 768px) {
+  table, thead, tbody, th, td, tr {
+    font-size: 0.8em;
+  }
+}
+
+/* Popup styles */
+#popupOverlay {
+  display: none;
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: rgba(0,0,0,0.5);
+  z-index: 999;
+}
+#popupContent {
+  display: none;
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: white;
+  border: 1px solid #ccc;
+  padding: 20px;
+  max-height: 80%;
+  overflow: auto;
+  z-index: 1000;
+  max-width: 95%;
+  width: 60%;
+}
+</style>
+</head>
+<body>
+<h1>Accessibility Report — <span class="group-name"></span></h1>
+
+
+<section id="https%3A%2F%2Fwww.qed42.com%2Finsights%2Fpublishing-mean-packages">
+<details open>
+<summary><strong>1. 🔗 <a href="https://www.qed42.com/insights/publishing-mean-packages" target="_blank">https://www.qed42.com/insights/publishing-mean-packages</a> (6 violations)</strong></summary>
+
+<div class="table-wrapper">
+<table>
+<thead>
+<tr>
+  <th>Impact</th>
+  <th>Issue Type</th>
+  <th>HTML Snippet</th>
+  <th>Targets</th>
+  <th>Description</th>
+  <th>Help</th>
+</tr>
+</thead>
+<tbody>
+
+<tr class="impact-serious">
+  <td><strong>Serious</strong></td>
+  <td>color-contrast</td>
+  <td><code>&lt;span class=&quot;hljs-keyword&quot;&gt;register&lt;/span&gt;</code></td>
+  <td><code>.hljs-keyword&lt;br/&gt;.hljs-built_in</code></td>
+  <td>Fix any of the following:
+  Element has insufficient color contrast of 3.31 (foreground color: #bf568b, background color: #2b2b2b, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1</td>
+  <td><a href="https://dequeuniversity.com/rules/axe/4.10/color-contrast?application=axeAPI" target="_blank">Help</a></td>
+</tr>
+<tr class="impact-serious">
+  <td><strong>Serious</strong></td>
+  <td>html-has-lang</td>
+  <td><code>&lt;html data-wf-domain=&quot;www.qed42.com&quot; data-wf-page=&quot;6582e3121ab8f7b9552a1634&quot; data-wf-site=&quot;647068d3c7b3fbdedc13dd4f&quot; data-wf-collection=&quot;6582e3121ab8f7b9552a15a2&quot; data-wf-item-slug=&quot;publishing-mean-packages&quot; class=&quot;w-mod-js wf-plusjakartasans-n4-active wf-plusjakartasans-n6-active wf-plusjakartasans-n8-active wf-plusjakartasans-n5-active wf-kalam-n4-active wf-kalam-n7-active wf-courierprime-n4-active wf-sourceserif4-n6-active wf-sourceserif4-n3-active wf-sourceserif4-n4-active wf-sourceserif4-n5-active wf-plusjakartasans-i6-active wf-active w-mod-ix&quot; style=&quot;scroll-behavior: smooth;&quot;&gt;</code></td>
+  <td><code>html</code></td>
+  <td>Fix any of the following:
+  The &lt;html&gt; element does not have a lang attribute</td>
+  <td><a href="https://dequeuniversity.com/rules/axe/4.10/html-has-lang?application=axeAPI" target="_blank">Help</a></td>
+</tr>
+<tr class="impact-serious">
+  <td><strong>Serious</strong></td>
+  <td>link-name</td>
+  <td><code>&lt;a href=&quot;#top&quot; class=&quot;scroll-to-top w-inline-block&quot;&gt;</code></td>
+  <td><code>.scroll-to-top&lt;br/&gt;a[href$=&amp;quot;javascript&amp;quot;]</code></td>
+  <td>Fix all of the following:
+  Element is in tab order and does not have accessible text
+
+Fix any of the following:
+  Element does not have text that is visible to screen readers
+  aria-label attribute does not exist or is empty
+  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty
+  Element has no title attribute</td>
+  <td><a href="https://dequeuniversity.com/rules/axe/4.10/link-name?application=axeAPI" target="_blank">Help</a></td>
+</tr>
+<tr class="impact-moderate">
+  <td><strong>Moderate</strong></td>
+  <td>landmark-no-duplicate-banner</td>
+  <td><code>&lt;div data-animation=&quot;default&quot; data-collapse=&quot;medium&quot; data-duration=&quot;400&quot; data-easing=&quot;ease&quot; data-easing2=&quot;ease&quot; role=&quot;banner&quot; class=&quot;navbar-logo-center-container w-nav&quot;&gt;</code></td>
+  <td><code>.navbar-logo-center-container</code></td>
+  <td>Fix any of the following:
+  Document has more than one banner landmark</td>
+  <td><a href="https://dequeuniversity.com/rules/axe/4.10/landmark-no-duplicate-banner?application=axeAPI" target="_blank">Help</a></td>
+</tr>
+<tr class="impact-moderate">
+  <td><strong>Moderate</strong></td>
+  <td>landmark-one-main</td>
+  <td><code>&lt;html data-wf-domain=&quot;www.qed42.com&quot; data-wf-page=&quot;6582e3121ab8f7b9552a1634&quot; data-wf-site=&quot;647068d3c7b3fbdedc13dd4f&quot; data-wf-collection=&quot;6582e3121ab8f7b9552a15a2&quot; data-wf-item-slug=&quot;publishing-mean-packages&quot; class=&quot;w-mod-js wf-plusjakartasans-n4-active wf-plusjakartasans-n6-active wf-plusjakartasans-n8-active wf-plusjakartasans-n5-active wf-kalam-n4-active wf-kalam-n7-active wf-courierprime-n4-active wf-sourceserif4-n6-active wf-sourceserif4-n3-active wf-sourceserif4-n4-active wf-sourceserif4-n5-active wf-plusjakartasans-i6-active wf-active w-mod-ix&quot; style=&quot;scroll-behavior: smooth;&quot;&gt;</code></td>
+  <td><code>html</code></td>
+  <td>Fix all of the following:
+  Document does not have a main landmark</td>
+  <td><a href="https://dequeuniversity.com/rules/axe/4.10/landmark-one-main?application=axeAPI" target="_blank">Help</a></td>
+</tr>
+<tr class="impact-moderate">
+  <td><strong>Moderate</strong></td>
+  <td>region</td>
+  <td><code>&lt;div class=&quot;cookie-content&quot;&gt;</code></td>
+  <td>
+      <code>.cookie-content&lt;br/&gt;.is-link&lt;br/&gt;.blog-category-list&lt;br/&gt;.blog-dates &amp;gt; .text-weight-medium:nth-child(1)&lt;br/&gt;.blog-hero_header &amp;gt; .text-align-center&lt;br/&gt;.container-large.w-container &amp;gt; .padding-top.padding-large&lt;br/&gt;p:nth-child(2)&lt;br/&gt;p:nth-child(3)&lt;br/&gt;.w-embed:nth-child(4) &amp;gt; .code-container &amp;gt; pre&lt;br/&gt;figure&lt;br/&gt;p:nth-child(6)&lt;br/&gt;p:nth-child(7)&lt;br/&gt;.w-embed:nth-child(8) &amp;gt;…</code>
+      <br/>
+      <a href="javascript:void(0)" onclick="showPopup('<pre>.cookie-content<br/>.is-link<br/>.blog-category-list<br/>.blog-dates &gt; .text-weight-medium:nth-child(1)<br/>.blog-hero_header &gt; .text-align-center<br/>.container-large.w-container &gt; .padding-top.padding-large<br/>p:nth-child(2)<br/>p:nth-child(3)<br/>.w-embed:nth-child(4) &gt; .code-container &gt; pre<br/>figure<br/>p:nth-child(6)<br/>p:nth-child(7)<br/>.w-embed:nth-child(8) &gt; .code-container &gt; pre<br/>p:nth-child(9)<br/>p:nth-child(10)<br/>.auther-card &gt; .text-grey.text-size-small<br/>.text-size-medium</pre>')">View Full</a>
+    </td>
+  <td>Fix any of the following:
+  Some page content is not contained by landmarks</td>
+  <td><a href="https://dequeuniversity.com/rules/axe/4.10/region?application=axeAPI" target="_blank">Help</a></td>
+</tr>
+</tbody>
+</table>
+</div>
+
+</details>
+</section>
+<section id="https%3A%2F%2Fwww.qed42.com%2Finsights%2Fprogressive-decoupled-drupal-setup">
+<details >
+<summary><strong>2. 🔗 <a href="https://www.qed42.com/insights/progressive-decoupled-drupal-setup" target="_blank">https://www.qed42.com/insights/progressive-decoupled-drupal-setup</a> (7 violations)</strong></summary>
+
+<div class="table-wrapper">
+<table>
+<thead>
+<tr>
+  <th>Impact</th>
+  <th>Issue Type</th>
+  <th>HTML Snippet</th>
+  <th>Targets</th>
+  <th>Description</th>
+  <th>Help</th>
+</tr>
+</thead>
+<tbody>
+
+<tr class="impact-serious">
+  <td><strong>Serious</strong></td>
+  <td>color-contrast</td>
+  <td><code>&lt;span class=&quot;hljs-title function_&quot;&gt;render&lt;/span&gt;</code></td>
+  <td><code>.function_.hljs-title:nth-child(2)&lt;br/&gt;.function_.hljs-title:nth-child(4)&lt;br/&gt;.hljs-comment</code></td>
+  <td>Fix any of the following:
+  Element has insufficient color contrast of 2.81 (foreground color: #8b56bf, background color: #2b2b2b, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1</td>
+  <td><a href="https://dequeuniversity.com/rules/axe/4.10/color-contrast?application=axeAPI" target="_blank">Help</a></td>
+</tr>
+<tr class="impact-serious">
+  <td><strong>Serious</strong></td>
+  <td>html-has-lang</td>
+  <td><code>&lt;html data-wf-domain=&quot;www.qed42.com&quot; data-wf-page=&quot;6582e3121ab8f7b9552a1634&quot; data-wf-site=&quot;647068d3c7b3fbdedc13dd4f&quot; data-wf-collection=&quot;6582e3121ab8f7b9552a15a2&quot; data-wf-item-slug=&quot;progressive-decoupled-drupal-setup&quot; class=&quot;w-mod-js wf-plusjakartasans-n5-active wf-plusjakartasans-n6-active wf-plusjakartasans-n4-active wf-plusjakartasans-n8-active wf-kalam-n4-active wf-kalam-n7-active wf-courierprime-n4-active wf-sourceserif4-n4-active wf-sourceserif4-n6-active wf-sourceserif4-n5-active wf-sourceserif4-n3-active wf-plusjakartasans-i6-active wf-active w-mod-ix&quot; style=&quot;scroll-behavior: smooth;&quot;&gt;</code></td>
+  <td><code>html</code></td>
+  <td>Fix any of the following:
+  The &lt;html&gt; element does not have a lang attribute</td>
+  <td><a href="https://dequeuniversity.com/rules/axe/4.10/html-has-lang?application=axeAPI" target="_blank">Help</a></td>
+</tr>
+<tr class="impact-serious">
+  <td><strong>Serious</strong></td>
+  <td>link-name</td>
+  <td><code>&lt;a href=&quot;#top&quot; class=&quot;scroll-to-top w-inline-block&quot;&gt;</code></td>
+  <td><code>.scroll-to-top&lt;br/&gt;.blog-card_category-item.w-dyn-item[role=&amp;quot;listitem&amp;quot;]:nth-child(1) &amp;gt; .w-inline-block[href$=&amp;quot;drupal&amp;quot;]&lt;br/&gt;a[href$=&amp;quot;javascript&amp;quot;]</code></td>
+  <td>Fix all of the following:
+  Element is in tab order and does not have accessible text
+
+Fix any of the following:
+  Element does not have text that is visible to screen readers
+  aria-label attribute does not exist or is empty
+  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty
+  Element has no title attribute</td>
+  <td><a href="https://dequeuniversity.com/rules/axe/4.10/link-name?application=axeAPI" target="_blank">Help</a></td>
+</tr>
+<tr class="impact-serious">
+  <td><strong>Serious</strong></td>
+  <td>scrollable-region-focusable</td>
+  <td><code>&lt;code class=&quot;hljs language-swift&quot;&gt;</code></td>
+  <td><code>.language-swift</code></td>
+  <td>Fix any of the following:
+  Element should have focusable content
+  Element should be focusable</td>
+  <td><a href="https://dequeuniversity.com/rules/axe/4.10/scrollable-region-focusable?application=axeAPI" target="_blank">Help</a></td>
+</tr>
+<tr class="impact-moderate">
+  <td><strong>Moderate</strong></td>
+  <td>landmark-no-duplicate-banner</td>
+  <td><code>&lt;div data-animation=&quot;default&quot; data-collapse=&quot;medium&quot; data-duration=&quot;400&quot; data-easing=&quot;ease&quot; data-easing2=&quot;ease&quot; role=&quot;banner&quot; class=&quot;navbar-logo-center-container w-nav&quot;&gt;</code></td>
+  <td><code>.navbar-logo-center-container</code></td>
+  <td>Fix any of the following:
+  Document has more than one banner landmark</td>
+  <td><a href="https://dequeuniversity.com/rules/axe/4.10/landmark-no-duplicate-banner?application=axeAPI" target="_blank">Help</a></td>
+</tr>
+<tr class="impact-moderate">
+  <td><strong>Moderate</strong></td>
+  <td>landmark-one-main</td>
+  <td><code>&lt;html data-wf-domain=&quot;www.qed42.com&quot; data-wf-page=&quot;6582e3121ab8f7b9552a1634&quot; data-wf-site=&quot;647068d3c7b3fbdedc13dd4f&quot; data-wf-collection=&quot;6582e3121ab8f7b9552a15a2&quot; data-wf-item-slug=&quot;progressive-decoupled-drupal-setup&quot; class=&quot;w-mod-js wf-plusjakartasans-n5-active wf-plusjakartasans-n6-active wf-plusjakartasans-n4-active wf-plusjakartasans-n8-active wf-kalam-n4-active wf-kalam-n7-active wf-courierprime-n4-active wf-sourceserif4-n4-active wf-sourceserif4-n6-active wf-sourceserif4-n5-active wf-sourceserif4-n3-active wf-plusjakartasans-i6-active wf-active w-mod-ix&quot; style=&quot;scroll-behavior: smooth;&quot;&gt;</code></td>
+  <td><code>html</code></td>
+  <td>Fix all of the following:
+  Document does not have a main landmark</td>
+  <td><a href="https://dequeuniversity.com/rules/axe/4.10/landmark-one-main?application=axeAPI" target="_blank">Help</a></td>
+</tr>
+<tr class="impact-moderate">
+  <td><strong>Moderate</strong></td>
+  <td>region</td>
+  <td><code>&lt;div class=&quot;cookie-content&quot;&gt;</code></td>
+  <td>
+      <code>.cookie-content&lt;br/&gt;.is-link&lt;br/&gt;.blog-category-list&lt;br/&gt;.blog-dates &amp;gt; .text-weight-medium:nth-child(1)&lt;br/&gt;.blog-hero_header &amp;gt; .text-align-center&lt;br/&gt;.container-large.w-container &amp;gt; .padding-top.padding-large&lt;br/&gt;p:nth-child(2)&lt;br/&gt;#introduction &amp;gt; p:nth-child(3)&lt;br/&gt;#introduction &amp;gt; p:nth-child(4)&lt;br/&gt;#introduction &amp;gt; p:nth-child(5)&lt;br/&gt;ol&lt;br/&gt;#introduction &amp;gt;…</code>
+      <br/>
+      <a href="javascript:void(0)" onclick="showPopup('<pre>.cookie-content<br/>.is-link<br/>.blog-category-list<br/>.blog-dates &gt; .text-weight-medium:nth-child(1)<br/>.blog-hero_header &gt; .text-align-center<br/>.container-large.w-container &gt; .padding-top.padding-large<br/>p:nth-child(2)<br/>#introduction &gt; p:nth-child(3)<br/>#introduction &gt; p:nth-child(4)<br/>#introduction &gt; p:nth-child(5)<br/>ol<br/>#introduction &gt; .w-embed:nth-child(7) &gt; .code-container &gt; pre<br/>#introduction &gt; ul<br/>#introduction &gt; .w-embed:nth-child(9) &gt; .code-container &gt; pre<br/>#drupal-8-setup &gt; h2<br/>#drupal-8-setup &gt; figure:nth-child(2)<br/>figure:nth-child(3)<br/>#drupal-8-setup &gt; ul<br/>.w-embed:nth-child(5) &gt; .code-container &gt; pre<br/>#drupal-8-setup &gt; p:nth-child(6)<br/>#drupal-8-setup &gt; .w-embed:nth-child(7) &gt; .code-container &gt; pre<br/>p:nth-child(8)<br/>#drupal-8-setup &gt; .w-embed:nth-child(9) &gt; .code-container &gt; pre<br/>p:nth-child(10)<br/>p:nth-child(11)<br/>p:nth-child(13)<br/>#drupal-7-setup<br/>.auther-card &gt; .text-grey.text-size-small<br/>.text-size-medium</pre>')">View Full</a>
+    </td>
+  <td>Fix any of the following:
+  Some page content is not contained by landmarks</td>
+  <td><a href="https://dequeuniversity.com/rules/axe/4.10/region?application=axeAPI" target="_blank">Help</a></td>
+</tr>
+</tbody>
+</table>
+</div>
+
+</details>
+</section>
+<section id="https%3A%2F%2Fwww.qed42.com%2Finsights%2Fintroduction-to-transform-api">
+<details >
+<summary><strong>3. 🔗 <a href="https://www.qed42.com/insights/introduction-to-transform-api" target="_blank">https://www.qed42.com/insights/introduction-to-transform-api</a> (5 violations)</strong></summary>
+
+<div class="table-wrapper">
+<table>
+<thead>
+<tr>
+  <th>Impact</th>
+  <th>Issue Type</th>
+  <th>HTML Snippet</th>
+  <th>Targets</th>
+  <th>Description</th>
+  <th>Help</th>
+</tr>
+</thead>
+<tbody>
+
+<tr class="impact-serious">
+  <td><strong>Serious</strong></td>
+  <td>html-has-lang</td>
+  <td><code>&lt;html data-wf-domain=&quot;www.qed42.com&quot; data-wf-page=&quot;6582e3121ab8f7b9552a1634&quot; data-wf-site=&quot;647068d3c7b3fbdedc13dd4f&quot; data-wf-collection=&quot;6582e3121ab8f7b9552a15a2&quot; data-wf-item-slug=&quot;introduction-to-transform-api&quot; class=&quot;w-mod-js wf-plusjakartasans-n8-active wf-plusjakartasans-n5-active wf-plusjakartasans-n4-active wf-plusjakartasans-n6-active wf-plusjakartasans-i6-active wf-kalam-n4-active w-mod-ix wf-kalam-n7-active wf-courierprime-n4-active wf-sourceserif4-n5-active wf-sourceserif4-n3-active wf-sourceserif4-n6-active wf-sourceserif4-n4-active wf-active&quot; style=&quot;scroll-behavior: smooth;&quot;&gt;</code></td>
+  <td><code>html</code></td>
+  <td>Fix any of the following:
+  The &lt;html&gt; element does not have a lang attribute</td>
+  <td><a href="https://dequeuniversity.com/rules/axe/4.10/html-has-lang?application=axeAPI" target="_blank">Help</a></td>
+</tr>
+<tr class="impact-serious">
+  <td><strong>Serious</strong></td>
+  <td>link-name</td>
+  <td><code>&lt;a href=&quot;#top&quot; class=&quot;scroll-to-top w-inline-block&quot;&gt;</code></td>
+  <td><code>.scroll-to-top&lt;br/&gt;.blog-card_category-item &amp;gt; .w-inline-block[href$=&amp;quot;drupal&amp;quot;]</code></td>
+  <td>Fix all of the following:
+  Element is in tab order and does not have accessible text
+
+Fix any of the following:
+  Element does not have text that is visible to screen readers
+  aria-label attribute does not exist or is empty
+  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty
+  Element has no title attribute</td>
+  <td><a href="https://dequeuniversity.com/rules/axe/4.10/link-name?application=axeAPI" target="_blank">Help</a></td>
+</tr>
+<tr class="impact-moderate">
+  <td><strong>Moderate</strong></td>
+  <td>landmark-no-duplicate-banner</td>
+  <td><code>&lt;div data-animation=&quot;default&quot; data-collapse=&quot;medium&quot; data-duration=&quot;400&quot; data-easing=&quot;ease&quot; data-easing2=&quot;ease&quot; role=&quot;banner&quot; class=&quot;navbar-logo-center-container w-nav&quot;&gt;</code></td>
+  <td><code>.navbar-logo-center-container</code></td>
+  <td>Fix any of the following:
+  Document has more than one banner landmark</td>
+  <td><a href="https://dequeuniversity.com/rules/axe/4.10/landmark-no-duplicate-banner?application=axeAPI" target="_blank">Help</a></td>
+</tr>
+<tr class="impact-moderate">
+  <td><strong>Moderate</strong></td>
+  <td>landmark-one-main</td>
+  <td><code>&lt;html data-wf-domain=&quot;www.qed42.com&quot; data-wf-page=&quot;6582e3121ab8f7b9552a1634&quot; data-wf-site=&quot;647068d3c7b3fbdedc13dd4f&quot; data-wf-collection=&quot;6582e3121ab8f7b9552a15a2&quot; data-wf-item-slug=&quot;introduction-to-transform-api&quot; class=&quot;w-mod-js wf-plusjakartasans-n8-active wf-plusjakartasans-n5-active wf-plusjakartasans-n4-active wf-plusjakartasans-n6-active wf-plusjakartasans-i6-active wf-kalam-n4-active w-mod-ix wf-kalam-n7-active wf-courierprime-n4-active wf-sourceserif4-n5-active wf-sourceserif4-n3-active wf-sourceserif4-n6-active wf-sourceserif4-n4-active wf-active&quot; style=&quot;scroll-behavior: smooth;&quot;&gt;</code></td>
+  <td><code>html</code></td>
+  <td>Fix all of the following:
+  Document does not have a main landmark</td>
+  <td><a href="https://dequeuniversity.com/rules/axe/4.10/landmark-one-main?application=axeAPI" target="_blank">Help</a></td>
+</tr>
+<tr class="impact-moderate">
+  <td><strong>Moderate</strong></td>
+  <td>region</td>
+  <td><code>&lt;div class=&quot;cookie-content&quot;&gt;</code></td>
+  <td>
+      <code>.cookie-content&lt;br/&gt;.is-link&lt;br/&gt;.blog-category-list&lt;br/&gt;.blog-dates &amp;gt; .text-weight-medium:nth-child(1)&lt;br/&gt;.blog-hero_header &amp;gt; .text-align-center&lt;br/&gt;.container-large.w-container &amp;gt; .padding-top.padding-large&lt;br/&gt;#introduction &amp;gt; p:nth-child(2)&lt;br/&gt;#introduction &amp;gt; p:nth-child(3)&lt;br/&gt;#introduction &amp;gt; p:nth-child(4)&lt;br/&gt;#introduction &amp;gt;…</code>
+      <br/>
+      <a href="javascript:void(0)" onclick="showPopup('<pre>.cookie-content<br/>.is-link<br/>.blog-category-list<br/>.blog-dates &gt; .text-weight-medium:nth-child(1)<br/>.blog-hero_header &gt; .text-align-center<br/>.container-large.w-container &gt; .padding-top.padding-large<br/>#introduction &gt; p:nth-child(2)<br/>#introduction &gt; p:nth-child(3)<br/>#introduction &gt; p:nth-child(4)<br/>#introduction &gt; p:nth-child(5)<br/>#terminologies-related-to-transform-api<br/>#difference-between-json-api-and-transform-api<br/>#benefits-of-transform-api<br/>#resources<br/>#summing-up<br/>.auther-card</pre>')">View Full</a>
+    </td>
+  <td>Fix any of the following:
+  Some page content is not contained by landmarks</td>
+  <td><a href="https://dequeuniversity.com/rules/axe/4.10/region?application=axeAPI" target="_blank">Help</a></td>
+</tr>
+</tbody>
+</table>
+</div>
+
+</details>
+</section>
+<section id="https%3A%2F%2Fwww.qed42.com%2Finsights%2Finterning-at-qed42-an-inside-scoop-by-our-design-interns">
+<details >
+<summary><strong>4. 🔗 <a href="https://www.qed42.com/insights/interning-at-qed42-an-inside-scoop-by-our-design-interns" target="_blank">https://www.qed42.com/insights/interning-at-qed42-an-inside-scoop-by-our-design-interns</a> (5 violations)</strong></summary>
+
+<div class="table-wrapper">
+<table>
+<thead>
+<tr>
+  <th>Impact</th>
+  <th>Issue Type</th>
+  <th>HTML Snippet</th>
+  <th>Targets</th>
+  <th>Description</th>
+  <th>Help</th>
+</tr>
+</thead>
+<tbody>
+
+<tr class="impact-serious">
+  <td><strong>Serious</strong></td>
+  <td>html-has-lang</td>
+  <td><code>&lt;html data-wf-domain=&quot;www.qed42.com&quot; data-wf-page=&quot;6582e3121ab8f7b9552a1634&quot; data-wf-site=&quot;647068d3c7b3fbdedc13dd4f&quot; data-wf-collection=&quot;6582e3121ab8f7b9552a15a2&quot; data-wf-item-slug=&quot;interning-at-qed42-an-inside-scoop-by-our-design-interns&quot; class=&quot;w-mod-js wf-plusjakartasans-n6-active wf-plusjakartasans-n5-active wf-plusjakartasans-n4-active wf-plusjakartasans-n8-active wf-kalam-n4-active wf-kalam-n7-active w-mod-ix wf-courierprime-n4-active wf-sourceserif4-n3-active wf-sourceserif4-n6-active wf-sourceserif4-n4-active wf-sourceserif4-n5-active wf-plusjakartasans-i6-active wf-active&quot; style=&quot;scroll-behavior: smooth;&quot;&gt;</code></td>
+  <td><code>html</code></td>
+  <td>Fix any of the following:
+  The &lt;html&gt; element does not have a lang attribute</td>
+  <td><a href="https://dequeuniversity.com/rules/axe/4.10/html-has-lang?application=axeAPI" target="_blank">Help</a></td>
+</tr>
+<tr class="impact-serious">
+  <td><strong>Serious</strong></td>
+  <td>link-name</td>
+  <td><code>&lt;a href=&quot;#top&quot; class=&quot;scroll-to-top w-inline-block&quot;&gt;</code></td>
+  <td><code>.scroll-to-top&lt;br/&gt;a[href$=&amp;quot;culture&amp;quot;]</code></td>
+  <td>Fix all of the following:
+  Element is in tab order and does not have accessible text
+
+Fix any of the following:
+  Element does not have text that is visible to screen readers
+  aria-label attribute does not exist or is empty
+  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty
+  Element has no title attribute</td>
+  <td><a href="https://dequeuniversity.com/rules/axe/4.10/link-name?application=axeAPI" target="_blank">Help</a></td>
+</tr>
+<tr class="impact-moderate">
+  <td><strong>Moderate</strong></td>
+  <td>landmark-no-duplicate-banner</td>
+  <td><code>&lt;div data-animation=&quot;default&quot; data-collapse=&quot;medium&quot; data-duration=&quot;400&quot; data-easing=&quot;ease&quot; data-easing2=&quot;ease&quot; role=&quot;banner&quot; class=&quot;navbar-logo-center-container w-nav&quot;&gt;</code></td>
+  <td><code>.navbar-logo-center-container</code></td>
+  <td>Fix any of the following:
+  Document has more than one banner landmark</td>
+  <td><a href="https://dequeuniversity.com/rules/axe/4.10/landmark-no-duplicate-banner?application=axeAPI" target="_blank">Help</a></td>
+</tr>
+<tr class="impact-moderate">
+  <td><strong>Moderate</strong></td>
+  <td>landmark-one-main</td>
+  <td><code>&lt;html data-wf-domain=&quot;www.qed42.com&quot; data-wf-page=&quot;6582e3121ab8f7b9552a1634&quot; data-wf-site=&quot;647068d3c7b3fbdedc13dd4f&quot; data-wf-collection=&quot;6582e3121ab8f7b9552a15a2&quot; data-wf-item-slug=&quot;interning-at-qed42-an-inside-scoop-by-our-design-interns&quot; class=&quot;w-mod-js wf-plusjakartasans-n6-active wf-plusjakartasans-n5-active wf-plusjakartasans-n4-active wf-plusjakartasans-n8-active wf-kalam-n4-active wf-kalam-n7-active w-mod-ix wf-courierprime-n4-active wf-sourceserif4-n3-active wf-sourceserif4-n6-active wf-sourceserif4-n4-active wf-sourceserif4-n5-active wf-plusjakartasans-i6-active wf-active&quot; style=&quot;scroll-behavior: smooth;&quot;&gt;</code></td>
+  <td><code>html</code></td>
+  <td>Fix all of the following:
+  Document does not have a main landmark</td>
+  <td><a href="https://dequeuniversity.com/rules/axe/4.10/landmark-one-main?application=axeAPI" target="_blank">Help</a></td>
+</tr>
+<tr class="impact-moderate">
+  <td><strong>Moderate</strong></td>
+  <td>region</td>
+  <td><code>&lt;div class=&quot;cookie-content&quot;&gt;</code></td>
+  <td>
+      <code>.cookie-content&lt;br/&gt;.is-link&lt;br/&gt;.blog-category-list&lt;br/&gt;.blog-dates &amp;gt; .text-weight-medium:nth-child(1)&lt;br/&gt;.blog-hero_header &amp;gt; .text-align-center&lt;br/&gt;.container-large.w-container &amp;gt; .padding-top.padding-large&lt;br/&gt;#introduction &amp;gt; p:nth-child(2)&lt;br/&gt;#introduction &amp;gt; p:nth-child(3)&lt;br/&gt;#introduction &amp;gt;…</code>
+      <br/>
+      <a href="javascript:void(0)" onclick="showPopup('<pre>.cookie-content<br/>.is-link<br/>.blog-category-list<br/>.blog-dates &gt; .text-weight-medium:nth-child(1)<br/>.blog-hero_header &gt; .text-align-center<br/>.container-large.w-container &gt; .padding-top.padding-large<br/>#introduction &gt; p:nth-child(2)<br/>#introduction &gt; p:nth-child(3)<br/>#introduction &gt; p:nth-child(4)<br/>#akansha-first-impressions-are-important<br/>#anwesha-learning-the-importance-of-interaction<br/>#harshit-a-thrilling-shift-from-college-to-professional-life<br/>#prakriti-collaboration-is-the-key-to-success<br/>#some-exciting-things-are-in-store-for-the-interns-next-month<br/>.auther-card &gt; .text-grey.text-size-small<br/>.text-size-medium</pre>')">View Full</a>
+    </td>
+  <td>Fix any of the following:
+  Some page content is not contained by landmarks</td>
+  <td><a href="https://dequeuniversity.com/rules/axe/4.10/region?application=axeAPI" target="_blank">Help</a></td>
+</tr>
+</tbody>
+</table>
+</div>
+
+</details>
+</section>
+<section id="https%3A%2F%2Fwww.qed42.com%2Finsights%2Fsmarter-content-editing-in-drupal-exploring-the-ai-ckeditor-module">
+<details >
+<summary><strong>5. 🔗 <a href="https://www.qed42.com/insights/smarter-content-editing-in-drupal-exploring-the-ai-ckeditor-module" target="_blank">https://www.qed42.com/insights/smarter-content-editing-in-drupal-exploring-the-ai-ckeditor-module</a> (5 violations)</strong></summary>
+
+<div class="table-wrapper">
+<table>
+<thead>
+<tr>
+  <th>Impact</th>
+  <th>Issue Type</th>
+  <th>HTML Snippet</th>
+  <th>Targets</th>
+  <th>Description</th>
+  <th>Help</th>
+</tr>
+</thead>
+<tbody>
+
+<tr class="impact-serious">
+  <td><strong>Serious</strong></td>
+  <td>html-has-lang</td>
+  <td><code>&lt;html data-wf-domain=&quot;www.qed42.com&quot; data-wf-page=&quot;6582e3121ab8f7b9552a1634&quot; data-wf-site=&quot;647068d3c7b3fbdedc13dd4f&quot; data-wf-collection=&quot;6582e3121ab8f7b9552a15a2&quot; data-wf-item-slug=&quot;smarter-content-editing-in-drupal-exploring-the-ai-ckeditor-module&quot; class=&quot;w-mod-js w-mod-ix wf-plusjakartasans-n5-active wf-plusjakartasans-n8-active wf-plusjakartasans-n4-active wf-plusjakartasans-n6-active wf-kalam-n4-active wf-kalam-n7-active wf-courierprime-n4-active wf-sourceserif4-n5-active wf-sourceserif4-n3-active wf-sourceserif4-n4-active wf-sourceserif4-n6-active wf-plusjakartasans-i6-active wf-active&quot; style=&quot;scroll-behavior: smooth;&quot;&gt;</code></td>
+  <td><code>html</code></td>
+  <td>Fix any of the following:
+  The &lt;html&gt; element does not have a lang attribute</td>
+  <td><a href="https://dequeuniversity.com/rules/axe/4.10/html-has-lang?application=axeAPI" target="_blank">Help</a></td>
+</tr>
+<tr class="impact-serious">
+  <td><strong>Serious</strong></td>
+  <td>link-name</td>
+  <td><code>&lt;a href=&quot;#top&quot; class=&quot;scroll-to-top w-inline-block&quot;&gt;</code></td>
+  <td><code>.scroll-to-top&lt;br/&gt;.blog-card_category-item.w-dyn-item[role=&amp;quot;listitem&amp;quot;]:nth-child(1) &amp;gt; .w-inline-block&lt;br/&gt;.blog-card_category-item.w-dyn-item[role=&amp;quot;listitem&amp;quot;]:nth-child(2) &amp;gt; .w-inline-block[href$=&amp;quot;drupal&amp;quot;]</code></td>
+  <td>Fix all of the following:
+  Element is in tab order and does not have accessible text
+
+Fix any of the following:
+  Element does not have text that is visible to screen readers
+  aria-label attribute does not exist or is empty
+  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty
+  Element has no title attribute</td>
+  <td><a href="https://dequeuniversity.com/rules/axe/4.10/link-name?application=axeAPI" target="_blank">Help</a></td>
+</tr>
+<tr class="impact-moderate">
+  <td><strong>Moderate</strong></td>
+  <td>landmark-no-duplicate-banner</td>
+  <td><code>&lt;div data-animation=&quot;default&quot; data-collapse=&quot;medium&quot; data-duration=&quot;400&quot; data-easing=&quot;ease&quot; data-easing2=&quot;ease&quot; role=&quot;banner&quot; class=&quot;navbar-logo-center-container w-nav&quot;&gt;</code></td>
+  <td><code>.navbar-logo-center-container</code></td>
+  <td>Fix any of the following:
+  Document has more than one banner landmark</td>
+  <td><a href="https://dequeuniversity.com/rules/axe/4.10/landmark-no-duplicate-banner?application=axeAPI" target="_blank">Help</a></td>
+</tr>
+<tr class="impact-moderate">
+  <td><strong>Moderate</strong></td>
+  <td>landmark-one-main</td>
+  <td><code>&lt;html data-wf-domain=&quot;www.qed42.com&quot; data-wf-page=&quot;6582e3121ab8f7b9552a1634&quot; data-wf-site=&quot;647068d3c7b3fbdedc13dd4f&quot; data-wf-collection=&quot;6582e3121ab8f7b9552a15a2&quot; data-wf-item-slug=&quot;smarter-content-editing-in-drupal-exploring-the-ai-ckeditor-module&quot; class=&quot;w-mod-js w-mod-ix wf-plusjakartasans-n5-active wf-plusjakartasans-n8-active wf-plusjakartasans-n4-active wf-plusjakartasans-n6-active wf-kalam-n4-active wf-kalam-n7-active wf-courierprime-n4-active wf-sourceserif4-n5-active wf-sourceserif4-n3-active wf-sourceserif4-n4-active wf-sourceserif4-n6-active wf-plusjakartasans-i6-active wf-active&quot; style=&quot;scroll-behavior: smooth;&quot;&gt;</code></td>
+  <td><code>html</code></td>
+  <td>Fix all of the following:
+  Document does not have a main landmark</td>
+  <td><a href="https://dequeuniversity.com/rules/axe/4.10/landmark-one-main?application=axeAPI" target="_blank">Help</a></td>
+</tr>
+<tr class="impact-moderate">
+  <td><strong>Moderate</strong></td>
+  <td>region</td>
+  <td><code>&lt;div class=&quot;cookie-content&quot;&gt;</code></td>
+  <td>
+      <code>.cookie-content&lt;br/&gt;.is-link&lt;br/&gt;.blog-category-list&lt;br/&gt;.blog-dates &amp;gt; .text-weight-medium:nth-child(2)&lt;br/&gt;.blog-hero_header &amp;gt; .text-align-center&lt;br/&gt;.container-large.w-container &amp;gt; .padding-top.padding-large&lt;br/&gt;#introduction &amp;gt; p:nth-child(2)&lt;br/&gt;#introduction &amp;gt; p:nth-child(3)&lt;br/&gt;#introduction &amp;gt; p:nth-child(4)&lt;br/&gt;#introduction &amp;gt;…</code>
+      <br/>
+      <a href="javascript:void(0)" onclick="showPopup('<pre>.cookie-content<br/>.is-link<br/>.blog-category-list<br/>.blog-dates &gt; .text-weight-medium:nth-child(2)<br/>.blog-hero_header &gt; .text-align-center<br/>.container-large.w-container &gt; .padding-top.padding-large<br/>#introduction &gt; p:nth-child(2)<br/>#introduction &gt; p:nth-child(3)<br/>#introduction &gt; p:nth-child(4)<br/>#introduction &gt; p:nth-child(5)<br/>#ai-ckeditor-integration-module<br/>#special-plugin-configurations<br/>#let-us-see-our-ai-powered-ckeditor-in-action<br/>#conclusion<br/>.author-card_wrapper</pre>')">View Full</a>
+    </td>
+  <td>Fix any of the following:
+  Some page content is not contained by landmarks</td>
+  <td><a href="https://dequeuniversity.com/rules/axe/4.10/region?application=axeAPI" target="_blank">Help</a></td>
+</tr>
+</tbody>
+</table>
+</div>
+
+</details>
+</section>
+<section id="https%3A%2F%2Fwww.qed42.com%2Finsights%2Fdata-fetching-and-next-js">
+<details >
+<summary><strong>6. 🔗 <a href="https://www.qed42.com/insights/data-fetching-and-next-js" target="_blank">https://www.qed42.com/insights/data-fetching-and-next-js</a> (7 violations)</strong></summary>
+
+<div class="table-wrapper">
+<table>
+<thead>
+<tr>
+  <th>Impact</th>
+  <th>Issue Type</th>
+  <th>HTML Snippet</th>
+  <th>Targets</th>
+  <th>Description</th>
+  <th>Help</th>
+</tr>
+</thead>
+<tbody>
+
+<tr class="impact-serious">
+  <td><strong>Serious</strong></td>
+  <td>color-contrast</td>
+  <td><code>&lt;span class=&quot;hljs-keyword&quot;&gt;export&lt;/span&gt;</code></td>
+  <td>
+      <code>#how-to-do-it &amp;gt; .w-embed &amp;gt; .code-container &amp;gt; pre &amp;gt; code &amp;gt; .hljs-keyword:nth-child(1)&lt;br/&gt;#how-to-do-it &amp;gt; .w-embed &amp;gt; .code-container &amp;gt; pre &amp;gt; code &amp;gt; .hljs-keyword:nth-child(2)&lt;br/&gt;#how-to-do-it &amp;gt; .w-embed &amp;gt; .code-container &amp;gt; pre &amp;gt; code &amp;gt; .hljs-keyword:nth-child(3)&lt;br/&gt;#how-to-do-it &amp;gt; .w-embed &amp;gt; .code-container &amp;gt; pre &amp;gt; code &amp;gt;…</code>
+      <br/>
+      <a href="javascript:void(0)" onclick="showPopup('<pre>#how-to-do-it &gt; .w-embed &gt; .code-container &gt; pre &gt; code &gt; .hljs-keyword:nth-child(1)<br/>#how-to-do-it &gt; .w-embed &gt; .code-container &gt; pre &gt; code &gt; .hljs-keyword:nth-child(2)<br/>#how-to-do-it &gt; .w-embed &gt; .code-container &gt; pre &gt; code &gt; .hljs-keyword:nth-child(3)<br/>#how-to-do-it &gt; .w-embed &gt; .code-container &gt; pre &gt; code &gt; .hljs-title.function_:nth-child(4)<br/>#how-to-do-it &gt; .w-embed &gt; .code-container &gt; pre &gt; code &gt; .hljs-keyword:nth-child(6)<br/>#how-to-do-it &gt; .w-embed &gt; .code-container &gt; pre &gt; code &gt; .hljs-keyword:nth-child(7)<br/>#how-to-do-it &gt; .w-embed &gt; .code-container &gt; pre &gt; code &gt; .hljs-title.function_:nth-child(8)<br/>#how-to-do-it &gt; .w-embed &gt; .code-container &gt; pre &gt; code &gt; .hljs-keyword:nth-child(12)<br/>.hljs-title.function_:nth-child(13)<br/>.hljs-keyword:nth-child(14)<br/>#isr-incremental-static-regeneration &gt; .w-embed &gt; .code-container &gt; pre &gt; code &gt; .hljs-keyword:nth-child(1)<br/>#isr-incremental-static-regeneration &gt; .w-embed &gt; .code-container &gt; pre &gt; code &gt; .hljs-keyword:nth-child(2)<br/>#isr-incremental-static-regeneration &gt; .w-embed &gt; .code-container &gt; pre &gt; code &gt; .hljs-keyword:nth-child(3)<br/>#isr-incremental-static-regeneration &gt; .w-embed &gt; .code-container &gt; pre &gt; code &gt; .hljs-title.function_:nth-child(4)<br/>#isr-incremental-static-regeneration &gt; .w-embed &gt; .code-container &gt; pre &gt; code &gt; .hljs-keyword:nth-child(6)<br/>#isr-incremental-static-regeneration &gt; .w-embed &gt; .code-container &gt; pre &gt; code &gt; .hljs-keyword:nth-child(7)<br/>#isr-incremental-static-regeneration &gt; .w-embed &gt; .code-container &gt; pre &gt; code &gt; .hljs-title.function_:nth-child(8)<br/>#isr-incremental-static-regeneration &gt; .w-embed &gt; .code-container &gt; pre &gt; code &gt; .hljs-keyword:nth-child(12)<br/>#isr-incremental-static-regeneration &gt; .w-embed &gt; .code-container &gt; pre &gt; code &gt; .hljs-comment<br/>#how-does-nextjs-do-it &gt; .w-embed &gt; .code-container &gt; pre &gt; code &gt; .hljs-keyword:nth-child(1)<br/>#how-does-nextjs-do-it &gt; .w-embed &gt; .code-container &gt; pre &gt; code &gt; .hljs-keyword:nth-child(2)<br/>#how-does-nextjs-do-it &gt; .w-embed &gt; .code-container &gt; pre &gt; code &gt; .hljs-keyword:nth-child(3)<br/>#how-does-nextjs-do-it &gt; .w-embed &gt; .code-container &gt; pre &gt; code &gt; .hljs-title.function_:nth-child(4)<br/>#how-does-nextjs-do-it &gt; .w-embed &gt; .code-container &gt; pre &gt; code &gt; .hljs-keyword:nth-child(6)<br/>#how-does-nextjs-do-it &gt; .w-embed &gt; .code-container &gt; pre &gt; code &gt; .hljs-keyword:nth-child(7)<br/>#how-does-nextjs-do-it &gt; .w-embed &gt; .code-container &gt; pre &gt; code &gt; .hljs-title.function_:nth-child(8)<br/>#how-does-nextjs-do-it &gt; .w-embed &gt; .code-container &gt; pre &gt; code &gt; .hljs-keyword:nth-child(12)<br/>#how-does-nextjs-do-it &gt; .w-embed &gt; .code-container &gt; pre &gt; code &gt; .hljs-comment</pre>')">View Full</a>
+    </td>
+  <td>Fix any of the following:
+  Element has insufficient color contrast of 3.31 (foreground color: #bf568b, background color: #2b2b2b, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1</td>
+  <td><a href="https://dequeuniversity.com/rules/axe/4.10/color-contrast?application=axeAPI" target="_blank">Help</a></td>
+</tr>
+<tr class="impact-serious">
+  <td><strong>Serious</strong></td>
+  <td>html-has-lang</td>
+  <td><code>&lt;html data-wf-domain=&quot;www.qed42.com&quot; data-wf-page=&quot;6582e3121ab8f7b9552a1634&quot; data-wf-site=&quot;647068d3c7b3fbdedc13dd4f&quot; data-wf-collection=&quot;6582e3121ab8f7b9552a15a2&quot; data-wf-item-slug=&quot;data-fetching-and-next-js&quot; class=&quot;w-mod-js wf-plusjakartasans-n5-active wf-plusjakartasans-n8-active wf-plusjakartasans-n4-active wf-plusjakartasans-n6-active wf-plusjakartasans-i6-active wf-kalam-n4-active wf-kalam-n7-active wf-courierprime-n4-active wf-sourceserif4-n3-active wf-sourceserif4-n5-active wf-sourceserif4-n4-active wf-sourceserif4-n6-active wf-active w-mod-ix&quot; style=&quot;scroll-behavior: smooth;&quot;&gt;</code></td>
+  <td><code>html</code></td>
+  <td>Fix any of the following:
+  The &lt;html&gt; element does not have a lang attribute</td>
+  <td><a href="https://dequeuniversity.com/rules/axe/4.10/html-has-lang?application=axeAPI" target="_blank">Help</a></td>
+</tr>
+<tr class="impact-serious">
+  <td><strong>Serious</strong></td>
+  <td>link-name</td>
+  <td><code>&lt;a href=&quot;#top&quot; class=&quot;scroll-to-top w-inline-block&quot;&gt;</code></td>
+  <td><code>.scroll-to-top&lt;br/&gt;a[href$=&amp;quot;javascript&amp;quot;]</code></td>
+  <td>Fix all of the following:
+  Element is in tab order and does not have accessible text
+
+Fix any of the following:
+  Element does not have text that is visible to screen readers
+  aria-label attribute does not exist or is empty
+  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty
+  Element has no title attribute</td>
+  <td><a href="https://dequeuniversity.com/rules/axe/4.10/link-name?application=axeAPI" target="_blank">Help</a></td>
+</tr>
+<tr class="impact-serious">
+  <td><strong>Serious</strong></td>
+  <td>scrollable-region-focusable</td>
+  <td><code>&lt;code class=&quot;hljs language-javascript&quot;&gt;</code></td>
+  <td><code>#how-to-do-it &amp;gt; .w-embed &amp;gt; .code-container &amp;gt; pre &amp;gt; code&lt;br/&gt;#isr-incremental-static-regeneration &amp;gt; .w-embed &amp;gt; .code-container &amp;gt; pre &amp;gt; code&lt;br/&gt;#how-does-nextjs-do-it &amp;gt; .w-embed &amp;gt; .code-container &amp;gt; pre &amp;gt; code</code></td>
+  <td>Fix any of the following:
+  Element should have focusable content
+  Element should be focusable</td>
+  <td><a href="https://dequeuniversity.com/rules/axe/4.10/scrollable-region-focusable?application=axeAPI" target="_blank">Help</a></td>
+</tr>
+<tr class="impact-moderate">
+  <td><strong>Moderate</strong></td>
+  <td>landmark-no-duplicate-banner</td>
+  <td><code>&lt;div data-animation=&quot;default&quot; data-collapse=&quot;medium&quot; data-duration=&quot;400&quot; data-easing=&quot;ease&quot; data-easing2=&quot;ease&quot; role=&quot;banner&quot; class=&quot;navbar-logo-center-container w-nav&quot;&gt;</code></td>
+  <td><code>.navbar-logo-center-container</code></td>
+  <td>Fix any of the following:
+  Document has more than one banner landmark</td>
+  <td><a href="https://dequeuniversity.com/rules/axe/4.10/landmark-no-duplicate-banner?application=axeAPI" target="_blank">Help</a></td>
+</tr>
+<tr class="impact-moderate">
+  <td><strong>Moderate</strong></td>
+  <td>landmark-one-main</td>
+  <td><code>&lt;html data-wf-domain=&quot;www.qed42.com&quot; data-wf-page=&quot;6582e3121ab8f7b9552a1634&quot; data-wf-site=&quot;647068d3c7b3fbdedc13dd4f&quot; data-wf-collection=&quot;6582e3121ab8f7b9552a15a2&quot; data-wf-item-slug=&quot;data-fetching-and-next-js&quot; class=&quot;w-mod-js wf-plusjakartasans-n5-active wf-plusjakartasans-n8-active wf-plusjakartasans-n4-active wf-plusjakartasans-n6-active wf-plusjakartasans-i6-active wf-kalam-n4-active wf-kalam-n7-active wf-courierprime-n4-active wf-sourceserif4-n3-active wf-sourceserif4-n5-active wf-sourceserif4-n4-active wf-sourceserif4-n6-active wf-active w-mod-ix&quot; style=&quot;scroll-behavior: smooth;&quot;&gt;</code></td>
+  <td><code>html</code></td>
+  <td>Fix all of the following:
+  Document does not have a main landmark</td>
+  <td><a href="https://dequeuniversity.com/rules/axe/4.10/landmark-one-main?application=axeAPI" target="_blank">Help</a></td>
+</tr>
+<tr class="impact-moderate">
+  <td><strong>Moderate</strong></td>
+  <td>region</td>
+  <td><code>&lt;div class=&quot;cookie-content&quot;&gt;</code></td>
+  <td>
+      <code>.cookie-content&lt;br/&gt;.is-link&lt;br/&gt;.blog-category-list&lt;br/&gt;.blog-dates &amp;gt; .text-weight-medium:nth-child(1)&lt;br/&gt;.blog-hero_header &amp;gt; .text-align-center&lt;br/&gt;.container-large.w-container &amp;gt; .padding-top.padding-large&lt;br/&gt;#introduction &amp;gt; p:nth-child(2)&lt;br/&gt;#introduction &amp;gt; p:nth-child(3)&lt;br/&gt;#introduction &amp;gt; p:nth-child(4)&lt;br/&gt;p:nth-child(5)&lt;br/&gt;#introduction &amp;gt;…</code>
+      <br/>
+      <a href="javascript:void(0)" onclick="showPopup('<pre>.cookie-content<br/>.is-link<br/>.blog-category-list<br/>.blog-dates &gt; .text-weight-medium:nth-child(1)<br/>.blog-hero_header &gt; .text-align-center<br/>.container-large.w-container &gt; .padding-top.padding-large<br/>#introduction &gt; p:nth-child(2)<br/>#introduction &gt; p:nth-child(3)<br/>#introduction &gt; p:nth-child(4)<br/>p:nth-child(5)<br/>#introduction &gt; p:nth-child(6)<br/>#ssg-static-site-generation<br/>#how-to-do-it &gt; h2<br/>#how-to-do-it &gt; p<br/>#how-to-do-it &gt; .w-embed &gt; .code-container &gt; pre<br/>#isr-incremental-static-regeneration &gt; h2<br/>#isr-incremental-static-regeneration &gt; p:nth-child(2)<br/>#isr-incremental-static-regeneration &gt; p:nth-child(3)<br/>#isr-incremental-static-regeneration &gt; p:nth-child(4)<br/>#isr-incremental-static-regeneration &gt; .w-embed &gt; .code-container &gt; pre<br/>#isr-incremental-static-regeneration &gt; p:nth-child(6)<br/>#isr-incremental-static-regeneration &gt; figure<br/>#isr-incremental-static-regeneration &gt; ul<br/>p:nth-child(9)<br/>#ssr-server-side-rendering<br/>#how-does-nextjs-do-it &gt; h2<br/>#how-does-nextjs-do-it &gt; .w-embed &gt; .code-container &gt; pre<br/>#csr-client-side-rendering<br/>#how-to-choose<br/>.auther-card &gt; .text-grey.text-size-small<br/>.text-size-medium</pre>')">View Full</a>
+    </td>
+  <td>Fix any of the following:
+  Some page content is not contained by landmarks</td>
+  <td><a href="https://dequeuniversity.com/rules/axe/4.10/region?application=axeAPI" target="_blank">Help</a></td>
+</tr>
+</tbody>
+</table>
+</div>
+
+</details>
+</section>
+<section id="https%3A%2F%2Fwww.qed42.com%2Finsights%2Fsimplifying-rag-evaluation-with-ragas">
+<details >
+<summary><strong>7. 🔗 <a href="https://www.qed42.com/insights/simplifying-rag-evaluation-with-ragas" target="_blank">https://www.qed42.com/insights/simplifying-rag-evaluation-with-ragas</a> (8 violations)</strong></summary>
+
+<div class="table-wrapper">
+<table>
+<thead>
+<tr>
+  <th>Impact</th>
+  <th>Issue Type</th>
+  <th>HTML Snippet</th>
+  <th>Targets</th>
+  <th>Description</th>
+  <th>Help</th>
+</tr>
+</thead>
+<tbody>
+
+<tr class="impact-serious">
+  <td><strong>Serious</strong></td>
+  <td>color-contrast</td>
+  <td><code>&lt;span class=&quot;hljs-title function_&quot;&gt;format_docs&lt;/span&gt;</code></td>
+  <td>
+      <code>.function_.hljs-title:nth-child(6)&lt;br/&gt;.hljs-keyword:nth-child(7)&lt;br/&gt;.function_.hljs-title:nth-child(9)&lt;br/&gt;.hljs-keyword:nth-child(11)&lt;br/&gt;#creating-a-rag-chain &amp;gt; .code-container &amp;gt; pre &amp;gt; code &amp;gt;…</code>
+      <br/>
+      <a href="javascript:void(0)" onclick="showPopup('<pre>.function_.hljs-title:nth-child(6)<br/>.hljs-keyword:nth-child(7)<br/>.function_.hljs-title:nth-child(9)<br/>.hljs-keyword:nth-child(11)<br/>#creating-a-rag-chain &gt; .code-container &gt; pre &gt; code &gt; .hljs-keyword:nth-child(12)<br/>.hljs-keyword:nth-child(13)<br/>.hljs-keyword:nth-child(1)<br/>.hljs-keyword:nth-child(2)<br/>.hljs-keyword:nth-child(4)<br/>.hljs-keyword:nth-child(6)<br/>.hljs-keyword:nth-child(8)<br/>.hljs-keyword:nth-child(10)<br/>#implementing-ragas-for-evaluation &gt; .code-container &gt; pre &gt; code &gt; .hljs-keyword:nth-child(12)<br/>.hljs-keyword:nth-child(14)<br/>.hljs-keyword:nth-child(41)<br/>.hljs-keyword:nth-child(42)<br/>.hljs-keyword:nth-child(48)<br/>.hljs-keyword:nth-child(49)<br/>.function_.hljs-title:nth-child(50)<br/>.function_.hljs-title:nth-child(52)<br/>.hljs-keyword:nth-child(54)<br/>.hljs-keyword:nth-child(57)</pre>')">View Full</a>
+    </td>
+  <td>Fix any of the following:
+  Element has insufficient color contrast of 2.81 (foreground color: #8b56bf, background color: #2b2b2b, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1</td>
+  <td><a href="https://dequeuniversity.com/rules/axe/4.10/color-contrast?application=axeAPI" target="_blank">Help</a></td>
+</tr>
+<tr class="impact-serious">
+  <td><strong>Serious</strong></td>
+  <td>html-has-lang</td>
+  <td><code>&lt;html data-wf-domain=&quot;www.qed42.com&quot; data-wf-page=&quot;6582e3121ab8f7b9552a1634&quot; data-wf-site=&quot;647068d3c7b3fbdedc13dd4f&quot; data-wf-collection=&quot;6582e3121ab8f7b9552a15a2&quot; data-wf-item-slug=&quot;simplifying-rag-evaluation-with-ragas&quot; class=&quot;w-mod-js wf-plusjakartasans-n4-active wf-plusjakartasans-n6-active wf-plusjakartasans-n5-active wf-plusjakartasans-n8-active wf-plusjakartasans-i6-active wf-kalam-n4-active wf-courierprime-n4-active wf-kalam-n7-active wf-sourceserif4-n3-active wf-sourceserif4-n4-active wf-sourceserif4-n6-active wf-sourceserif4-n5-active wf-active w-mod-ix&quot; style=&quot;scroll-behavior: smooth;&quot;&gt;</code></td>
+  <td><code>html</code></td>
+  <td>Fix any of the following:
+  The &lt;html&gt; element does not have a lang attribute</td>
+  <td><a href="https://dequeuniversity.com/rules/axe/4.10/html-has-lang?application=axeAPI" target="_blank">Help</a></td>
+</tr>
+<tr class="impact-serious">
+  <td><strong>Serious</strong></td>
+  <td>link-name</td>
+  <td><code>&lt;a href=&quot;#top&quot; class=&quot;scroll-to-top w-inline-block&quot;&gt;</code></td>
+  <td><code>.scroll-to-top&lt;br/&gt;.blog-card_category-item &amp;gt; .w-inline-block</code></td>
+  <td>Fix all of the following:
+  Element is in tab order and does not have accessible text
+
+Fix any of the following:
+  Element does not have text that is visible to screen readers
+  aria-label attribute does not exist or is empty
+  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty
+  Element has no title attribute</td>
+  <td><a href="https://dequeuniversity.com/rules/axe/4.10/link-name?application=axeAPI" target="_blank">Help</a></td>
+</tr>
+<tr class="impact-serious">
+  <td><strong>Serious</strong></td>
+  <td>scrollable-region-focusable</td>
+  <td><code>&lt;code class=&quot;language-javascript hljs&quot; style=&quot;white-space:pre&quot;&gt;</code></td>
+  <td><code>#implementing-ragas-for-evaluation &amp;gt; .code-container &amp;gt; pre &amp;gt; code</code></td>
+  <td>Fix any of the following:
+  Element should have focusable content
+  Element should be focusable</td>
+  <td><a href="https://dequeuniversity.com/rules/axe/4.10/scrollable-region-focusable?application=axeAPI" target="_blank">Help</a></td>
+</tr>
+<tr class="impact-moderate">
+  <td><strong>Moderate</strong></td>
+  <td>heading-order</td>
+  <td><code>&lt;h4&gt;&lt;strong&gt;Blending facts with creativity&lt;/strong&gt;&amp;nbsp;&lt;/h4&gt;</code></td>
+  <td><code>#blending-facts-with-creativity &amp;gt; h4&lt;br/&gt;#\31 -optimizing-chatbots &amp;gt; h4&lt;br/&gt;#\31 -context-precision &amp;gt; h4&lt;br/&gt;#\31 -enhance-the-retrieval-mechanism &amp;gt; h4</code></td>
+  <td>Fix any of the following:
+  Heading order invalid</td>
+  <td><a href="https://dequeuniversity.com/rules/axe/4.10/heading-order?application=axeAPI" target="_blank">Help</a></td>
+</tr>
+<tr class="impact-moderate">
+  <td><strong>Moderate</strong></td>
+  <td>landmark-no-duplicate-banner</td>
+  <td><code>&lt;div data-animation=&quot;default&quot; data-collapse=&quot;medium&quot; data-duration=&quot;400&quot; data-easing=&quot;ease&quot; data-easing2=&quot;ease&quot; role=&quot;banner&quot; class=&quot;navbar-logo-center-container w-nav&quot;&gt;</code></td>
+  <td><code>.navbar-logo-center-container</code></td>
+  <td>Fix any of the following:
+  Document has more than one banner landmark</td>
+  <td><a href="https://dequeuniversity.com/rules/axe/4.10/landmark-no-duplicate-banner?application=axeAPI" target="_blank">Help</a></td>
+</tr>
+<tr class="impact-moderate">
+  <td><strong>Moderate</strong></td>
+  <td>landmark-one-main</td>
+  <td><code>&lt;html data-wf-domain=&quot;www.qed42.com&quot; data-wf-page=&quot;6582e3121ab8f7b9552a1634&quot; data-wf-site=&quot;647068d3c7b3fbdedc13dd4f&quot; data-wf-collection=&quot;6582e3121ab8f7b9552a15a2&quot; data-wf-item-slug=&quot;simplifying-rag-evaluation-with-ragas&quot; class=&quot;w-mod-js wf-plusjakartasans-n4-active wf-plusjakartasans-n6-active wf-plusjakartasans-n5-active wf-plusjakartasans-n8-active wf-plusjakartasans-i6-active wf-kalam-n4-active wf-courierprime-n4-active wf-kalam-n7-active wf-sourceserif4-n3-active wf-sourceserif4-n4-active wf-sourceserif4-n6-active wf-sourceserif4-n5-active wf-active w-mod-ix&quot; style=&quot;scroll-behavior: smooth;&quot;&gt;</code></td>
+  <td><code>html</code></td>
+  <td>Fix all of the following:
+  Document does not have a main landmark</td>
+  <td><a href="https://dequeuniversity.com/rules/axe/4.10/landmark-one-main?application=axeAPI" target="_blank">Help</a></td>
+</tr>
+<tr class="impact-moderate">
+  <td><strong>Moderate</strong></td>
+  <td>region</td>
+  <td><code>&lt;div class=&quot;cookie-content&quot;&gt;</code></td>
+  <td>
+      <code>.cookie-content&lt;br/&gt;.is-link&lt;br/&gt;.blog-category-list&lt;br/&gt;.blog-dates &amp;gt; .text-weight-medium:nth-child(2)&lt;br/&gt;.blog-hero_header &amp;gt; .text-align-center&lt;br/&gt;.container-large.w-container &amp;gt; .padding-top.padding-large&lt;br/&gt;#introduction &amp;gt; p:nth-child(2)&lt;br/&gt;#introduction &amp;gt; p:nth-child(3)&lt;br/&gt;#introduction &amp;gt; p:nth-child(4)&lt;br/&gt;#introduction &amp;gt; p:nth-child(5)&lt;br/&gt;#introduction &amp;gt;…</code>
+      <br/>
+      <a href="javascript:void(0)" onclick="showPopup('<pre>.cookie-content<br/>.is-link<br/>.blog-category-list<br/>.blog-dates &gt; .text-weight-medium:nth-child(2)<br/>.blog-hero_header &gt; .text-align-center<br/>.container-large.w-container &gt; .padding-top.padding-large<br/>#introduction &gt; p:nth-child(2)<br/>#introduction &gt; p:nth-child(3)<br/>#introduction &gt; p:nth-child(4)<br/>#introduction &gt; p:nth-child(5)<br/>#introduction &gt; p:nth-child(6)<br/>#introduction &gt; p:nth-child(7)<br/>#what-is-ragas<br/>#why-use-ragas<br/>#creating-a-rag-chain &gt; h2<br/>#creating-a-rag-chain &gt; p:nth-child(2)<br/>#creating-a-rag-chain &gt; p:nth-child(3)<br/>#creating-a-rag-chain &gt; .code-container &gt; pre<br/>#creating-a-rag-chain &gt; p:nth-child(5)<br/>#use-cases-for-ragas<br/>#why-ragas-matters-in-these-use-cases<br/>#metrics-for-evaluating-rag-systems-with-ragas<br/>#recommendations-for-optimizing-rag-systems<br/>#why-these-optimizations-matter<br/>#implementing-ragas-for-evaluation &gt; h2<br/>#implementing-ragas-for-evaluation &gt; p:nth-child(2)<br/>#implementing-ragas-for-evaluation &gt; p:nth-child(3)<br/>#implementing-ragas-for-evaluation &gt; .code-container &gt; pre<br/>#implementing-ragas-for-evaluation &gt; p:nth-child(5)<br/>#why-choose-ragas-for-rag-evaluation<br/>#visualizing-the-ragas-evaluation-workflow<br/>#conclusion<br/>.author-card_wrapper</pre>')">View Full</a>
+    </td>
+  <td>Fix any of the following:
+  Some page content is not contained by landmarks</td>
+  <td><a href="https://dequeuniversity.com/rules/axe/4.10/region?application=axeAPI" target="_blank">Help</a></td>
+</tr>
+</tbody>
+</table>
+</div>
+
+</details>
+</section>
+<section id="https%3A%2F%2Fwww.qed42.com%2Finsights%2Fselenium-4-relative-locators">
+<details >
+<summary><strong>8. 🔗 <a href="https://www.qed42.com/insights/selenium-4-relative-locators" target="_blank">https://www.qed42.com/insights/selenium-4-relative-locators</a> (8 violations)</strong></summary>
+
+<div class="table-wrapper">
+<table>
+<thead>
+<tr>
+  <th>Impact</th>
+  <th>Issue Type</th>
+  <th>HTML Snippet</th>
+  <th>Targets</th>
+  <th>Description</th>
+  <th>Help</th>
+</tr>
+</thead>
+<tbody>
+
+<tr class="impact-serious">
+  <td><strong>Serious</strong></td>
+  <td>color-contrast</td>
+  <td><code>&lt;span class=&quot;hljs-keyword&quot;&gt;with&lt;/span&gt;</code></td>
+  <td>
+      <code>.language-vbnet &amp;gt; .hljs-keyword:nth-child(1)&lt;br/&gt;.language-vbnet &amp;gt; .hljs-keyword:nth-child(2)&lt;br/&gt;.hljs-comment&lt;br/&gt;#above &amp;gt; .w-embed &amp;gt; .code-container &amp;gt; pre &amp;gt; .language-csharp &amp;gt; .hljs-function &amp;gt; .hljs-keyword:nth-child(1)&lt;br/&gt;#above &amp;gt; .w-embed &amp;gt; .code-container &amp;gt; pre &amp;gt; .language-csharp &amp;gt; .hljs-function &amp;gt; .hljs-keyword:nth-child(2)&lt;br/&gt;#above &amp;gt; .w-embed…</code>
+      <br/>
+      <a href="javascript:void(0)" onclick="showPopup('<pre>.language-vbnet &gt; .hljs-keyword:nth-child(1)<br/>.language-vbnet &gt; .hljs-keyword:nth-child(2)<br/>.hljs-comment<br/>#above &gt; .w-embed &gt; .code-container &gt; pre &gt; .language-csharp &gt; .hljs-function &gt; .hljs-keyword:nth-child(1)<br/>#above &gt; .w-embed &gt; .code-container &gt; pre &gt; .language-csharp &gt; .hljs-function &gt; .hljs-keyword:nth-child(2)<br/>#above &gt; .w-embed &gt; .code-container &gt; pre &gt; .language-csharp &gt; .hljs-function &gt; .hljs-title<br/>#above &gt; .w-embed &gt; .code-container &gt; pre &gt; .language-csharp &gt; .hljs-keyword<br/>#below &gt; .w-embed &gt; .code-container &gt; pre &gt; .language-csharp &gt; .hljs-function &gt; .hljs-keyword:nth-child(1)<br/>#below &gt; .w-embed &gt; .code-container &gt; pre &gt; .language-csharp &gt; .hljs-function &gt; .hljs-keyword:nth-child(2)<br/>#below &gt; .w-embed &gt; .code-container &gt; pre &gt; .language-csharp &gt; .hljs-function &gt; .hljs-title<br/>#below &gt; .w-embed &gt; .code-container &gt; pre &gt; .language-csharp &gt; .hljs-keyword<br/>#toleftof &gt; .w-embed &gt; .code-container &gt; pre &gt; .language-csharp &gt; .hljs-function &gt; .hljs-keyword:nth-child(1)<br/>#toleftof &gt; .w-embed &gt; .code-container &gt; pre &gt; .language-csharp &gt; .hljs-function &gt; .hljs-keyword:nth-child(2)<br/>#toleftof &gt; .w-embed &gt; .code-container &gt; pre &gt; .language-csharp &gt; .hljs-function &gt; .hljs-title<br/>#toleftof &gt; .w-embed &gt; .code-container &gt; pre &gt; .language-csharp &gt; .hljs-keyword<br/>#torightof &gt; .w-embed &gt; .code-container &gt; pre &gt; .language-csharp &gt; .hljs-function &gt; .hljs-keyword:nth-child(1)<br/>#torightof &gt; .w-embed &gt; .code-container &gt; pre &gt; .language-csharp &gt; .hljs-function &gt; .hljs-keyword:nth-child(2)<br/>#torightof &gt; .w-embed &gt; .code-container &gt; pre &gt; .language-csharp &gt; .hljs-function &gt; .hljs-title<br/>#torightof &gt; .w-embed &gt; .code-container &gt; pre &gt; .language-csharp &gt; .hljs-keyword<br/>#near &gt; .w-embed &gt; .code-container &gt; pre &gt; .language-csharp &gt; .hljs-function &gt; .hljs-keyword:nth-child(1)<br/>#near &gt; .w-embed &gt; .code-container &gt; pre &gt; .language-csharp &gt; .hljs-function &gt; .hljs-keyword:nth-child(2)<br/>#near &gt; .w-embed &gt; .code-container &gt; pre &gt; .language-csharp &gt; .hljs-function &gt; .hljs-title<br/>#near &gt; .w-embed &gt; .code-container &gt; pre &gt; .language-csharp &gt; .hljs-keyword<br/>#multiple-relative-locators-to-find-a-webelement &gt; .w-embed &gt; .code-container &gt; pre &gt; .language-csharp &gt; .hljs-function &gt; .hljs-keyword:nth-child(1)<br/>#multiple-relative-locators-to-find-a-webelement &gt; .w-embed &gt; .code-container &gt; pre &gt; .language-csharp &gt; .hljs-function &gt; .hljs-keyword:nth-child(2)<br/>#multiple-relative-locators-to-find-a-webelement &gt; .w-embed &gt; .code-container &gt; pre &gt; .language-csharp &gt; .hljs-function &gt; .hljs-title<br/>#multiple-relative-locators-to-find-a-webelement &gt; .w-embed &gt; .code-container &gt; pre &gt; .language-csharp &gt; .hljs-keyword</pre>')">View Full</a>
+    </td>
+  <td>Fix any of the following:
+  Element has insufficient color contrast of 3.31 (foreground color: #bf568b, background color: #2b2b2b, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1</td>
+  <td><a href="https://dequeuniversity.com/rules/axe/4.10/color-contrast?application=axeAPI" target="_blank">Help</a></td>
+</tr>
+<tr class="impact-serious">
+  <td><strong>Serious</strong></td>
+  <td>html-has-lang</td>
+  <td><code>&lt;html data-wf-domain=&quot;www.qed42.com&quot; data-wf-page=&quot;6582e3121ab8f7b9552a1634&quot; data-wf-site=&quot;647068d3c7b3fbdedc13dd4f&quot; data-wf-collection=&quot;6582e3121ab8f7b9552a15a2&quot; data-wf-item-slug=&quot;selenium-4-relative-locators&quot; class=&quot;w-mod-js wf-plusjakartasans-n4-active wf-plusjakartasans-n5-active wf-plusjakartasans-n8-active wf-plusjakartasans-n6-active wf-plusjakartasans-i6-active wf-kalam-n4-active wf-kalam-n7-active w-mod-ix wf-courierprime-n4-active wf-sourceserif4-n3-active wf-sourceserif4-n4-active wf-sourceserif4-n5-active wf-sourceserif4-n6-active wf-active&quot; style=&quot;scroll-behavior: smooth;&quot;&gt;</code></td>
+  <td><code>html</code></td>
+  <td>Fix any of the following:
+  The &lt;html&gt; element does not have a lang attribute</td>
+  <td><a href="https://dequeuniversity.com/rules/axe/4.10/html-has-lang?application=axeAPI" target="_blank">Help</a></td>
+</tr>
+<tr class="impact-serious">
+  <td><strong>Serious</strong></td>
+  <td>link-name</td>
+  <td><code>&lt;a href=&quot;#top&quot; class=&quot;scroll-to-top w-inline-block&quot;&gt;</code></td>
+  <td><code>.scroll-to-top&lt;br/&gt;.blog-card_category-item &amp;gt; .w-inline-block</code></td>
+  <td>Fix all of the following:
+  Element is in tab order and does not have accessible text
+
+Fix any of the following:
+  Element does not have text that is visible to screen readers
+  aria-label attribute does not exist or is empty
+  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty
+  Element has no title attribute</td>
+  <td><a href="https://dequeuniversity.com/rules/axe/4.10/link-name?application=axeAPI" target="_blank">Help</a></td>
+</tr>
+<tr class="impact-serious">
+  <td><strong>Serious</strong></td>
+  <td>scrollable-region-focusable</td>
+  <td><code>&lt;code class=&quot;hljs language-csharp&quot;&gt;</code></td>
+  <td><code>#below &amp;gt; .w-embed &amp;gt; .code-container &amp;gt; pre &amp;gt; .language-csharp&lt;br/&gt;#toleftof &amp;gt; .w-embed &amp;gt; .code-container &amp;gt; pre &amp;gt; .language-csharp&lt;br/&gt;#near &amp;gt; .w-embed &amp;gt; .code-container &amp;gt; pre &amp;gt; .language-csharp&lt;br/&gt;#multiple-relative-locators-to-find-a-webelement &amp;gt; .w-embed &amp;gt; .code-container &amp;gt; pre &amp;gt; .language-csharp</code></td>
+  <td>Fix any of the following:
+  Element should have focusable content
+  Element should be focusable</td>
+  <td><a href="https://dequeuniversity.com/rules/axe/4.10/scrollable-region-focusable?application=axeAPI" target="_blank">Help</a></td>
+</tr>
+<tr class="impact-moderate">
+  <td><strong>Moderate</strong></td>
+  <td>heading-order</td>
+  <td><code>&lt;h3&gt;There are five relative locators:&lt;/h3&gt;</code></td>
+  <td><code>#there-are-five-relative-locators &amp;gt; h3</code></td>
+  <td>Fix any of the following:
+  Heading order invalid</td>
+  <td><a href="https://dequeuniversity.com/rules/axe/4.10/heading-order?application=axeAPI" target="_blank">Help</a></td>
+</tr>
+<tr class="impact-moderate">
+  <td><strong>Moderate</strong></td>
+  <td>landmark-no-duplicate-banner</td>
+  <td><code>&lt;div data-animation=&quot;default&quot; data-collapse=&quot;medium&quot; data-duration=&quot;400&quot; data-easing=&quot;ease&quot; data-easing2=&quot;ease&quot; role=&quot;banner&quot; class=&quot;navbar-logo-center-container w-nav&quot;&gt;</code></td>
+  <td><code>.navbar-logo-center-container</code></td>
+  <td>Fix any of the following:
+  Document has more than one banner landmark</td>
+  <td><a href="https://dequeuniversity.com/rules/axe/4.10/landmark-no-duplicate-banner?application=axeAPI" target="_blank">Help</a></td>
+</tr>
+<tr class="impact-moderate">
+  <td><strong>Moderate</strong></td>
+  <td>landmark-one-main</td>
+  <td><code>&lt;html data-wf-domain=&quot;www.qed42.com&quot; data-wf-page=&quot;6582e3121ab8f7b9552a1634&quot; data-wf-site=&quot;647068d3c7b3fbdedc13dd4f&quot; data-wf-collection=&quot;6582e3121ab8f7b9552a15a2&quot; data-wf-item-slug=&quot;selenium-4-relative-locators&quot; class=&quot;w-mod-js wf-plusjakartasans-n4-active wf-plusjakartasans-n5-active wf-plusjakartasans-n8-active wf-plusjakartasans-n6-active wf-plusjakartasans-i6-active wf-kalam-n4-active wf-kalam-n7-active w-mod-ix wf-courierprime-n4-active wf-sourceserif4-n3-active wf-sourceserif4-n4-active wf-sourceserif4-n5-active wf-sourceserif4-n6-active wf-active&quot; style=&quot;scroll-behavior: smooth;&quot;&gt;</code></td>
+  <td><code>html</code></td>
+  <td>Fix all of the following:
+  Document does not have a main landmark</td>
+  <td><a href="https://dequeuniversity.com/rules/axe/4.10/landmark-one-main?application=axeAPI" target="_blank">Help</a></td>
+</tr>
+<tr class="impact-moderate">
+  <td><strong>Moderate</strong></td>
+  <td>region</td>
+  <td><code>&lt;div class=&quot;cookie-content&quot;&gt;</code></td>
+  <td>
+      <code>.cookie-content&lt;br/&gt;.is-link&lt;br/&gt;.blog-category-list&lt;br/&gt;.blog-dates &amp;gt; .text-weight-medium:nth-child(1)&lt;br/&gt;.blog-hero_header &amp;gt; .text-align-center&lt;br/&gt;.container-large.w-container &amp;gt; .padding-top.padding-large&lt;br/&gt;#introduction &amp;gt; p&lt;br/&gt;#there-are-five-relative-locators&lt;br/&gt;#why-relative-locators&lt;br/&gt;#how-to-use-relative-locators &amp;gt; h2&lt;br/&gt;#selenium-4-alpha &amp;gt;…</code>
+      <br/>
+      <a href="javascript:void(0)" onclick="showPopup('<pre>.cookie-content<br/>.is-link<br/>.blog-category-list<br/>.blog-dates &gt; .text-weight-medium:nth-child(1)<br/>.blog-hero_header &gt; .text-align-center<br/>.container-large.w-container &gt; .padding-top.padding-large<br/>#introduction &gt; p<br/>#there-are-five-relative-locators<br/>#why-relative-locators<br/>#how-to-use-relative-locators &gt; h2<br/>#selenium-4-alpha &gt; h3<br/>#selenium-4-alpha &gt; p:nth-child(2)<br/>#selenium-4-alpha &gt; p:nth-child(3)<br/>#selenium-4-alpha &gt; .w-embed &gt; .code-container &gt; pre<br/>#selenium-4-beta3 &gt; h3<br/>#selenium-4-beta3 &gt; p:nth-child(2)<br/>#selenium-4-beta3 &gt; figure<br/>#selenium-4-beta3 &gt; p:nth-child(4)<br/>#selenium-4-beta3 &gt; .w-embed &gt; .code-container &gt; pre<br/>#how-do-relative-locators-work &gt; h2<br/>#how-do-relative-locators-work &gt; p:nth-child(2)<br/>#how-do-relative-locators-work &gt; p:nth-child(3)<br/>#how-do-relative-locators-work &gt; p:nth-child(4)<br/>#how-do-relative-locators-work &gt; figure:nth-child(5)<br/>figure:nth-child(6)<br/>#above &gt; h3<br/>#above &gt; p:nth-child(2)<br/>#above &gt; p:nth-child(3)<br/>#above &gt; .w-embed &gt; .code-container &gt; pre<br/>#below &gt; h3<br/>#below &gt; p<br/>#below &gt; .w-embed &gt; .code-container &gt; pre<br/>#toleftof &gt; h3<br/>#toleftof &gt; p<br/>#toleftof &gt; .w-embed &gt; .code-container &gt; pre<br/>#torightof &gt; h3<br/>#torightof &gt; p<br/>#torightof &gt; .w-embed &gt; .code-container &gt; pre<br/>#near &gt; h3<br/>#near &gt; p<br/>#near &gt; .w-embed &gt; .code-container &gt; pre<br/>#multiple-relative-locators-to-find-a-webelement &gt; h2<br/>#multiple-relative-locators-to-find-a-webelement &gt; p:nth-child(2)<br/>#multiple-relative-locators-to-find-a-webelement &gt; .w-embed &gt; .code-container &gt; pre<br/>#multiple-relative-locators-to-find-a-webelement &gt; p:nth-child(4)<br/>#multiple-relative-locators-to-find-a-webelement &gt; figure<br/>p:nth-child(6)<br/>p:nth-child(7)<br/>#conclusion<br/>.auther-card</pre>')">View Full</a>
+    </td>
+  <td>Fix any of the following:
+  Some page content is not contained by landmarks</td>
+  <td><a href="https://dequeuniversity.com/rules/axe/4.10/region?application=axeAPI" target="_blank">Help</a></td>
+</tr>
+</tbody>
+</table>
+</div>
+
+</details>
+</section>
+<section id="https%3A%2F%2Fwww.qed42.com%2Finsights%2Fbeyond-keywords-delivering-meaningful-search-experiences-in-drupal">
+<details >
+<summary><strong>9. 🔗 <a href="https://www.qed42.com/insights/beyond-keywords-delivering-meaningful-search-experiences-in-drupal" target="_blank">https://www.qed42.com/insights/beyond-keywords-delivering-meaningful-search-experiences-in-drupal</a> (6 violations)</strong></summary>
+
+<div class="table-wrapper">
+<table>
+<thead>
+<tr>
+  <th>Impact</th>
+  <th>Issue Type</th>
+  <th>HTML Snippet</th>
+  <th>Targets</th>
+  <th>Description</th>
+  <th>Help</th>
+</tr>
+</thead>
+<tbody>
+
+<tr class="impact-serious">
+  <td><strong>Serious</strong></td>
+  <td>html-has-lang</td>
+  <td><code>&lt;html data-wf-domain=&quot;www.qed42.com&quot; data-wf-page=&quot;6582e3121ab8f7b9552a1634&quot; data-wf-site=&quot;647068d3c7b3fbdedc13dd4f&quot; data-wf-collection=&quot;6582e3121ab8f7b9552a15a2&quot; data-wf-item-slug=&quot;beyond-keywords-delivering-meaningful-search-experiences-in-drupal&quot; class=&quot;w-mod-js w-mod-ix wf-plusjakartasans-n5-active wf-plusjakartasans-n4-active wf-plusjakartasans-n6-active wf-plusjakartasans-n8-active wf-plusjakartasans-i6-active wf-kalam-n4-active wf-kalam-n7-active wf-courierprime-n4-active wf-sourceserif4-n4-active wf-sourceserif4-n5-active wf-sourceserif4-n6-active wf-sourceserif4-n3-active wf-active&quot; style=&quot;scroll-behavior: smooth;&quot;&gt;</code></td>
+  <td><code>html</code></td>
+  <td>Fix any of the following:
+  The &lt;html&gt; element does not have a lang attribute</td>
+  <td><a href="https://dequeuniversity.com/rules/axe/4.10/html-has-lang?application=axeAPI" target="_blank">Help</a></td>
+</tr>
+<tr class="impact-serious">
+  <td><strong>Serious</strong></td>
+  <td>link-name</td>
+  <td><code>&lt;a href=&quot;#top&quot; class=&quot;scroll-to-top w-inline-block&quot;&gt;</code></td>
+  <td><code>.scroll-to-top&lt;br/&gt;.blog-card_category-item &amp;gt; .w-inline-block[href$=&amp;quot;drupal&amp;quot;]</code></td>
+  <td>Fix all of the following:
+  Element is in tab order and does not have accessible text
+
+Fix any of the following:
+  Element does not have text that is visible to screen readers
+  aria-label attribute does not exist or is empty
+  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty
+  Element has no title attribute</td>
+  <td><a href="https://dequeuniversity.com/rules/axe/4.10/link-name?application=axeAPI" target="_blank">Help</a></td>
+</tr>
+<tr class="impact-serious">
+  <td><strong>Serious</strong></td>
+  <td>scrollable-region-focusable</td>
+  <td><code>&lt;div class=&quot;table-container&quot;&gt;</code></td>
+  <td><code>.table-container</code></td>
+  <td>Fix any of the following:
+  Element should have focusable content
+  Element should be focusable</td>
+  <td><a href="https://dequeuniversity.com/rules/axe/4.10/scrollable-region-focusable?application=axeAPI" target="_blank">Help</a></td>
+</tr>
+<tr class="impact-moderate">
+  <td><strong>Moderate</strong></td>
+  <td>landmark-no-duplicate-banner</td>
+  <td><code>&lt;div data-animation=&quot;default&quot; data-collapse=&quot;medium&quot; data-duration=&quot;400&quot; data-easing=&quot;ease&quot; data-easing2=&quot;ease&quot; role=&quot;banner&quot; class=&quot;navbar-logo-center-container w-nav&quot;&gt;</code></td>
+  <td><code>.navbar-logo-center-container</code></td>
+  <td>Fix any of the following:
+  Document has more than one banner landmark</td>
+  <td><a href="https://dequeuniversity.com/rules/axe/4.10/landmark-no-duplicate-banner?application=axeAPI" target="_blank">Help</a></td>
+</tr>
+<tr class="impact-moderate">
+  <td><strong>Moderate</strong></td>
+  <td>landmark-one-main</td>
+  <td><code>&lt;html data-wf-domain=&quot;www.qed42.com&quot; data-wf-page=&quot;6582e3121ab8f7b9552a1634&quot; data-wf-site=&quot;647068d3c7b3fbdedc13dd4f&quot; data-wf-collection=&quot;6582e3121ab8f7b9552a15a2&quot; data-wf-item-slug=&quot;beyond-keywords-delivering-meaningful-search-experiences-in-drupal&quot; class=&quot;w-mod-js w-mod-ix wf-plusjakartasans-n5-active wf-plusjakartasans-n4-active wf-plusjakartasans-n6-active wf-plusjakartasans-n8-active wf-plusjakartasans-i6-active wf-kalam-n4-active wf-kalam-n7-active wf-courierprime-n4-active wf-sourceserif4-n4-active wf-sourceserif4-n5-active wf-sourceserif4-n6-active wf-sourceserif4-n3-active wf-active&quot; style=&quot;scroll-behavior: smooth;&quot;&gt;</code></td>
+  <td><code>html</code></td>
+  <td>Fix all of the following:
+  Document does not have a main landmark</td>
+  <td><a href="https://dequeuniversity.com/rules/axe/4.10/landmark-one-main?application=axeAPI" target="_blank">Help</a></td>
+</tr>
+<tr class="impact-moderate">
+  <td><strong>Moderate</strong></td>
+  <td>region</td>
+  <td><code>&lt;div class=&quot;cookie-content&quot;&gt;</code></td>
+  <td>
+      <code>.cookie-content&lt;br/&gt;.is-link&lt;br/&gt;.blog-category-list&lt;br/&gt;.blog-dates &amp;gt; .text-weight-medium:nth-child(2)&lt;br/&gt;.blog-hero_header &amp;gt; .text-align-center&lt;br/&gt;.container-large.w-container &amp;gt; .padding-top.padding-large&lt;br/&gt;#introduction &amp;gt; p:nth-child(2)&lt;br/&gt;#introduction &amp;gt; p:nth-child(3)&lt;br/&gt;#introduction &amp;gt; p:nth-child(4)&lt;br/&gt;#introduction &amp;gt;…</code>
+      <br/>
+      <a href="javascript:void(0)" onclick="showPopup('<pre>.cookie-content<br/>.is-link<br/>.blog-category-list<br/>.blog-dates &gt; .text-weight-medium:nth-child(2)<br/>.blog-hero_header &gt; .text-align-center<br/>.container-large.w-container &gt; .padding-top.padding-large<br/>#introduction &gt; p:nth-child(2)<br/>#introduction &gt; p:nth-child(3)<br/>#introduction &gt; p:nth-child(4)<br/>#introduction &gt; p:nth-child(5)<br/>#drupal-ai-ecosystems-ai-search-module<br/>#what-is-semantic-search<br/>#how-semantic-search-works-in-drupal<br/>#benefits-of-semantic-search-over-traditional-search</pre>')">View Full</a>
+    </td>
+  <td>Fix any of the following:
+  Some page content is not contained by landmarks</td>
+  <td><a href="https://dequeuniversity.com/rules/axe/4.10/region?application=axeAPI" target="_blank">Help</a></td>
+</tr>
+</tbody>
+</table>
+</div>
+
+</details>
+</section>
+<section id="https%3A%2F%2Fwww.qed42.com%2Finsights%2Fa-practical-guide-to-web-accessibility-testing-basic-level-checklist">
+<details >
+<summary><strong>10. 🔗 <a href="https://www.qed42.com/insights/a-practical-guide-to-web-accessibility-testing-basic-level-checklist" target="_blank">https://www.qed42.com/insights/a-practical-guide-to-web-accessibility-testing-basic-level-checklist</a> (5 violations)</strong></summary>
+
+<div class="table-wrapper">
+<table>
+<thead>
+<tr>
+  <th>Impact</th>
+  <th>Issue Type</th>
+  <th>HTML Snippet</th>
+  <th>Targets</th>
+  <th>Description</th>
+  <th>Help</th>
+</tr>
+</thead>
+<tbody>
+
+<tr class="impact-serious">
+  <td><strong>Serious</strong></td>
+  <td>html-has-lang</td>
+  <td><code>&lt;html data-wf-domain=&quot;www.qed42.com&quot; data-wf-page=&quot;6582e3121ab8f7b9552a1634&quot; data-wf-site=&quot;647068d3c7b3fbdedc13dd4f&quot; data-wf-collection=&quot;6582e3121ab8f7b9552a15a2&quot; data-wf-item-slug=&quot;a-practical-guide-to-web-accessibility-testing-basic-level-checklist&quot; class=&quot;w-mod-js w-mod-ix wf-plusjakartasans-n4-active wf-plusjakartasans-n6-active wf-plusjakartasans-n5-active wf-plusjakartasans-n8-active wf-kalam-n4-active wf-courierprime-n4-active wf-kalam-n7-active wf-sourceserif4-n3-active wf-sourceserif4-n6-active wf-sourceserif4-n4-active wf-sourceserif4-n5-active wf-plusjakartasans-i6-active wf-active&quot; style=&quot;scroll-behavior: smooth;&quot;&gt;</code></td>
+  <td><code>html</code></td>
+  <td>Fix any of the following:
+  The &lt;html&gt; element does not have a lang attribute</td>
+  <td><a href="https://dequeuniversity.com/rules/axe/4.10/html-has-lang?application=axeAPI" target="_blank">Help</a></td>
+</tr>
+<tr class="impact-serious">
+  <td><strong>Serious</strong></td>
+  <td>link-name</td>
+  <td><code>&lt;a href=&quot;#top&quot; class=&quot;scroll-to-top w-inline-block&quot;&gt;</code></td>
+  <td><code>.scroll-to-top&lt;br/&gt;.blog-card_category-item &amp;gt; .w-inline-block</code></td>
+  <td>Fix all of the following:
+  Element is in tab order and does not have accessible text
+
+Fix any of the following:
+  Element does not have text that is visible to screen readers
+  aria-label attribute does not exist or is empty
+  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty
+  Element has no title attribute</td>
+  <td><a href="https://dequeuniversity.com/rules/axe/4.10/link-name?application=axeAPI" target="_blank">Help</a></td>
+</tr>
+<tr class="impact-moderate">
+  <td><strong>Moderate</strong></td>
+  <td>landmark-no-duplicate-banner</td>
+  <td><code>&lt;div data-animation=&quot;default&quot; data-collapse=&quot;medium&quot; data-duration=&quot;400&quot; data-easing=&quot;ease&quot; data-easing2=&quot;ease&quot; role=&quot;banner&quot; class=&quot;navbar-logo-center-container w-nav&quot;&gt;</code></td>
+  <td><code>.navbar-logo-center-container</code></td>
+  <td>Fix any of the following:
+  Document has more than one banner landmark</td>
+  <td><a href="https://dequeuniversity.com/rules/axe/4.10/landmark-no-duplicate-banner?application=axeAPI" target="_blank">Help</a></td>
+</tr>
+<tr class="impact-moderate">
+  <td><strong>Moderate</strong></td>
+  <td>landmark-one-main</td>
+  <td><code>&lt;html data-wf-domain=&quot;www.qed42.com&quot; data-wf-page=&quot;6582e3121ab8f7b9552a1634&quot; data-wf-site=&quot;647068d3c7b3fbdedc13dd4f&quot; data-wf-collection=&quot;6582e3121ab8f7b9552a15a2&quot; data-wf-item-slug=&quot;a-practical-guide-to-web-accessibility-testing-basic-level-checklist&quot; class=&quot;w-mod-js w-mod-ix wf-plusjakartasans-n4-active wf-plusjakartasans-n6-active wf-plusjakartasans-n5-active wf-plusjakartasans-n8-active wf-kalam-n4-active wf-courierprime-n4-active wf-kalam-n7-active wf-sourceserif4-n3-active wf-sourceserif4-n6-active wf-sourceserif4-n4-active wf-sourceserif4-n5-active wf-plusjakartasans-i6-active wf-active&quot; style=&quot;scroll-behavior: smooth;&quot;&gt;</code></td>
+  <td><code>html</code></td>
+  <td>Fix all of the following:
+  Document does not have a main landmark</td>
+  <td><a href="https://dequeuniversity.com/rules/axe/4.10/landmark-one-main?application=axeAPI" target="_blank">Help</a></td>
+</tr>
+<tr class="impact-moderate">
+  <td><strong>Moderate</strong></td>
+  <td>region</td>
+  <td><code>&lt;div class=&quot;cookie-content&quot;&gt;</code></td>
+  <td>
+      <code>.cookie-content&lt;br/&gt;.is-link&lt;br/&gt;.blog-category-list&lt;br/&gt;.blog-dates &amp;gt; .text-weight-medium:nth-child(2)&lt;br/&gt;.blog-hero_header &amp;gt; .text-align-center&lt;br/&gt;.container-large.w-container &amp;gt; .padding-top.padding-large&lt;br/&gt;#introduction &amp;gt; p:nth-child(2)&lt;br/&gt;#introduction &amp;gt; p:nth-child(3)&lt;br/&gt;#introduction &amp;gt; p:nth-child(4)&lt;br/&gt;#introduction &amp;gt; p:nth-child(5)&lt;br/&gt;#introduction &amp;gt;…</code>
+      <br/>
+      <a href="javascript:void(0)" onclick="showPopup('<pre>.cookie-content<br/>.is-link<br/>.blog-category-list<br/>.blog-dates &gt; .text-weight-medium:nth-child(2)<br/>.blog-hero_header &gt; .text-align-center<br/>.container-large.w-container &gt; .padding-top.padding-large<br/>#introduction &gt; p:nth-child(2)<br/>#introduction &gt; p:nth-child(3)<br/>#introduction &gt; p:nth-child(4)<br/>#introduction &gt; p:nth-child(5)<br/>#introduction &gt; p:nth-child(6)<br/>#basic-high-level-checklist-for-accessibility &gt; h2<br/>#basic-high-level-checklist-for-accessibility &gt; p<br/>#\\31 -html-validation<br/>#\\32 -keyboard-accessibility<br/>#\\33 -semantic-html &gt; h3<br/>#\\33 -semantic-html &gt; p<br/>#\\33 -semantic-html &gt; ul<br/>#\\33 -semantic-html &gt; h4<br/>#example-of-a-simple-semantic-html-structure &gt; h4<br/>pre<br/>#example-of-a-simple-semantic-html-structure &gt; p<br/>#example-of-a-simple-semantic-html-structure &gt; ul<br/>#\\34 -focus-visibility<br/>#\\35 -contrast-ratio<br/>#conclusion<br/>.auther-card</pre>')">View Full</a>
+    </td>
+  <td>Fix any of the following:
+  Some page content is not contained by landmarks</td>
+  <td><a href="https://dequeuniversity.com/rules/axe/4.10/region?application=axeAPI" target="_blank">Help</a></td>
+</tr>
+</tbody>
+</table>
+</div>
+
+</details>
+</section>
+
+<div id="popupOverlay"></div>
+<div id="popupContent"></div>
+
+<script>
+function showPopup(content) {
+  document.getElementById('popupContent').innerHTML = content;
+  document.getElementById('popupOverlay').style.display = 'block';
+  document.getElementById('popupContent').style.display = 'block';
+}
+function hidePopup() {
+  document.getElementById('popupOverlay').style.display = 'none';
+  document.getElementById('popupContent').style.display = 'none';
+}
+document.getElementById('popupOverlay').addEventListener('click', hidePopup);
+</script>
+
+</body>
+</html>
