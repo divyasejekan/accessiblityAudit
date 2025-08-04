@@ -7,7 +7,7 @@ const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 
 const inputPath = path.join(__dirname, './urls/sitemap_valid_3.json');
-const outputPath = path.join(__dirname, './urls/group_4.json');
+const outputPath = path.join(__dirname, './urls/group_3.json');
 
 function isIncluded(url, lang, region) {
   const { includeLangs, includeRegions, includeUrls } = config;

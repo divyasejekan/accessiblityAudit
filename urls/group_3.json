@@ -1,52 +1,78 @@
 {
+  "eu": {
+    "en": {
+      "home": "https://www.qed42.com/eu/en/",
+      "Landing Page": [
+        "https://www.qed42.com/eu/en/about/",
+        "https://www.qed42.com/eu/en/build-with-acquia",
+        "https://www.qed42.com/eu/en/drupal-migration-eol",
+        "https://www.qed42.com/eu/en/design-discovery-playbook"
+      ],
+      "insights": [
+        "https://www.qed42.com/eu/en/insights/design-sprints-and-remote-work-lifestyle-with-jyotsna-gupta"
+      ],
+      "blog-categories": [
+        "https://www.qed42.com/eu/en/blog-categories/culture"
+      ]
+    },
+    "ar": [
+      "https://www.qed42.com/eu/ar/accessibility-statement",
+      "https://www.qed42.com/eu/ar/accessibility",
+      "https://www.qed42.com/eu/ar/contact",
+      "https://www.qed42.com/eu/ar/drupal-for-non-profits",
+      "https://www.qed42.com/eu/ar/blog-categories/dxp"
+    ],
+    "work": [
+      "https://www.qed42.com/eu/work/drupal9-acquia-site-studio-powered-platform-for-the-worlds-largest-fmcg-company",
+      "https://www.qed42.com/eu/work/enabling-ashoka-presence-across-90-geographies-with-localisation"
+    ]
+  },
+  "us": {
+    "en": {
+      "home": "https://www.qed42.com/us/en/",
+      "services": [
+        "https://www.qed42.com/us/en/services/ai-services",
+        "https://www.qed42.com/us/en/services/design/branding"
+      ],
+      "Landing Page": [
+        "https://www.qed42.com/us/en/drupal-migration-eol"
+      ],
+      "insights": [
+        "https://www.qed42.com/us/en/insights/design-thinking-how-does-it-work"
+      ],
+      "blog-categories": [
+        "https://www.qed42.com/us/en/blog-categories/biztech"
+      ]
+    },
+    "careers": [
+      "https://www.qed42.com/us/careers/open-positions"
+    ],
+    "Landing Page": [
+      "https://www.qed42.com/us/careers",
+      "https://www.qed42.com/us/cookie-policy",
+      "https://www.qed42.com/us/headway",
+      "https://www.qed42.com/us/privacy-policy",
+      "https://www.qed42.com/us/insights"
+    ],
+    "ar": [
+      "https://www.qed42.com/us/ar/services/design/design-system",
+      "https://www.qed42.com/us/ar/services/design/content-strategy",
+      "https://www.qed42.com/us/ar/services/design/ui-ux-design",
+      "https://www.qed42.com/us/ar/drupal-for-non-profits",
+      "https://www.qed42.com/us/ar/insights/design-thinking-and-remote-workshops-with-prabudha-agnihotri",
+      "https://www.qed42.com/us/ar/insights/design-systems-for-higher-education-managing-design-at-scale-consistently",
+      "https://www.qed42.com/us/ar/blog-categories/higher-ed"
+    ],
+    "work": [
+      "https://www.qed42.com/us/work/enabled-fortune200-org-launch-2000-websites-via-decoupled-dxp",
+      "https://www.qed42.com/us/work/enhanced-ux-for-ilao-to-make-legal-language-digitally-accessible",
+      "https://www.qed42.com/us/work/increasing-employee-engagement-at-here-technologies"
+    ]
+  },
   "Landing Page": [
-    "https://www.qed42.com/eu/",
-    "https://www.qed42.com/us/"
-  ],
-  "eu": [
-    "https://www.qed42.com/eu/about",
-    "https://www.qed42.com/eu/accessibility-statement",
-    "https://www.qed42.com/eu/accessibility",
-    "https://www.qed42.com/eu/build-with-acquia",
-    "https://www.qed42.com/eu/contact",
-    "https://www.qed42.com/eu/services/design",
-    "https://www.qed42.com/eu/services/js-engineering/api",
-    "https://www.qed42.com/eu/services/js-engineering",
-    "https://www.qed42.com/eu/services/drupal/drupal-development",
-    "https://www.qed42.com/eu/drupal-migration-eol",
-    "https://www.qed42.com/eu/drupal-for-non-profits",
-    "https://www.qed42.com/eu/design-discovery-playbook",
-    "https://www.qed42.com/eu/insights/design-sprints-and-remote-work-lifestyle-with-jyotsna-gupta",
-    "https://www.qed42.com/eu/work/drupal9-acquia-site-studio-powered-platform-for-the-worlds-largest-fmcg-company",
-    "https://www.qed42.com/eu/work/enabling-ashoka-presence-across-90-geographies-with-localisation"
-  ],
-  "us": [
-    "https://www.qed42.com/us/careers/open-positions",
-    "https://www.qed42.com/us/careers",
-    "https://www.qed42.com/us/cookie-policy",
-    "https://www.qed42.com/us/headway",
-    "https://www.qed42.com/us/privacy-policy",
-    "https://www.qed42.com/us/insights",
-    "https://www.qed42.com/us/product-engineering",
-    "https://www.qed42.com/us/services/ai-services",
-    "https://www.qed42.com/us/services/design/branding",
-    "https://www.qed42.com/us/services/design/design-system",
-    "https://www.qed42.com/us/services/design/content-strategy",
-    "https://www.qed42.com/us/services/design/ui-ux-design",
-    "https://www.qed42.com/us/drupal-migration-eol",
-    "https://www.qed42.com/us/drupal-for-non-profits",
-    "https://www.qed42.com/us/insights/design-thinking-and-remote-workshops-with-prabudha-agnihotri",
-    "https://www.qed42.com/us/insights/design-systems-for-higher-education-managing-design-at-scale-consistently",
-    "https://www.qed42.com/us/insights/design-thinking-how-does-it-work",
-    "https://www.qed42.com/us/work/enabled-fortune200-org-launch-2000-websites-via-decoupled-dxp",
-    "https://www.qed42.com/us/work/enhanced-ux-for-ilao-to-make-legal-language-digitally-accessible",
-    "https://www.qed42.com/us/work/increasing-employee-engagement-at-here-technologies"
+    "https://www.qed42.com/product-engineering"
   ],
   "blog-categories": [
-    "https://www.qed42.com/blog-categories/culture",
-    "https://www.qed42.com/blog-categories/biztech",
-    "https://www.qed42.com/blog-categories/dxp",
-    "https://www.qed42.com/blog-categories/higher-ed",
     "https://www.qed42.com/blog-categories/events"
   ]
 }

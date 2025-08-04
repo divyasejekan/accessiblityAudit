@@ -1,76 +1,83 @@
-import puppeteer from 'puppeteer';
-import { AxePuppeteer } from '@axe-core/puppeteer';
 import fs from 'fs-extra';
 import path from 'path';
-import { fileURLToPath } from 'url';
-import { config } from './config.js';
+import minimist from 'minimist';
+import cliProgress from 'cli-progress';
 import { generateHtmlFromJson } from './generateHtmlFromJson.js';
+import { runAudit } from './audit.js';
+import { config } from './config.js';
 
-const __filename = fileURLToPath(import.meta.url);
-const __dirname = path.dirname(__filename);
+const argv = minimist(process.argv.slice(2));
+const groupsToAuditRaw = argv.groups || '';
+const groupsToAudit = groupsToAuditRaw
+  ? groupsToAuditRaw.split(',').map(g => g.trim().toLowerCase())
+  : null;
 
-const groupedPath = path.join(__dirname, './urls/group_2.json');  // your grouped URL input JSON
-const outputDir = path.join(__dirname, config.audit.outputDir); // output folder from config
-const outputJsonPath = path.join(outputDir, './audit-report.json'); // single combined JSON report
-const outputHtmlPath = path.join(outputDir, './audit-report.html'); // generated HTML report path
+const maxUrlsPerGroup = config.audit.maxUrlsPerGroup || 10;
+const groupedPath = path.resolve('./urls/group_1.json');
+const outputDir = path.resolve('./reports');
+const outputJsonPath = path.join(outputDir, 'audit-report.json');
+const outputHtmlPath = path.join(outputDir, 'audit-report.html');
 
-const { maxUrlsPerGroup, headless } = config.audit;
-
-async function auditUrl(url) {
-  const browser = await puppeteer.launch({ headless });
-  const page = await browser.newPage();
-
-  try {
-    await page.goto(url, { waitUntil: 'networkidle2', timeout: 30000 });
-    const results = await new AxePuppeteer(page).analyze();
-    await browser.close();
-    return { url, ...results };
-  } catch (err) {
-    await browser.close();
-    return { url, error: err.message };
-  }
-}
-
-// Recursive audit for grouped URLs with limit per group
-async function auditGroupedUrls(grouped, maxUrlsPerGroup) {
+async function auditGroupedUrls(grouped, maxUrlsPerGroup, groupsToAudit = null) {
   const results = {};
+  let totalUrls = 0;
 
+  // Count total URLs
+  function countUrls(pointer) {
+    for (const key in pointer) {
+      if (groupsToAudit && !groupsToAudit.includes(key.toLowerCase())) continue;
+      const value = pointer[key];
+      if (typeof value === 'string') totalUrls++;
+      else if (Array.isArray(value)) totalUrls += Math.min(value.length, maxUrlsPerGroup);
+      else if (typeof value === 'object' && value !== null) countUrls(value);
+    }
+  }
+
+  countUrls(grouped);
+
+  const progressBar = new cliProgress.SingleBar({
+    format: 'Auditing |{bar}| {value}/{total} URLs',
+    hideCursor: true,
+  }, cliProgress.Presets.shades_classic);
+
+  progressBar.start(totalUrls, 0);
+
+  // Recursively audit
   async function recurse(pointer, pathStack = []) {
     for (const key in pointer) {
+      if (groupsToAudit && !groupsToAudit.includes(key.toLowerCase())) continue;
+
       const value = pointer[key];
+      const groupKey = [...pathStack, key].join('/');
 
       if (typeof value === 'string') {
-        // Single URL string
-        const groupKey = pathStack.join('/');
         results[groupKey] = results[groupKey] || [];
         if (results[groupKey].length >= maxUrlsPerGroup) continue;
 
-        const res = await auditUrl(value);
+        const res = await runAudit(value);
         results[groupKey].push(res);
-        console.log(`✅ Audited [${groupKey}]: ${value}`);
-      } 
-      else if (Array.isArray(value)) {
-        // Array of URLs
-        const groupKey = [...pathStack, key].join('/');
+        progressBar.increment();
+
+      } else if (Array.isArray(value)) {
         results[groupKey] = results[groupKey] || [];
 
-        for (let i = 0; i < value.length; i++) {
+        for (const url of value) {
           if (results[groupKey].length >= maxUrlsPerGroup) break;
 
-          const url = value[i];
-          const res = await auditUrl(url);
+          const res = await runAudit(url);
           results[groupKey].push(res);
-          console.log(`✅ Audited [${groupKey}]: ${url}`);
+          progressBar.increment();
         }
-      } 
-      else if (typeof value === 'object' && value !== null) {
-        // Nested group - recurse deeper
+
+      } else if (typeof value === 'object' && value !== null) {
         await recurse(value, [...pathStack, key]);
       }
     }
   }
 
   await recurse(grouped);
+  progressBar.stop();
+
   return results;
 }
 
@@ -79,14 +86,20 @@ async function main() {
     const grouped = await fs.readJson(groupedPath);
     await fs.ensureDir(outputDir);
 
-    const auditResults = await auditGroupedUrls(grouped, maxUrlsPerGroup);
+    if (!groupsToAudit) {
+      console.log('▶️  Auditing all groups\n');
+    } else {
+      console.log(`▶️  Filtering audit to groups: ${JSON.stringify(groupsToAudit)}\n`);
+    }
 
-    // Save combined JSON report
+    const auditResults = await auditGroupedUrls(grouped, maxUrlsPerGroup, groupsToAudit);
+
     await fs.writeJson(outputJsonPath, auditResults, { spaces: 2 });
-    console.log(`\n✅ Combined JSON audit report saved at: ${outputJsonPath}`);
+    console.log(`✅ JSON report saved: ${outputJsonPath}`);
 
-    // Generate HTML report from combined JSON
     await generateHtmlFromJson(outputJsonPath, outputHtmlPath);
+    console.log(`✅ HTML report generated at: ${outputHtmlPath}`);
+
   } catch (err) {
     console.error('❌ Error in audit process:', err);
   }

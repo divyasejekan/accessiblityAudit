@@ -1,4 +1,3 @@
-// excludeRegions.js
 import { createRequire } from 'module';
 const require = createRequire(import.meta.url);
 
@@ -13,12 +12,6 @@ const exclusions = [
 
 export async function runAxeWithOptionalExclusions(page, url) {
   const isInclude = includeUrls.includes(url);
-
-  console.log(
-    `🔍 Auditing: ${url} ${isInclude 
-      ? '(including all regions)' 
-      : `(excluding: ${exclusions.map(e => e[0]).join(', ')})`}`
-  );
 
   await page.addScriptTag({ path: require.resolve('axe-core') });
 

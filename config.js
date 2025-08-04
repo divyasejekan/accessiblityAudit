@@ -1,13 +1,14 @@
 export const config = {
-  languageCodes: ["en", "fr", "es"],
+  languageCodes: ["en","es","fr"],
   regionCodes: ["eu", "us"],
   includeLangs: [],      // Example: ['en', 'ar']
   includeRegions: [],    // Example: ['us']
-  includeUrls: []   ,     // Example: ['https://www.qed42.com/us/en/about']
+  includeUrls: [],        // empty means allow all URLs
   audit: {
-    languageCodes: ["en", "fr", "es"], 
-    maxUrlsPerGroup: 1, // Limit number of URLs to audit
+    languageCodes: [], 
+    maxUrlsPerGroup: 10, // Limit number of URLs to audit
     outputDir: './reports', // Output directory for audit results
-    headless: true // Puppeteer headless mode
+    headless: true, // Puppeteer headless mode
+    concurrency: 2
   }
 };

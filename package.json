@@ -18,6 +18,7 @@
     "cli-progress": "^3.12.0",
     "fast-xml-parser": "^5.2.5",
     "fs-extra": "^11.3.0",
+    "minimist": "^1.2.8",
     "os": "^0.1.2",
     "p-limit": "^6.2.0",
     "puppeteer": "^24.14.0",
