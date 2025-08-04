@@ -8,7 +8,7 @@ import { generateHtmlFromJson } from './generateHtmlFromJson.js';
  *
  * @param {string} hostname - Host name of the site
  * @param {string} groupName - Group name of the URLs
- * @param {Array} results - Array of audit results for the URLs
+ * @param {Array|Object} results - Array or Object of audit results
  */
 export async function writeJsonReport(hostname, groupName, results) {
   const baseName = `${sanitize(hostname)}_${sanitize(groupName)}`;
@@ -29,12 +29,13 @@ export async function writeJsonReport(hostname, groupName, results) {
   console.log(chalk.green(`📄 JSON report saved: ${jsonPath}`));
 
   // Generate HTML using the JSON file & save in html/
-  await generateHtmlFromJson(jsonPath, htmlPath);
+  await generateHtmlFromJson(jsonPath, htmlPath, groupName);
 }
 
 /**
  * Sanitizes file names.
  */
 function sanitize(name) {
+  if (typeof name !== 'string') name = String(name);
   return name.replace(/[^\w\d_-]/g, '_');
 }
