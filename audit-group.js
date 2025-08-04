@@ -34,6 +34,7 @@ async function auditGroupedUrls(grouped, maxUrlsPerGroup, groupsToAudit = null) 
   }
 
   countUrls(grouped);
+  
 
   const progressBar = new cliProgress.SingleBar({
     format: 'Auditing |{bar}| {value}/{total} URLs',
