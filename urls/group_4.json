@@ -1,0 +1,28 @@
+{
+  "eu": {
+    "en": {
+      "home": "https://www.alldata.com/eu/en/",
+      "Landing Page": [
+        "https://www.alldata.com/eu/en/labour-times-europe",
+        "https://www.alldata.com/eu/en/repair-europe",
+        "https://www.alldata.com/eu/en/Brand-Coverage-ALLDATA-Repair",
+        "https://www.alldata.com/eu/en/aboutus-ALLDATA-europe"
+      ]
+    },
+    "es": {
+      "home": "https://www.alldata.com/eu/es",
+      "Landing Page": [
+        "https://www.alldata.com/eu/es/labour-times-europa"
+      ]
+    }
+  },
+  "us": {
+    "en": {
+      "home": "https://www.alldata.com/us/en",
+      "Landing Page": [
+        "https://www.alldata.com/us/en/repair",
+        "https://www.alldata.com/us/en/aboutus"
+      ]
+    }
+  }
+}

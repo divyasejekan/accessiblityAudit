@@ -10,57 +10,60 @@ export async function generateHtmlFromJson(jsonPath, outputHtmlPath, config = {}
   const raw = await fs.readJson(jsonPath);
   const mergedGroups = {};
 
-  const expectedLangs = config.audit?.languageCodes || config.includeLangs || null;
-
   const isFlatStructure = Object.values(raw).every(
     val => Array.isArray(val) || (typeof val === 'object' && val?.url)
   );
 
-  if (expectedLangs && !isFlatStructure) {
-    for (const lang of expectedLangs) {
-      if (!raw[lang]) continue;
-      const groups = raw[lang];
-      for (const groupName in groups) {
-        const items = Array.isArray(groups[groupName])
-          ? groups[groupName]
-          : [groups[groupName]];
-        if (!mergedGroups[groupName]) {
-          mergedGroups[groupName] = [];
+  // Walk deeply and flatten with region/language awareness
+  function walk(obj, path = []) {
+    for (const key in obj) {
+      const value = obj[key];
+      if (Array.isArray(value)) {
+        const groupKey = key;
+        if (!mergedGroups[groupKey]) mergedGroups[groupKey] = [];
+
+        for (const item of value) {
+          const [region, language] = path;
+          const entry = { ...item };
+          if (region) entry.region = region;
+          if (language) entry.language = language;
+          mergedGroups[groupKey].push(entry);
         }
-        mergedGroups[groupName] = mergedGroups[groupName].concat(items);
-      }
-    }
-  } else if (isFlatStructure) {
-    for (const groupName in raw) {
-      const items = Array.isArray(raw[groupName])
-        ? raw[groupName]
-        : [raw[groupName]];
-      if (!mergedGroups[groupName]) {
-        mergedGroups[groupName] = [];
-      }
-      mergedGroups[groupName] = mergedGroups[groupName].concat(items);
-    }
-  } else {
-    for (const lang in raw) {
-      const groups = raw[lang];
-      for (const groupName in groups) {
-        const items = Array.isArray(groups[groupName])
-          ? groups[groupName]
-          : [groups[groupName]];
-        if (!mergedGroups[groupName]) {
-          mergedGroups[groupName] = [];
-        }
-        mergedGroups[groupName] = mergedGroups[groupName].concat(items);
+      } else if (typeof value === 'object') {
+        walk(value, [...path, key]);
       }
     }
   }
 
+  walk(raw);
+
   const title = `Accessibility Report`;
   const heading = `Accessibility Audit Report`;
 
-  const content = Object.entries(mergedGroups).map(([groupName, results]) => {
+  // Group by last segment
+  const groupedByLastSegment = {};
+  const groupSources = {};
+
+  for (const [originalName, results] of Object.entries(mergedGroups)) {
+    const normalized = originalName.split('/').pop();
+    if (!groupedByLastSegment[normalized]) {
+      groupedByLastSegment[normalized] = [];
+      groupSources[normalized] = new Set();
+    }
+    groupedByLastSegment[normalized] = groupedByLastSegment[normalized].concat(results);
+    groupSources[normalized].add(originalName);
+  }
+
+  const content = Object.entries(groupedByLastSegment).map(([groupName, results]) => {
     const displayName = titleCase(groupName);
-    return `<h2>📂 Group: ${escapeHtml(displayName)}</h2>\n${renderResultsArray(results)}`;
+    const originalSources = Array.from(groupSources[groupName])
+      .map(s => `<code>${escapeHtml(s)}</code>`).join(', ');
+
+    return `
+<h2>📂 Group: ${escapeHtml(displayName)}</h2>
+${renderResultsArray(results)}
+<p><em>🔗 Merged from: ${originalSources}</em></p>
+`;
   }).join('\n');
 
   const html = `
@@ -92,12 +95,6 @@ export async function generateHtmlFromJson(jsonPath, outputHtmlPath, config = {}
     background: #3498db;
     color: white;
   }
-  th:nth-child(1), td:nth-child(1) { width: 8%; }
-  th:nth-child(2), td:nth-child(2) { width: 15%; }
-  th:nth-child(3), td:nth-child(3) { width: 23%; }
-  th:nth-child(4), td:nth-child(4) { width: 23%; }
-  th:nth-child(5), td:nth-child(5) { width: 23%; }
-  th:nth-child(6), td:nth-child(6) { width: 8%; }
   tr.impact-critical { background: #f8d7da; }
   tr.impact-serious { background: #f5c6cb; }
   tr.impact-moderate { background: #fff3cd; }
@@ -105,9 +102,8 @@ export async function generateHtmlFromJson(jsonPath, outputHtmlPath, config = {}
   tr.impact-unknown { background: #eee; }
   details summary { cursor: pointer; padding: 6px; background: #ecf0f1; }
 
-  /* Popup modal styles */
   #popupOverlay {
-    display: none; /* Hidden by default */
+    display: none;
     position: fixed;
     z-index: 9999;
     left: 0; top: 0; width: 100%; height: 100%;
@@ -151,7 +147,6 @@ export async function generateHtmlFromJson(jsonPath, outputHtmlPath, config = {}
 <h1>${heading}</h1>
 ${content}
 
-<!-- Popup HTML -->
 <div id="popupOverlay">
   <div id="popupContent">
     <span id="popupClose">&times;</span>
@@ -160,7 +155,6 @@ ${content}
 </div>
 
 <script>
-  // Popup logic
   const popupOverlay = document.getElementById('popupOverlay');
   const popupText = document.getElementById('popupText');
   const popupClose = document.getElementById('popupClose');
@@ -196,12 +190,10 @@ ${content}
   await fs.outputFile(outputHtmlPath, html);
 }
 
-// Render a group of URLs
 function renderResultsArray(results) {
   return results.map((result, i) => renderResult(result, i)).join('\n');
 }
 
-// Render a single URL and its violations
 function renderResult(result, idx) {
   const url = result.url || 'Unknown URL';
   const violations = Array.isArray(result.violations) ? result.violations : [];
@@ -273,7 +265,6 @@ function renderResult(result, idx) {
 </section>`;
 }
 
-// Escape HTML special chars
 function escapeHtml(str = '') {
   return str.replace(/[&<>"']/g, c => ({
     '&': '&amp;', '<': '&lt;', '>': '&gt;',
@@ -281,12 +272,10 @@ function escapeHtml(str = '') {
   }[c]));
 }
 
-// Capitalize first letter
 function capitalize(str = '') {
   return str.charAt(0).toUpperCase() + str.slice(1);
 }
 
-// Title case function (first letter of each word uppercase)
 function titleCase(str = '') {
   return str
     .toLowerCase()
@@ -295,7 +284,6 @@ function titleCase(str = '') {
     .join(' ');
 }
 
-// Trim text helper
 function trimText(text, maxLength) {
   if (!text) return '';
   if (text.length <= maxLength) return text;
