@@ -67,8 +67,8 @@ function groupUrls(urls) {
       if (remaining.length === 0) {
         pointer.home = url;
       } else if (remaining.length === 1) {
-        pointer['Landing Page'] = pointer['Landing Page'] || [];
-        pointer['Landing Page'].push(url);
+        pointer['LandingPage'] = pointer['LandingPage'] || [];
+        pointer['LandingPage'].push(url);
       } else {
         const group = remaining[0];
         pointer[group] = pointer[group] || [];
