@@ -1,4 +1,5 @@
 export const config = {
+  sitemapUrl: "https://www.qed42.com/sitemap.xml",
   languageCodes: [], // Example: ['en', 'ar']
   regionCodes: [], // Example: ['eu', 'us']
   includeLangs: [],      // Example: ['en', 'ar']

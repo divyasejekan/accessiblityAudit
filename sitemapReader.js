@@ -2,10 +2,9 @@ import axios from 'axios';
 import fs from 'fs-extra';
 import { XMLParser } from 'fast-xml-parser';
 import path from 'path';
+import { config } from './config.js';
 
-const config = await fs.readJson('./config.json');
-
-// read sitemap URL(s) from config
+// Read sitemap URL(s) from config
 const SITEMAP_URLS = Array.isArray(config.sitemapUrl)
   ? config.sitemapUrl
   : [config.sitemapUrl];
