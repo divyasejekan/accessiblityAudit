@@ -111,8 +111,8 @@ async function main() {
     await crawlSitemap(sitemapUrl);
   }
 
-  await fs.writeJson(VALID_JSON, { sitemap_valid_urls: [...validUrls] }, { spaces: 2 });
-  await fs.writeJson(INVALID_JSON, { sitemap_invalid_urls: [...invalidUrls] }, { spaces: 2 });
+  await fs.writeJson(VALID_JSON, { urls: [...validUrls] }, { spaces: 2 });
+  await fs.writeJson(INVALID_JSON, { invalid_urls: [...invalidUrls] }, { spaces: 2 });
 
   console.log(`\n✅ Saved ${validUrls.size} valid URLs → ${VALID_JSON}`);
   console.log(`✅ Saved ${invalidUrls.size} invalid URLs → ${INVALID_JSON}`);
