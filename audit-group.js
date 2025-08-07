@@ -13,7 +13,7 @@ const groupsToAudit = groupsToAuditRaw
   : null;
 
 const maxUrlsPerGroup = config.audit.maxUrlsPerGroup || 10;
-const groupedPath = path.resolve('./urls/group.json');
+const groupedPath = path.resolve('./urls/group_4.json');
 const outputDir = path.resolve('./reports');
 const outputJsonPath = path.join(outputDir, 'audit-report.json');
 const outputHtmlPath = path.join(outputDir, 'audit-report.html');
