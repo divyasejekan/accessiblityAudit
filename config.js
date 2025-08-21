@@ -1,5 +1,5 @@
 export const config = {
-  sitemapUrl: "https://www.qed42.com/sitemap.xml",
+  sitemapUrl: "https://diabetes.org/sitemap.xml",
   reportHeading: "Accessibility Audit Report for QED42",
   wcagLevel: "wcag2.1aa", // Options: 'wcag2a', 'wcag2.1aa', 'wcag2aaa'
   generatedBy: "QA Team",
